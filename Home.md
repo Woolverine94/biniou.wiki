@@ -3,7 +3,7 @@
   * [About biniou](About-biniou)
   * Installation
   * Launching biniou
-  * Using Biniou
+  * Using biniou
   * Modules
     + Text
       - Chatbot llama-cpp
