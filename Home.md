@@ -2,10 +2,10 @@
 ## Menu
   * [About biniou](About-biniou)
   * [Installation](Installation)
-  * [Using biniou](using-biniou)
+  * [Using biniou](Using-biniou)
   * Modules
     + Text
-      - [Chatbot llama-cpp](Chatbot llama-cpp)
+      - [Chatbot llama-cpp](https://github.com/Woolverine94/biniou/wiki/Chatbot-llama%E2%80%90cpp)
       - GIT image captioning
       - Whisper
       - nllb translation
