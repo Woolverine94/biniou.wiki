@@ -1,3 +1,4 @@
+![img2img](https://github.com/Woolverine94/biniou/assets/146110286/c03db56d-fb2f-4af9-8627-2d3faeac0901)
 ## Informations
   * **Module :** Img2img
   * **Function :** Generate images variations of an input image, from a prompt and a negative prompt using [Stable Diffusion](https://stability.ai/stablediffusion). You could use this module to refine an image produced by another module.
