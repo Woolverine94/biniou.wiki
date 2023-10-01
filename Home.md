@@ -2,8 +2,7 @@
 ## Menu
   * [About biniou](About-biniou)
   * [Installation](Installation)
-  * [Launching biniou](launching-biniou)
-  * Using biniou
+  * [Using biniou](using-biniou)
   * Modules
     + Text
       - Chatbot llama-cpp
