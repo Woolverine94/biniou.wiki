@@ -5,7 +5,7 @@
   * [Using biniou](using-biniou)
   * Modules
     + Text
-      - Chatbot llama-cpp
+      - [Chatbot llama-cpp](Chatbot llama-cpp)
       - GIT image captioning
       - Whisper
       - nllb translation
