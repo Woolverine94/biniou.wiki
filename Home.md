@@ -1,6 +1,6 @@
 # Welcome to the biniou wiki!
 ## Menu
-  * About biniou
+  * [About biniou](About-Biniou)
   * Installation
   * Launching biniou
   * Using Biniou
