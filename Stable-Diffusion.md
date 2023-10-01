@@ -1,3 +1,4 @@
+![stable_diffusion](https://github.com/Woolverine94/biniou/assets/146110286/216b4a06-93c7-4eb6-b31b-bd092f24fd52)
 ## Informations
   * **Module :** Stable diffusion
   * **Function :** Generate images from a prompt and a negative prompt using [Stable Diffusion](https://stability.ai/stablediffusion)
