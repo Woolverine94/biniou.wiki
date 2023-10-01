@@ -11,7 +11,7 @@
       - nllb translation
     + Images
       - [Stable Diffusion](Stable-Diffusion)
-      - Kandinsky
+      - [Kandinsky](Kandinsky)
       - img2img
       - Instruct pix2pix  
       - inpaint
