@@ -10,7 +10,7 @@
       - Whisper
       - nllb translation
     + Images
-      - Stable Diffusion
+      - [Stable Diffusion](Stable-Diffusion)
       - Kandinsky
       - img2img
       - Instruct pix2pix  
