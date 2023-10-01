@@ -2,7 +2,7 @@
 ## Menu
   * [About biniou](About-biniou)
   * [Installation](Installation)
-  * Launching biniou
+  * [Launching biniou](launching-biniou)
   * Using biniou
   * Modules
     + Text
