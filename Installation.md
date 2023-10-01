@@ -1,5 +1,3 @@
-# Installation
-
 biniou uses a Python virtual environment, therefore it is cross-platform and you can run it on the following operating systems :<br/>
   • <a href="#debian-12---ubuntu-22043">Debian 12 / Ubuntu 22.04.3</a><br/>
   • <a href="#windows-10--windows-11">Windows 10 / Windows 11</a><br/>
@@ -9,7 +7,7 @@ biniou uses a Python virtual environment, therefore it is cross-platform and you
 ⚠️ As biniou is still in an early stage of development, it is **recommended** to install it in an "expendable" virtual machine ⚠️<br/>
 <p align=""justify>biniou itself works inside his Python virtual environment and thus, should be harmless to your system, but its prerequisites could conflict with already installed softwares. If you're not sure how to install, and have this possibility, use the <a href="#dockerfile">Dockerfile install method</a>, which does not modify at all your operating system and create an isolated docker container.</p>
 
-### Debian 12 /  Ubuntu 22.04.3
+# Debian 12 /  Ubuntu 22.04.3
   1. **Install** the pre-requisites as root :
 ```bash
 apt install git pip python3 python3-venv gcc perl make ffmpeg openssl
@@ -23,7 +21,7 @@ git clone https://github.com/Woolverine94/biniou.git
 cd ./biniou
 ./install.sh
 ```
-### Windows 10 / Windows 11
+# Windows 10 / Windows 11
 Windows installation has more prerequisites than linux one, and requires following softwares (that will be installed automatically during the install process) : 
   - Git 
   - Python 
@@ -46,7 +44,7 @@ Windows installation has more prerequisites than linux one, and requires followi
     * **for Windows 11 :** [install_win11.cmd](https://raw.githubusercontent.com/Woolverine94/biniou/main/install_win11.cmd)<br/> 
 *<p align=center>(right-click on the link and select "Save Target/Link as ..." to download)</br><br/></p>*
 All the installation is automated, but Windows UAC will ask you confirmation for each software installed during the "prerequisites" phase. 
-### macOS Homebrew install
+# macOS Homebrew install
 ⚠️ Homebrew install is ***theoretically*** compatible with macOS, but has not been tested. Use at your own risk. ⚠️
   1. **Install** [Homebrew](https://brew.sh/) for your operating system
   2. **Install** required homebrew "bottles" : 
@@ -66,7 +64,7 @@ git clone https://github.com/Woolverine94/biniou.git
 cd ./biniou
 ./install.sh
 ```
-### Dockerfile
+# Dockerfile
 *These instructions assumes that you already have a configured and working docker environment.*
   1. **Create** the docker image :
 ```bash
