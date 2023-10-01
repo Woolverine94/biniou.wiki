@@ -14,11 +14,11 @@
       - [Kandinsky](Kandinsky)
       - [img2img](img2img)
       - [Instruct pix2pix](Instruct-pix2pix)
-      - inpaint
-      - ControlNet
-      - Insight Face faceswapping
-      - Real ESRGAN upscaler
-      - GFPGAN face restoration
+      - [inpaint](inpaint)
+      - [ControlNet](ControlNet)
+      - [Insight Face faceswapping](Insight-Face-faceswapping)
+      - [Real ESRGAN upscaler](Real-ESRGAN-upscaler)
+      - [GFPGAN face restoration](GFPGAN-face-restoration)
     + Audio
       - Musicgen
       - Audiogen
