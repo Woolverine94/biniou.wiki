@@ -1,7 +1,7 @@
 # Welcome to the biniou wiki!
 ## Menu
   * [About biniou](About-biniou)
-  * Installation
+  * [Installation](Installation)
   * Launching biniou
   * Using biniou
   * Modules
