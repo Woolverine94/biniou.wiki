@@ -13,7 +13,7 @@
       - [Stable Diffusion](Stable-Diffusion)
       - [Kandinsky](Kandinsky)
       - [img2img](img2img)
-      - Instruct pix2pix
+      - [Instruct pix2pix](Instruct pix2pix)
       - inpaint
       - ControlNet
       - Insight Face faceswapping
