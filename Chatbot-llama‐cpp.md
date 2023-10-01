@@ -1,6 +1,6 @@
 ## Informations
   * **Module :** Llama-cpp
-  * **Function :** Chat with an AI using [llama-cpp](https://github.com/abetlen/llama-cpp-python)
+  * **Function :** Chat with an AI using [llama-cpp-python](https://github.com/abetlen/llama-cpp-python)
   * **Input(s) :** Input text
   * **Output(s) :** Output text
   * **HF models pages :**
