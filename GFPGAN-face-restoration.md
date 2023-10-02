@@ -1,4 +1,4 @@
-![gfpgan](https://github.com/Woolverine94/biniou/assets/146110286/2e439b72-fb58-40d4-b8c8-eff5c02d4c7d)
+[![gfpgan](https://github.com/Woolverine94/biniou/assets/146110286/2e439b72-fb58-40d4-b8c8-eff5c02d4c7d)](https://github.com/Woolverine94/biniou/assets/146110286/2e439b72-fb58-40d4-b8c8-eff5c02d4c7d)
 ## Informations
   * **Module :** GFPGAN
   * **Function :** Restore and enhance faces in an image using [GFPGAN](https://github.com/TencentARC/GFPGAN)
