@@ -6,9 +6,9 @@
   * Modules
     + Text
       - [Chatbot llama-cpp](https://github.com/Woolverine94/biniou/wiki/Chatbot-llama%E2%80%90cpp)
-      - GIT image captioning
-      - Whisper
-      - nllb translation
+      - [GIT image captioning](GIT-image-captioning)
+      - [Whisper](Whisper)
+      - [nllb translation](nllb-translation)
     + Images
       - [Stable Diffusion](Stable-Diffusion)
       - [Kandinsky](Kandinsky)
