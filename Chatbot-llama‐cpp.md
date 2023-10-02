@@ -1,4 +1,4 @@
-![chatbot_llama_cpp](https://github.com/Woolverine94/biniou/assets/146110286/dd4e82ff-d00b-477b-aa7d-f1a26af653f5)
+[![chatbot_llama_cpp](https://github.com/Woolverine94/biniou/assets/146110286/dd4e82ff-d00b-477b-aa7d-f1a26af653f5)](https://github.com/Woolverine94/biniou/assets/146110286/dd4e82ff-d00b-477b-aa7d-f1a26af653f5)
 ## Informations
   * **Module :** Llama-cpp
   * **Function :** Chat with an AI using [llama-cpp-python](https://github.com/abetlen/llama-cpp-python)
