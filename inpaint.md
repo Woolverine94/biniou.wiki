@@ -1,3 +1,4 @@
+![inpaint](https://github.com/Woolverine94/biniou/assets/146110286/8ee4f132-933f-4f03-b034-3fe57a078733)
 ## Informations
   * **Module :** Inpaint
   * **Function :** Inpaint the masked area of an input image, from a prompt and a negative prompt using [Stable Diffusion](https://stability.ai/stablediffusion)
