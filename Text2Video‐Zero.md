@@ -1,0 +1,19 @@
+## Informations
+  * **Module :** Text2Video-Zero
+  * **Function :** Generate video from a prompt and a negative prompt using [Text2Video-Zero](https://github.com/Picsart-AI-Research/Text2Video-Zero) with [Stable Diffusion](https://stability.ai/stablediffusion) Models
+  * **Input(s) :** Prompt, negative prompt
+  * **Output(s) :** Video
+  * **HF model page :** 
+    - [SG161222/Realistic_Vision_V3.0_VAE](https://huggingface.co/SG161222/Realistic_Vision_V3.0_VAE)
+    - [ckpt/anything-v4.5-vae-swapped](https://huggingface.co/ckpt/anything-v4.5-vae-swapped)
+    - [runwayml/stable-diffusion-v1-5](https://huggingface.co/runwayml/stable-diffusion-v1-5)
+    - [nitrosocke/Ghibli-Diffusion](https://huggingface.co/nitrosocke/Ghibli-Diffusion)
+## Help
+  * **Usage :**
+    - Fill the prompt with what you want to see in your output video
+    - Fill the negative prompt with what you DO NOT want to see in your output video
+    - (optional) Modify the settings to use another model, modify the number of frames to generate, fps of the output video or change dimensions of the outputs
+    - Click the Generate button
+    - After generation, generated video is displayed in the Generated video field.
+  * **Models :**
+    - You could place [huggingface.co](https://huggingface.co/) or [civitai.com](https://www.civitai.com/) Stable diffusion based safetensors models in the directory /biniou/models/Stable Diffusion. Restart Biniou to see them in the models list.
