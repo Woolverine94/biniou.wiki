@@ -1,4 +1,4 @@
-![pix2pix](https://github.com/Woolverine94/biniou/assets/146110286/fbaa0b9d-43a3-448b-bc5d-420e64581773)
+[![pix2pix](https://github.com/Woolverine94/biniou/assets/146110286/fbaa0b9d-43a3-448b-bc5d-420e64581773)](https://github.com/Woolverine94/biniou/assets/146110286/fbaa0b9d-43a3-448b-bc5d-420e64581773)
 ## Informations
   * **Module :** Instructpix2pix
   * **Function :** Edit an input image with instructions from a prompt and a negative prompt using [Instructpix2pix](https://github.com/timothybrooks/instruct-pix2pix)
