@@ -25,5 +25,5 @@
       - [Harmonai](Harmonai)
       - [Bark](Bark)
     + Video
-      - Modelscope txt2vid
-      - Text2Video-Zero
+      - [Modelscope txt2vid](Modelscope-txt2vid)
+      - [Text2Video-Zero](https://github.com/Woolverine94/biniou/wiki/Text2Video%E2%80%90Zero)
