@@ -12,7 +12,7 @@
     - (optional) Modify the settings to select a model and a voice
     - Click the Generate button
     - After generation, generated audio is available to listen in the Generated speech field.
-## Tips : 
+## Tips 
 You can add modifications to the generated voices, by adding the following in your prompts : 
   * [laughter]
   * [laughs]
