@@ -1,3 +1,4 @@
+![controlnet](https://github.com/Woolverine94/biniou/assets/146110286/2b3dd92f-e9ad-4d2f-a2f7-caf2428856b9)
 ## Informations
   * **Module :** ControlNet
   * **Function :** Generate images from a prompt, a negative prompt and a control image using [Stable Diffusion](https://stability.ai/stablediffusion) and [ControlNet](https://stablediffusionweb.com/ControlNet)
