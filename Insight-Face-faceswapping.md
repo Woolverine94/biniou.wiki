@@ -1,4 +1,4 @@
-![faceswap](https://github.com/Woolverine94/biniou/assets/146110286/60f02c7c-6a17-4582-be22-4c74050be6a5)
+![faceswap](https://github.com/Woolverine94/biniou/assets/146110286/d27ae3b8-ae7d-4d80-95c0-17c6e6d3437c)
 ## Informations
   * **Module :** Faceswap
   * **Function :** Swap faces between images (source -> target) using [Insight Face](https://github.com/deepinsight/insightface) et [Onnx runtime](https://github.com/microsoft/onnxruntime)
