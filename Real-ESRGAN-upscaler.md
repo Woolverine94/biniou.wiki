@@ -1,4 +1,4 @@
-<a href="https://github.com/Woolverine94/biniou/assets/146110286/266f9f95-c4d6-4d62-beff-69e75b68afbe" target="_blank">![Real ESRGAN](https://github.com/Woolverine94/biniou/assets/146110286/266f9f95-c4d6-4d62-beff-69e75b68afbe)</a>
+[![Real ESRGAN](https://github.com/Woolverine94/biniou/assets/146110286/266f9f95-c4d6-4d62-beff-69e75b68afbe)](https://github.com/Woolverine94/biniou/assets/146110286/266f9f95-c4d6-4d62-beff-69e75b68afbe)
 ##
  Informations
   * **Module :** Real ESRGAN
