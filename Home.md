@@ -20,10 +20,10 @@
       - [Real ESRGAN upscaler](Real-ESRGAN-upscaler)
       - [GFPGAN face restoration](GFPGAN-face-restoration)
     + Audio
-      - Musicgen
-      - Audiogen
-      - Harmonai
-      - Bark
+      - [MusicGen](MusicGen)
+      - [AudioGen](AudioGen)
+      - [Harmonai](Harmonai)
+      - [Bark](Bark)
     + Video
       - Modelscope txt2vid
-       - Text2Video-Zero
+      - Text2Video-Zero
