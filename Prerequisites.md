@@ -15,7 +15,7 @@
   - Storage requirements :
     - for Linux : around 100GB for installation including all defaults models.
     - for Windows : around 100GB for installation including all defaults models.
-    - for Windows : around 100GB for installation including all defaults models.     
+    - for macOS : around ??GB for installation including all defaults models.     
   - Storage type : SSD Nvme
   - Internet access (required only for installation) : unlimited bandwith optical fiber internet access
 
