@@ -1,3 +1,7 @@
+![Musicgen](https://github.com/Woolverine94/biniou/assets/146110286/1467cebd-6e07-4b3b-9b84-f0af90449b92)
+
+[musicgen.webm](https://github.com/Woolverine94/biniou/assets/146110286/0a55883b-cec9-4e92-a7be-9fab3441f4f8)
+
 ## Informations
   * **Module :** MusicGen
   * **Function :** Generate music from a prompt, using [MusicGen](https://github.com/facebookresearch/audiocraft)
