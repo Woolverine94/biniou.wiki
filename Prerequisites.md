@@ -7,7 +7,7 @@
     - for Windows : at least 30GB for installation without models.
     - for macOS : at least ??GB for installation without models.
   - Storage type : SSD (HDD has not been tested)
-  - Internet access : unlimited bandwith optical fiber internet access (required only for installation)
+  - Internet access (required only for installation) : unlimited bandwith optical fiber internet access
 
 * **Recommended hardware :**
   - Massively multicore 64bit CPU
@@ -17,7 +17,7 @@
     - for Windows : around 100GB for installation including all defaults models.
     - for Windows : around 100GB for installation including all defaults models.     
   - Storage type : SSD Nvme
-  - Internet access : unlimited bandwith optical fiber internet access (required only for installation)
+  - Internet access (required only for installation) : unlimited bandwith optical fiber internet access
 
 * **Operating system :**
   - a 64 bit OS :
