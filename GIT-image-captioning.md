@@ -1,3 +1,5 @@
+![Captioning](https://github.com/Woolverine94/biniou/assets/146110286/0a5084d4-ea36-4a70-bd8c-ccca5f7abd53)
+
 ## Informations
   * **Module :** Image Captioning
   * **Function :** Caption an image by a simple description of it using GIT
