@@ -1,6 +1,4 @@
-![Musicgen](https://github.com/Woolverine94/biniou/assets/146110286/1467cebd-6e07-4b3b-9b84-f0af90449b92)
-
-[musicgen.webm](https://github.com/Woolverine94/biniou/assets/146110286/0a55883b-cec9-4e92-a7be-9fab3441f4f8)
+[![Musicgen](https://github.com/Woolverine94/biniou/assets/146110286/1467cebd-6e07-4b3b-9b84-f0af90449b92)](https://github.com/Woolverine94/biniou/assets/146110286/1467cebd-6e07-4b3b-9b84-f0af90449b92)
 
 ## Informations
   * **Module :** MusicGen
@@ -18,3 +16,8 @@
     - (optional) Modify the settings to use another model or change audio duration
     - Click the Generate button
     - After generation, generated music is available to listen in the Generated music field.
+## Examples
+  * **Prompt :** *90s rock song with loud guitar and heavy drums*
+  * **Output(s) :**
+
+[musicgen.webm](https://github.com/Woolverine94/biniou/assets/146110286/0a55883b-cec9-4e92-a7be-9fab3441f4f8)
