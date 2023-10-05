@@ -13,7 +13,7 @@
     - Click the Generate button
     - After generation, generated sound is available to listen in the Generated sound field.
 ## Examples
-  * **Input(s) :** *dog barking, sirens of an emergency vehicle, footsteps in a corridor*
+  * **Prompt :** *dog barking, sirens of an emergency vehicle, footsteps in a corridor*
   * **Output(s) :**
 
 [audiogen.webm](https://github.com/Woolverine94/biniou/assets/146110286/5d720b8c-0ccb-4b21-8f8d-e5aa7bf12881)
