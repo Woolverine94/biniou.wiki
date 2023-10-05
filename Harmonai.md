@@ -1,12 +1,5 @@
 [![Harmonai](https://github.com/Woolverine94/biniou/assets/146110286/7c944fa2-9f9d-472d-a82c-dd1f7ec00d4b)](https://github.com/Woolverine94/biniou/assets/146110286/7c944fa2-9f9d-472d-a82c-dd1f7ec00d4b)
 
-
-## Examples
-  * **Input(s) :** *None*
-  * **Output(s) :**
- 
-[Harmonai.webm](https://github.com/Woolverine94/biniou/assets/146110286/1f7ca82c-050d-404a-90f6-0dfa889209aa)
-
 ## Informations
   * **Module :** Harmonai
   * **Function :** Generate audio from a specific model using [Harmonai](https://www.harmonai.org/)
@@ -24,3 +17,8 @@
     - (optional) Modify the settings to change audio duration
     - Click the Generate button
     - After generation, generated audio is available to listen in the Output field.
+## Examples
+  * **Input(s) :** *None*
+  * **Output(s) :**
+ 
+[Harmonai.webm](https://github.com/Woolverine94/biniou/assets/146110286/1f7ca82c-050d-404a-90f6-0dfa889209aa)
