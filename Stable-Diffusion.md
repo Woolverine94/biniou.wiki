@@ -19,3 +19,12 @@
     - After generation, generated images are displayed in the gallery. Save them individually or create a downloadable zip of the whole gallery.
   * **Models :**
     - You could place [huggingface.co](https://huggingface.co/) or [civitai.com](https://www.civitai.com/) Stable diffusion based safetensors models in the directory ./biniou/models/Stable Diffusion. Restart Biniou to see them in the models list.
+## Examples
+  * **Prompt :** *a cute kitten playing with a ball, dynamic pose, close-up cinematic still, photo realistic, ultra quality, 4k uhd, perfect lighting, HDR, bokeh*
+  * **Negative prompt :** *out of frame, bad quality, medium quality, blurry, ugly, duplicate, text, characters, logo*
+  * **Output(s) :**
+
+[![0_image](https://github.com/Woolverine94/biniou/assets/146110286/31ad184a-44a3-4fef-a6e5-37b3a8a3838b)](https://github.com/Woolverine94/biniou/assets/146110286/31ad184a-44a3-4fef-a6e5-37b3a8a3838b)
+[![1_image](https://github.com/Woolverine94/biniou/assets/146110286/0f1288f6-fb67-41c1-a12b-f3356a59796f)](https://github.com/Woolverine94/biniou/assets/146110286/0f1288f6-fb67-41c1-a12b-f3356a59796f)
+[![2_image](https://github.com/Woolverine94/biniou/assets/146110286/75b03898-47ae-4a06-8dce-0aa33fcef01d)](https://github.com/Woolverine94/biniou/assets/146110286/75b03898-47ae-4a06-8dce-0aa33fcef01d)
+[![3_image](https://github.com/Woolverine94/biniou/assets/146110286/6c8fea40-c49a-40c0-a206-9776266f41e4)](https://github.com/Woolverine94/biniou/assets/146110286/6c8fea40-c49a-40c0-a206-9776266f41e4)
