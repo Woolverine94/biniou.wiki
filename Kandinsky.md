@@ -7,7 +7,6 @@
   * **HF model page :** 
     - [kandinsky-community/kandinsky-2-2-decoder](https://huggingface.co/kandinsky-community/kandinsky-2-2-decoder)
     - [kandinsky-community/kandinsky-2-1](https://huggingface.co/kandinsky-community/kandinsky-2-1)
-
 ## Help
   * **Usage :**
     - Fill the prompt with what you want to see in your output image
@@ -15,3 +14,8 @@
     - (optional) Modify the settings to use another model, generate several images in a single run or change dimensions of the outputs
     - Click the generate button
     - After generation, generated images are displayed in the gallery. Save them individually or create a downloadable zip of the whole gallery.
+## Examples
+  * **Prompt :** *An alien cheeseburger creature eating itself, claymation, cinematic, moody lighting*
+  * **Negative prompt :** *low quality, bad quality*
+  * **Output(s) :**
+
