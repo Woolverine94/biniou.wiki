@@ -15,3 +15,16 @@
     - (optional) Modify the settings to desactivate GFPGAN faces restoration
     - Click the Generate button
     - After generation, generated images are displayed in the gallery. Save them individually or create a downloadable zip of the whole gallery.
+## Examples
+  * **Source image :** 
+
+![Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched_grande](https://github.com/Woolverine94/biniou/assets/146110286/a6cf0ed5-1e83-4638-8cea-7e0f4413bd23)
+
+  * **Target image :** 
+
+![1665_Girl_with_a_Pearl_Earring](https://github.com/Woolverine94/biniou/assets/146110286/2da1c53d-e74c-41a7-ae8d-e0a2eaab8e96)
+
+  * **Output(s) :**
+
+![image](https://github.com/Woolverine94/biniou/assets/146110286/ac66a8b9-5100-43b3-b2a4-aef6f339077e)
+
