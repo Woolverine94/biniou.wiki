@@ -22,7 +22,7 @@
   * **Models :**
     - You could place [huggingface.co](https://huggingface.co/) or [civitai.com](https://www.civitai.com/) Stable diffusion based safetensors models in the directory /biniou/models/Stable Diffusion. Restart Biniou to see them in the models list.
 ## Examples
-  * **Input image :** 
+  * **Input sketch :** 
 
 ![4_image](https://github.com/Woolverine94/biniou/assets/146110286/197be30c-e1b6-442c-941a-0536a73f0222)
 
