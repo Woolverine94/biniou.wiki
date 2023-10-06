@@ -1,3 +1,5 @@
+
+
 ## Informations
   * **Module :** Whisper
   * **Function :** Transcribe/translate audio to text with [whisper](https://openai.com/research/whisper)
@@ -17,3 +19,17 @@
     - (optional) modify settings to use another model, or generate SRT-formated subtitles
     - Click the Generate button
     - After generation, audio transcription is displayed in the Output text field
+## Examples
+
+  * **Input type :** *Audio*
+  * **Input Language :** *English*
+  * **Audio input :**
+
+[Bark.webm](https://github.com/Woolverine94/biniou/assets/146110286/b3c3f72e-78e4-4b75-8d1a-2717cf0fb9c1)
+
+  * **Task :** *Transcribe*
+
+  * **Output(s) :**
+```
+ Uh, hello, my name is Binio, uh, I'm a self-hosted web-u, or several generative artificial intelligence, and I'm looking forward working with you.
+```
