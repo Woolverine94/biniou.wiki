@@ -1,3 +1,5 @@
+[![nllb](https://github.com/Woolverine94/biniou/assets/146110286/f9a2cd08-4b73-478f-98fd-c65790c94c9b)](https://github.com/Woolverine94/biniou/assets/146110286/f9a2cd08-4b73-478f-98fd-c65790c94c9b)
+
 ## Informations
   * **Module :** nllb translation
   * **Function :** Translate text with [nllb](https://ai.meta.com/research/no-language-left-behind/)
