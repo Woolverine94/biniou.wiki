@@ -1,6 +1,6 @@
 [![Real ESRGAN](https://github.com/Woolverine94/biniou/assets/146110286/266f9f95-c4d6-4d62-beff-69e75b68afbe)](https://github.com/Woolverine94/biniou/assets/146110286/266f9f95-c4d6-4d62-beff-69e75b68afbe)
-##
- Informations
+
+## Informations
   * **Module :** Real ESRGAN
   * **Function :** Upscale x2, x4 or x8 using [Real ESRGAN](https://github.com/xinntao/Real-ESRGAN)
   * **Input(s) :** Input image
