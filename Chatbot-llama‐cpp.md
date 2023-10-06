@@ -24,7 +24,7 @@
   * **Context size :** *1024*
   * **Prompt :** *Give me a list of 10 originals birthday gifts ideas for my wife.*
   * **Output(s) :**
-```
+
 1. A customized photo album with pictures of the two of you throughout your relationship. This can be created online or by hiring a professional photographer to do it.
 
 2. An evening at a spa where she can relax and unwind. Many spas offer couples packages for birthdays, so consider booking one for her.
@@ -44,4 +44,3 @@
 9. Finally, consider spending the day doing an activity that she loves but you haven't had time to do together lately. It could be painting, hiking, golfing – whatever makes her happy.
 
 10. Lastly, don't forget about thoughtful gifts like a new book, music album, or tickets to an upcoming event that she's been wanting to see. Remember, it's the thought that counts!
-```
