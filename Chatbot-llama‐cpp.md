@@ -11,7 +11,6 @@
     - [TheBloke/Airoboros-L2-13B-2.1-GGUF](https://huggingface.co/TheBloke/Airoboros-L2-13B-2.1-GGUF)
     - [TheBloke/CodeLlama-13B-Instruct-GGUF](https://huggingface.co/TheBloke/CodeLlama-13B-Instruct-GGUF)
 
-
 ## Help
   * **Usage :**<br/>
     - Type your request in the Input textbox field
@@ -20,3 +19,29 @@
     - Click the Continue button to complete the last reply.<br/><br/>
   * **Models :**
     - You could place llama-cpp compatible .gguf models in the directory biniou/models/llamacpp. Restart Biniou to see them in the models list.
+## Examples
+  * **Max tokens :** *512*
+  * **Context size :** *1024*
+  * **Prompt :** *Give me a list of 10 originals birthday gifts ideas for my wife.*
+  * **Output(s) :**
+```
+1. A customized photo album with pictures of the two of you throughout your relationship. This can be created online or by hiring a professional photographer to do it.
+
+2. An evening at a spa where she can relax and unwind. Many spas offer couples packages for birthdays, so consider booking one for her.
+
+3. A handwritten letter expressing your love and appreciation for everything she does. It doesn't have to be long or complex; just make sure it comes from the heart.
+
+4. A gift certificate to her favorite restaurant or a new food experience, such as cooking classes or a food tasting event.
+
+5. A unique piece of jewelry designed specifically for her. You can find many online stores that offer customized jewelry at affordable prices.
+
+6. A framed print of your favorite photograph together. This is another way to showcase your love and memories together in a tangible form.
+
+7. A weekend getaway to somewhere special. Whether it's a cozy cabin in the woods or a beachfront hotel, surprise her with a trip she'll never forget.
+
+8. If money is tight, consider giving her a gift card from her favorite store or a gift certificate for something you know she wants. Personalized gifts don't have to break the bank!
+
+9. Finally, consider spending the day doing an activity that she loves but you haven't had time to do together lately. It could be painting, hiking, golfing – whatever makes her happy.
+
+10. Lastly, don't forget about thoughtful gifts like a new book, music album, or tickets to an upcoming event that she's been wanting to see. Remember, it's the thought that counts!
+```
