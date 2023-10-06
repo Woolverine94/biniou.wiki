@@ -19,3 +19,7 @@
   * **Negative prompt :** *low quality, bad quality*
   * **Output(s) :**
 
+![0_image](https://github.com/Woolverine94/biniou/assets/146110286/00814b5e-3c57-4654-b353-e60162eb0146)
+![1_image](https://github.com/Woolverine94/biniou/assets/146110286/bdd6cb26-44d1-4324-a38b-22538903b487)
+![2_image](https://github.com/Woolverine94/biniou/assets/146110286/8b701396-d523-4bde-a4fb-f3b927850033)
+![3_image](https://github.com/Woolverine94/biniou/assets/146110286/8e8de02c-b500-4793-a35b-5c8787f4a131)
