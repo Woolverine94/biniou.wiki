@@ -2,7 +2,7 @@
 ##
  Informations
   * **Module :** Real ESRGAN
-  * **Function :** Upscale x4 using [Real ESRGAN](https://github.com/xinntao/Real-ESRGAN)
+  * **Function :** Upscale x2, x4 or x8 using [Real ESRGAN](https://github.com/xinntao/Real-ESRGAN)
   * **Input(s) :** Input image
   * **Output(s) :** Upscaled image
   * **HF model page :**
