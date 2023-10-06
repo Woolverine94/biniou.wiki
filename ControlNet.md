@@ -33,3 +33,21 @@
     - After generation, generated images are displayed in the gallery. Save them individually or create a downloadable zip of the whole gallery
   * **Models :**
     - You could place [huggingface.co](https://huggingface.co/) or [civitai.com](https://www.civitai.com/) Stable diffusion based safetensors models in the directory ./biniou/models/Stable Diffusion. Restart Biniou to see them in the models list.
+## Examples
+  * **Input image :** 
+
+![Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched_grande](https://github.com/Woolverine94/biniou/assets/146110286/a6cf0ed5-1e83-4638-8cea-7e0f4413bd23)
+
+  * **Pre-processor :** *lineart_anime*
+  * **Control image :** 
+
+![04_CTRLNET](https://github.com/Woolverine94/biniou/assets/146110286/d9e73af1-d1ad-44e0-bd6f-b159006c6c7a)
+
+  * **Prompt :** *a fashion modern woman, seated in an outdoor cafe, background is a nice french village plaza, POV RAW photo, best quality, masterpiece, photo realistic, ultra realistic, highly detailed, intricate, aesthetic, detailed skin, detailed face, detailed eyes, detailed shadow, sharp, perfect lighting, volumetric lighting, ray-tracing*
+  * **Negative prompt :** *out of frame, bad quality, blurry, ugly, (bad hands, ugly hands:1.3), (bad faces, ugly faces:1.3), deformation, mutilation*
+  * **Output(s) :**
+
+![00_CTRLNET](https://github.com/Woolverine94/biniou/assets/146110286/1ea244f5-506e-412e-83ba-382de702aa54)
+![01_CTRLNET](https://github.com/Woolverine94/biniou/assets/146110286/cf9a0a24-d2af-412e-8c2f-65367743c41e)
+![02_CTRLNET](https://github.com/Woolverine94/biniou/assets/146110286/8d476575-29d6-476f-9bde-321f2e88759d)
+![03_CTRLNET](https://github.com/Woolverine94/biniou/assets/146110286/361b7f7d-a6e6-422d-897b-e05c239127b4)
