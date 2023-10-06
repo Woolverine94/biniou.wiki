@@ -1,4 +1,4 @@
-![Whisper](https://github.com/Woolverine94/biniou/assets/146110286/6065cc9b-76b5-4a17-bd9e-f716442317a7)
+[![Whisper](https://github.com/Woolverine94/biniou/assets/146110286/6065cc9b-76b5-4a17-bd9e-f716442317a7)](https://github.com/Woolverine94/biniou/assets/146110286/6065cc9b-76b5-4a17-bd9e-f716442317a7)
 
 ## Informations
   * **Module :** Whisper
@@ -30,6 +30,5 @@
   * **Task :** *Transcribe*
 
   * **Output(s) :**
-```
+
  Uh, hello, my name is Binio, uh, I'm a self-hosted web-u, or several generative artificial intelligence, and I'm looking forward working with you.
-```
