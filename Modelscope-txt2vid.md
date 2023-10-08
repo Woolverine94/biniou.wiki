@@ -21,4 +21,4 @@
   * **Negative prompt :** *out of frame, ugly*
   * **Output(s) :**
 
-Uploading 1696724392.2519178.mp4…
+[1696724392.2519178.[320p.vp9.none].webm](https://github.com/Woolverine94/biniou/assets/146110286/c6fe4075-61a6-4e00-8cde-ce8c2618b0b0)
