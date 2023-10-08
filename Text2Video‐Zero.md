@@ -17,3 +17,9 @@
     - After generation, generated video is displayed in the Generated video field.
   * **Models :**
     - You could place [huggingface.co](https://huggingface.co/) or [civitai.com](https://www.civitai.com/) Stable diffusion based safetensors models in the directory /biniou/models/Stable Diffusion. Restart Biniou to see them in the models list.
+## Examples
+  * **Prompt :** *a panda is playing guitar on Times Square*
+  * **Negative prompt :** *out of frame, ugly*
+  * **Output(s) :**
+
+[text2video-zero.webm](https://github.com/Woolverine94/biniou/assets/146110286/06710fcf-6eb3-4876-8344-230cc02bdcb4)
