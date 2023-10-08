@@ -6,6 +6,7 @@
   * **Input(s) :** Input text
   * **Output(s) :** Output text
   * **HF models pages :**
+    - [TheBloke/CollectiveCognition-v1.1-Mistral-7B-GGUF](https://huggingface.co/TheBloke/CollectiveCognition-v1.1-Mistral-7B-GGUF)
     - [TheBloke/Vigogne-2-7B-Instruct-GGUF](https://huggingface.co/TheBloke/Vigogne-2-7B-Instruct-GGUF)
     - [TheBloke/Vigogne-2-13B-Instruct-GGUF](https://huggingface.co/TheBloke/Vigogne-2-13B-Instruct-GGUF)
     - [TheBloke/Airoboros-L2-7B-2.1-GGUF](https://huggingface.co/TheBloke/Airoboros-L2-7B-2.1-GGUF)
