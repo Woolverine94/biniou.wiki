@@ -1,3 +1,6 @@
+[![text2video-zero](https://github.com/Woolverine94/biniou/assets/146110286/2763c53a-b4dc-452f-8d98-c5bd710800a9)](https://github.com/Woolverine94/biniou/assets/146110286/2763c53a-b4dc-452f-8d98-c5bd710800a9)
+
+
 ## Informations
   * **Module :** Text2Video-Zero
   * **Function :** Generate video from a prompt and a negative prompt using [Text2Video-Zero](https://github.com/Picsart-AI-Research/Text2Video-Zero) with [Stable Diffusion](https://stability.ai/stablediffusion) Models
