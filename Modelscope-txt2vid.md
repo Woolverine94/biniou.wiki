@@ -21,4 +21,4 @@
   * **Negative prompt :** *out of frame, ugly*
   * **Output(s) :**
 
-[1696724392.2519178.[320p.vp9.none].webm](https://github.com/Woolverine94/biniou/assets/146110286/c6fe4075-61a6-4e00-8cde-ce8c2618b0b0)
+[modelscope.webm](https://github.com/Woolverine94/biniou/assets/146110286/8ae2c4f5-d4ca-47d3-97ce-81c844c034c2)
