@@ -1,4 +1,4 @@
-
+[![vid2vid_ze](https://github.com/Woolverine94/biniou/assets/146110286/14b7ac7e-7ba6-413e-ae5c-980fd627d3d7)](https://github.com/Woolverine94/biniou/assets/146110286/14b7ac7e-7ba6-413e-ae5c-980fd627d3d7)
 
 ## Informations
 * **Module :** Video Instruct-Pix2Pix
@@ -15,7 +15,7 @@
   - (optional) Modify the settings to change the number of frames to process (default=8) or the fps of the output
   - Click the Generate button
   - After generation, generated video is displayed in the Generated video field.
-Examples : [Instructpix2pix : Learning to Follow Image Editing Instructions](https://www.timothybrooks.com/instruct-pix2pix/)
+* **Examples :** [Instructpix2pix : Learning to Follow Image Editing Instructions](https://www.timothybrooks.com/instruct-pix2pix/)
 ## Examples
   * **Input video :**
 
