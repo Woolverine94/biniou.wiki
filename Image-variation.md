@@ -1,5 +1,7 @@
 [![Image variation](https://github.com/Woolverine94/biniou/assets/146110286/4ebd3509-c3a4-4c88-af5e-2d69878a3a7c)](https://github.com/Woolverine94/biniou/assets/146110286/4ebd3509-c3a4-4c88-af5e-2d69878a3a7c)
 
+⚠️ *This module requires **at least** 16GB RAM* ⚠️
+
 ## Informations
 * **Module :** Image variation
 * **Function :** Generate variations of an input image using [Stable Diffusion](https://stability.ai/stablediffusion)
