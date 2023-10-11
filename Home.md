@@ -14,6 +14,7 @@
       - [Stable Diffusion](Stable-Diffusion)
       - [Kandinsky](Kandinsky)
       - [img2img](img2img)
+      - [Image variation](Image-variation)
       - [Instruct pix2pix](Instruct-pix2pix)
       - [inpaint](inpaint)
       - [ControlNet](ControlNet)
