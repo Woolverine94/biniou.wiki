@@ -1,5 +1,7 @@
 [![vid2vid_ze](https://github.com/Woolverine94/biniou/assets/146110286/14b7ac7e-7ba6-413e-ae5c-980fd627d3d7)](https://github.com/Woolverine94/biniou/assets/146110286/14b7ac7e-7ba6-413e-ae5c-980fd627d3d7)
 
+⚠️ *This module requires **at least** 16GB RAM* ⚠️
+
 ## Informations
 * **Module :** Video Instruct-Pix2Pix
 * **Function :** Edit an input video with instructions from a prompt and a negative prompt using [Instructpix2pix](https://github.com/timothybrooks/instruct-pix2pix) and [Text2Video-Zero](https://github.com/Picsart-AI-Research/Text2Video-Zero)
