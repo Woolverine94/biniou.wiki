@@ -1,5 +1,7 @@
 [![Modelscope](https://github.com/Woolverine94/biniou/assets/146110286/56e69110-d333-4777-81f5-73f20d984cc1)](https://github.com/Woolverine94/biniou/assets/146110286/56e69110-d333-4777-81f5-73f20d984cc1)
 
+⚠️ *This module requires **at least** 16GB RAM* ⚠️
+
 ## Informations
   * **Module :** Modelscope
   * **Function :** Generate video from a prompt and a negative prompt using [Modelscope](https://github.com/modelscope/modelscope)
