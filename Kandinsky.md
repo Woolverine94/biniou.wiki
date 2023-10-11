@@ -1,4 +1,7 @@
 [![Kandinsky](https://github.com/Woolverine94/biniou/assets/146110286/bfc11b89-3328-46e0-b933-99ab22e08640)](https://github.com/Woolverine94/biniou/assets/146110286/bfc11b89-3328-46e0-b933-99ab22e08640)
+
+⚠️ *This module requires **at least** 16GB RAM* ⚠️
+
 ## Informations
   * **Module :** Kandinsky
   * **Function :** Generate images from a prompt and a negative prompt using [Kandinsky](https://github.com/ai-forever/Kandinsky-2)
