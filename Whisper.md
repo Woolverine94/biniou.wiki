@@ -1,5 +1,7 @@
 [![Whisper](https://github.com/Woolverine94/biniou/assets/146110286/6065cc9b-76b5-4a17-bd9e-f716442317a7)](https://github.com/Woolverine94/biniou/assets/146110286/6065cc9b-76b5-4a17-bd9e-f716442317a7)
 
+⚠️ *This module requires **at least** 16GB RAM* ⚠️
+
 ## Informations
   * **Module :** Whisper
   * **Function :** Transcribe/translate audio to text with [whisper](https://openai.com/research/whisper)
