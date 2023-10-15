@@ -1,5 +1,7 @@
 ![outpaint](https://github.com/Woolverine94/biniou/assets/146110286/156018b9-604a-4e11-b0ea-183b0ad70764)
 
+⚠️ *This module requires **at least** 16GB RAM* ⚠️
+
 ## Informations
 * **Module :** outpaint
 * **Function :** Outpaint an input image, by defining borders and using a prompt and a negative prompt, with [Stable Diffusion](https://stability.ai/stablediffusion)
