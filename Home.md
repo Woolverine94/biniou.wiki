@@ -4,6 +4,7 @@
   * [Prerequisites](Prerequisites)
   * [Installation](Installation)
   * [Using biniou](Using-biniou)
+  * [Good to know](Good-to-know)
   * Modules
     + Text
       - [Chatbot llama-cpp](https://github.com/Woolverine94/biniou/wiki/Chatbot-llama%E2%80%90cpp)
