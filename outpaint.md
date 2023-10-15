@@ -1,3 +1,5 @@
+![outpaint](https://github.com/Woolverine94/biniou/assets/146110286/156018b9-604a-4e11-b0ea-183b0ad70764)
+
 ## Informations
 * **Module :** outpaint
 * **Function :** Outpaint an input image, by defining borders and using a prompt and a negative prompt, with [Stable Diffusion](https://stability.ai/stablediffusion)
@@ -23,9 +25,11 @@
 ![Woolverine94](https://github.com/Woolverine94/biniou/assets/146110286/bc0a3f68-fbd7-4b5f-9fe7-d40a3e662912)
 
   * **Top :** *0*
-  * **Bottom :** *512*
+  * **Bottom :** *256*
   * **Left :** *0*
   * **Right :** *0*
-  * **Prompt :** *a honey badger wearing a red sweater, in the forest, RAW photo, best quality, masterpiece, photo realistic, ultra realistic,  highly detailed, intricate*
+  * **Prompt :** *a honey badger with a red sweater riding a bicycle*
   * **Negative prompt :** *None*
   * **Output(s) :**
+
+![image5](https://github.com/Woolverine94/biniou/assets/146110286/0b1a8d8a-0bad-4474-baab-5178ad22f133)
