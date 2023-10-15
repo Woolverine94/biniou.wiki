@@ -10,7 +10,7 @@
       - [GIT image captioning](GIT-image-captioning)
       - [Whisper](Whisper)
       - [nllb translation](nllb-translation)
-    + Images
+    + Image
       - [Stable Diffusion](Stable-Diffusion)
       - [Kandinsky](Kandinsky)
       - [img2img](img2img)
