@@ -17,6 +17,7 @@
       - [Image variation](Image-variation)
       - [Instruct pix2pix](Instruct-pix2pix)
       - [inpaint](inpaint)
+      - [outpaint](outpaint)
       - [ControlNet](ControlNet)
       - [Insight Face faceswapping](Insight-Face-faceswapping)
       - [Real ESRGAN upscaler](Real-ESRGAN-upscaler)
