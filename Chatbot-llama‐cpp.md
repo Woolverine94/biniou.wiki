@@ -1,4 +1,4 @@
-[![llamacpp](https://github.com/Woolverine94/biniou/assets/146110286/a5eeb197-72c2-4f24-9c63-679a24dd55ca)](https://github.com/Woolverine94/biniou/assets/146110286/a5eeb197-72c2-4f24-9c63-679a24dd55ca)
+[![chatbot](https://github.com/Woolverine94/biniou/assets/146110286/5016e9de-d066-4b33-bc7a-6e5ffa5eabd9)](https://github.com/Woolverine94/biniou/assets/146110286/5016e9de-d066-4b33-bc7a-6e5ffa5eabd9)
 
 ## Informations
   * **Module :** Llama-cpp
