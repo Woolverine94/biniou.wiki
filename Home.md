@@ -14,6 +14,7 @@
     + Image
       - [Stable Diffusion](Stable-Diffusion)
       - [Kandinsky](Kandinsky)
+      - [LCM](Latent-Consistency-Models)
       - [img2img](img2img)
       - [Image variation](Image-variation)
       - [Instruct pix2pix](Instruct-pix2pix)
