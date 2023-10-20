@@ -1,0 +1,23 @@
+
+
+## Informations
+  * **Module :** LCM
+  * **Function :** Generate images from a prompt using [LCM (Latent Consistency Model)](https://github.com/luosiallen/latent-consistency-model)
+  * **Input(s) :** Prompt
+  * **Output(s) :** Image(s)
+  * **HF model page :** [SimianLuo/LCM_Dreamshaper_v7](https://huggingface.co/SimianLuo/LCM_Dreamshaper_v7)
+## Help
+  * **Usage :**
+    - Fill the prompt with what you want to see in your output image
+    - (optional) Modify the settings to generate several images in a single run or change dimensions of the outputs
+    - Click the Generate button
+    - After generation, generated images are displayed in the gallery. Save them individually or create a downloadable zip of the whole gallery.
+## Examples 
+  * **Prompt :** *a cute kitten dressed as a businessman, seated at his desk, RAW photo, photo realistic, best quality, masterpiece, ultra realistic, intricate, insane details, aesthetic, volumetric lighting, raytracing*
+  * **Steps :** *4 (default setting)*
+  * **Output(s) :** 
+
+![0_image](https://github.com/Woolverine94/biniou/assets/146110286/7cc4120a-4e96-45e8-9e31-2db110945c81)
+![1_image](https://github.com/Woolverine94/biniou/assets/146110286/f9a17fe1-1162-4081-b325-19112d75c748)
+![2_image](https://github.com/Woolverine94/biniou/assets/146110286/b8f3ec04-ef9a-4335-bbef-66d6cce5eb82)
+![3_image](https://github.com/Woolverine94/biniou/assets/146110286/fa8a42ee-9423-4918-bf91-e0ce2002f9ad)
