@@ -34,5 +34,5 @@
       - [Text2Video-Zero](https://github.com/Woolverine94/biniou/wiki/Text2Video%E2%80%90Zero)
       - [Video Instruct-pix2pix](https://github.com/Woolverine94/biniou/wiki/Video-Instruct%E2%80%90pix2pix)
     + 3d
-      - [Shap-E txt2shape](Modelscope-txt2vid)
+      - [Shap-E txt2shape]()
   * [Updates archive](Updates-archive)
