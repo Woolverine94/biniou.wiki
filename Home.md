@@ -35,4 +35,5 @@
       - [Video Instruct-pix2pix](https://github.com/Woolverine94/biniou/wiki/Video-Instruct%E2%80%90pix2pix)
     + 3d
       - [Shap-E txt2shape](https://github.com/Woolverine94/biniou/wiki/Shap%E2%80%90E-txt2shape)
+      - [Shap-E img2shape](https://github.com/Woolverine94/biniou/wiki/Shap%E2%80%90E-img2shape)
   * [Updates archive](Updates-archive)
