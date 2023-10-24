@@ -1,5 +1,6 @@
 [![img2shape](https://github.com/Woolverine94/biniou/assets/146110286/3bacbf88-604d-415f-a8ed-6afd67cc5682)](https://github.com/Woolverine94/biniou/assets/146110286/3bacbf88-604d-415f-a8ed-6afd67cc5682)
 
+⚠️ *This module requires **at least** 16GB RAM* ⚠️
 ## Informations
   * **Module :** img2shape
   * **Function :** Generate 3d animated gif or 3d mesh object from an imput image using [Shap-E](https://github.com/openai/shap-e)
