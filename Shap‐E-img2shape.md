@@ -23,4 +23,4 @@
   * **Output type :** *gif*
   * **Output(s) :**
 
- 
+![img2shape](https://github.com/Woolverine94/biniou/assets/146110286/b02ff941-4b6e-49c5-92ad-ba176eb632bf)
