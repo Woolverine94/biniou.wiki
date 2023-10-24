@@ -17,6 +17,9 @@
 
 ## Examples :
   * **Image input :**
+
+![burger_whitebg](https://github.com/Woolverine94/biniou/assets/146110286/683194a9-0fd4-47db-86c6-1710fac89f4c)
+
   * **Output type :** *gif*
   * **Output(s) :**
 
