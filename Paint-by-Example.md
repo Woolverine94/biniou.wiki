@@ -1,5 +1,6 @@
 ![paintbyex](https://github.com/Woolverine94/biniou/assets/146110286/c3a10074-e6a7-46bc-8d7a-78ba84d80820)
 
+⚠️ This module requires at least 16GB RAM ⚠️
 ## Informations
   * **Module :** Paint by Example
   * **Function :** Paint the masked area of an input image from an example image using [Paint by example](https://github.com/Fantasy-Studio/Paint-by-Example) and [Stable Diffusion](https://stability.ai/stablediffusion)
