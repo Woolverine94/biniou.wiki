@@ -1,5 +1,7 @@
 [![prompt generator](https://github.com/Woolverine94/biniou/assets/146110286/68858cc2-9080-4eb1-9440-de1ca491862e)](https://github.com/Woolverine94/biniou/assets/146110286/68858cc2-9080-4eb1-9440-de1ca491862e)
 
+⚠️ *This module requires **at least** 16GB RAM for the ChatGPT output type* ⚠️
+
 ## Informations
   * **Module :** Prompt generator
   * **Function :** Create complex prompt from a simple instruction.
