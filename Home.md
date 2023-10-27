@@ -11,6 +11,7 @@
       - [GIT image captioning](GIT-image-captioning)
       - [Whisper](Whisper)
       - [nllb translation](nllb-translation)
+      - [Prompt generator](Prompt-generator)
     + Image
       - [Stable Diffusion](Stable-Diffusion)
       - [Kandinsky](Kandinsky)
