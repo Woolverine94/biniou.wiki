@@ -7,7 +7,7 @@
   * [Good to know](Good-to-know)
   * Modules
     + Text
-      - [Chatbot llama-cpp](https://github.com/Woolverine94/biniou/wiki/Chatbot-llama%E2%80%90cpp)
+      - [Chatbot llama-cpp](Chatbot-llama%E2%80%90cpp)
       - [GIT image captioning](GIT-image-captioning)
       - [Whisper](Whisper)
       - [nllb translation](nllb-translation)
