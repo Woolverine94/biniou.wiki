@@ -16,6 +16,7 @@
       - [Stable Diffusion](Stable-Diffusion)
       - [Kandinsky](Kandinsky)
       - [LCM](Latent-Consistency-Models)
+      - [Midjourney-mini](Midjourney-mini)
       - [img2img](img2img)
       - [Image variation](Image-variation)
       - [Instruct pix2pix](Instruct-pix2pix)
