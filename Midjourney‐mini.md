@@ -1,4 +1,4 @@
-![midjourney-mini](https://github.com/Woolverine94/biniou/assets/146110286/c05ed6d1-7a0b-4784-9104-d9c634c12bff)
+![midjourney-mini](https://github.com/Woolverine94/biniou/assets/146110286/2c33e2a0-b3c3-40fe-a1df-f10401dca1a6)
 
 ## Informations
   * **Module :** Midjourney-mini
