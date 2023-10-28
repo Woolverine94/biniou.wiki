@@ -1,3 +1,5 @@
+
+
 ## Informations
   * **Module :** Midjourney-mini
   * **Function :** Generate images from a prompt and a negative prompt using [Midjourney-mini](https://huggingface.co/openskyml/midjourney-mini)
