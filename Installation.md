@@ -21,6 +21,11 @@ git clone https://github.com/Woolverine94/biniou.git
 cd ./biniou
 ./install.sh
 ```
+  4. (optional) **Install** TCMalloc as root to optimize memory management :
+```bash
+apt install google-perftools
+```
+
 ## Windows 10 / Windows 11
 Windows installation has more prerequisites than linux one, and requires following softwares (that will be installed automatically during the install process) : 
   - Git 
