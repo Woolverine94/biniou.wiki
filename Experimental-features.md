@@ -4,7 +4,7 @@
     - If CUDA is enabled, using fp16 torch_dtype, which will force you to re-download the models, but half the size of them.
     - If CUDA is enabled, using cpu_offload to save as much VRAM as possible.
   * As biniou use the cpu-only PyTorch version, you **must** replace it with the default one to benefits from these changes :  
-    - On Debian 12, it could be done with something like that :
+  - On Debian 12, it could be done with something like that :
 ```bash
 cd ./biniou
 source ./env/bin/activate
