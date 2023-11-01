@@ -1,5 +1,5 @@
 ## CUDA support
-  * biniou has been thinked as a cpu-only-no-gpu-required application, but it should be really easy to make it use your NVIDIA GPU to accelerate inferences. As of commit [3ecb5c9](https://github.com/Woolverine94/biniou/commit/3ecb5c906f56ab9d488ef2d7c0a93c702d539bf4) (10/31/23), biniou will support the following experimental features **only for the Stable Diffusion image module** as a test :
+  * biniou has been thinked as a cpu-only-no-gpu-required application, but it should be really easy to make it use your NVIDIA GPU to accelerate inferences. As of commit [3ecb5c9](https://github.com/Woolverine94/biniou/commit/3ecb5c906f56ab9d488ef2d7c0a93c702d539bf4) (11/01/23), biniou will support the following experimental features **only for the Stable Diffusion image module** as a test :
     - Autodetection of CUDA device and configuration of biniou to use it
     - If CUDA is enabled, using fp16 torch_dtype, which will force you to re-download the models, but half the size of them.
     - If CUDA is enabled, using cpu_offload to save as much VRAM as possible.
