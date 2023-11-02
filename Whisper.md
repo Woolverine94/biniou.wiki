@@ -1,7 +1,5 @@
 [![Whisper](https://github.com/Woolverine94/biniou/assets/146110286/6065cc9b-76b5-4a17-bd9e-f716442317a7)](https://github.com/Woolverine94/biniou/assets/146110286/6065cc9b-76b5-4a17-bd9e-f716442317a7)
 
-⚠️ *This module requires **at least** 16GB RAM* ⚠️
-
 ## Informations
   * **Module :** Whisper
   * **Function :** Transcribe/translate audio to text with [whisper](https://openai.com/research/whisper)
@@ -13,6 +11,7 @@
     - [openai/whisper-medium](https://huggingface.co/openai/whisper-medium)
     - [openai/whisper-large](https://huggingface.co/openai/whisper-large)
     - [openai/whisper-large-v2](https://huggingface.co/openai/whisper-large-v2)
+    - [distil-whisper/distil-large-v2](https://huggingface.co/distil-whisper/distil-large-v2)
 ## Help
   * **Usage :**
     - Upload an input audio file by clicking on the Source audio field or select the micro input type and record your voice
