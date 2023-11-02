@@ -32,7 +32,7 @@ deactivate
 cd "%userprofile%\biniou"
 call venv.cmd
 pip uninstall torch torchvision torchaudio 
-pip install torch torchvision torchaudio
+pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
 ```
 
 Rollback if not working :
@@ -41,5 +41,5 @@ Rollback if not working :
 cd "%userprofile%\biniou"
 call venv.cmd
 pip uninstall torch torchvision torchaudio 
-pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
+pip install torch torchvision torchaudio
 ```
