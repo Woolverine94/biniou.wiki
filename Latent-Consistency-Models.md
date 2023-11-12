@@ -8,6 +8,7 @@
   * **Output(s) :** Image(s)
   * **HF model page :** 
     - [SimianLuo/LCM_Dreamshaper_v7](https://huggingface.co/SimianLuo/LCM_Dreamshaper_v7)
+    - [latent-consistency/lcm-ssd-1b](https://huggingface.co/latent-consistency/lcm-ssd-1b)
 ## Help
   * **Usage :**
     - Fill the prompt with what you want to see in your output image
