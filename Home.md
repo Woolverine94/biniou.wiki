@@ -30,6 +30,7 @@
       - [GFPGAN face restoration](GFPGAN-face-restoration)
     + Audio
       - [MusicGen](MusicGen)
+      - [MusicGen Melody](MusicGen-Melody)
       - [AudioGen](AudioGen)
       - [Harmonai](Harmonai)
       - [Bark](Bark)
