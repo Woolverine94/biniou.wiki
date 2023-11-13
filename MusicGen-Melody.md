@@ -1,5 +1,6 @@
 ![MusicGen Melody](https://github.com/Woolverine94/biniou/assets/146110286/d892e91b-d3d7-4ecb-bf82-d0a76a48be44)
 
+⚠️ *This module requires **at least** 16GB RAM* ⚠️
 ## Informations
   * **Module :** MusicGen Melody
   * **Function :** Generate music from a prompt with guidance from an input audio, using [MusicGen](https://github.com/facebookresearch/audiocraft)
