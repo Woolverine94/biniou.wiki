@@ -17,4 +17,10 @@
     - After generation, generated music is available to listen in the Generated music field.
 
 ## Examples
+  * **Source audio :** *Generated in MusicGen with prompt `Heavy metal with drums and electric guitars, heavy bass`*
 
+[musicgen_melody_input.webm](https://github.com/Woolverine94/biniou/assets/146110286/13ca45df-0d0f-4abe-929f-23038dc695b6)
+  * **Prompt :** *a symphonic orchestra, dynamic opera*
+  * **Output :** 
+
+[musicgen_melody_output.webm](https://github.com/Woolverine94/biniou/assets/146110286/c6522a01-1f68-4342-8626-36e63153ad53)
