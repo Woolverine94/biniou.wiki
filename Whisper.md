@@ -10,7 +10,7 @@
     - [openai/whisper-base](https://huggingface.co/openai/whisper-base)
     - [openai/whisper-medium](https://huggingface.co/openai/whisper-medium)
     - [openai/whisper-large](https://huggingface.co/openai/whisper-large)
-    - [openai/whisper-large-v2](https://huggingface.co/openai/whisper-large-v2)
+    - [openai/whisper-large-v3](https://huggingface.co/openai/whisper-large-v3)
     - [distil-whisper/distil-large-v2](https://huggingface.co/distil-whisper/distil-large-v2)
 ## Help
   * **Usage :**
