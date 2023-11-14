@@ -8,7 +8,7 @@
   * **HF models pages :**
     - [TheBloke/openchat_3.5-GGUF](https://huggingface.co/TheBloke/openchat_3.5-GGUF)
     - [TheBloke/CollectiveCognition-v1.1-Mistral-7B-GGUF](https://huggingface.co/TheBloke/CollectiveCognition-v1.1-Mistral-7B-GGUF)
-    - [TheBloke/zephyr-7B-beta-GGUF](https://huggingface.co/TheBloke/TheBloke/zephyr-7B-beta-GGUF)
+    - [TheBloke/zephyr-7B-beta-GGUF](https://huggingface.co/TheBloke/zephyr-7B-beta-GGUF)
     - [TheBloke/Yarn-Mistral-7B-128k-GGUF](https://huggingface.co/TheBloke/Yarn-Mistral-7B-128k-GGUF)
     - [TheBloke/Mistral-7B-v0.1-GGUF](https://huggingface.co/TheBloke/Mistral-7B-v0.1-GGUF)
     - [TheBloke/Vigogne-2-7B-Instruct-GGUF](https://huggingface.co/TheBloke/Vigogne-2-7B-Instruct-GGUF)
