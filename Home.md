@@ -31,6 +31,7 @@
     + Audio
       - [MusicGen](MusicGen)
       - [MusicGen Melody](MusicGen-Melody)
+      - [MusicLDM](MusicLDM)
       - [AudioGen](AudioGen)
       - [Harmonai](Harmonai)
       - [Bark](Bark)
