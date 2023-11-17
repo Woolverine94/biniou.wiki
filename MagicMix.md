@@ -13,7 +13,7 @@
   * **Usage :**
     - Upload or import an image using the Input image field
     - Set the Mix Factor field to create a balance between input image and prompt
-    - Fill the prompt with the instructions for modifying your input image. Use simple prompt instruction (e.g. "a dog"), and "remove" to exclude an element of the input image (e.g "remove dog")
+    - Fill the prompt with the instructions for modifying your input image. Use simple prompt instruction (e.g. "a dog")
     - (optional) Modify the settings to generate several images in a single run or generate several images in a single run
     - Click the Generate button
     - After generation, generated images are displayed in the gallery. Save them individually or create a downloadable zip of the whole gallery
