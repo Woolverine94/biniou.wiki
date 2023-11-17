@@ -21,6 +21,7 @@
       - [img2img](img2img)
       - [Image variation](Image-variation)
       - [Instruct pix2pix](Instruct-pix2pix)
+      - [MagicMix](MagicMix)
       - [inpaint](inpaint)
       - [Paint by Example](Paint-by-Example)
       - [outpaint](outpaint)
