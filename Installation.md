@@ -33,7 +33,7 @@ Windows installation has more prerequisites than linux one, and requires followi
   - OpenSSL
   - Visual Studio Build tools
   - Windows 10/11 SDK
-  - Vcredist x86/64
+  - Vcredist
   - ffmpeg
   - ... and all their dependencies.
 <p align="justify">It's a lot of changes on your operating system, and this <b>could potentially</b> bring unwanted behaviors on your system, depending on which softwares are already installed on it.</br></br>
@@ -41,6 +41,7 @@ Windows installation has more prerequisites than linux one, and requires followi
 </p>
 
   1. **Download and execute** : [install_win.cmd](https://raw.githubusercontent.com/Woolverine94/biniou/main/install_win.cmd)<br/> 
+
 *<p align=center>(right-click on the link and select "Save Target/Link as ..." to download)</br><br/></p>*
 All the installation is automated, but Windows UAC will ask you confirmation for each software installed during the "prerequisites" phase. 
 ## macOS Homebrew install
