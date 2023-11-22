@@ -1,4 +1,8 @@
 ## Updates archive
+  * **2023-11-14** : 
+    - 🔥 ***Chatbot llama-cpp module updates*** 🔥 New default model for the Chatbot, **Openchat-3.5**. This model is supposed to compete with GPT-3.5, which from the firsts tests under biniou ... really seems to be the case ! Also adding **zephyr-7B-beta** to the models list.
+    - ***New chatbot feature :*** automatic prompt template management. For each model in the built-in list, a corresponding prompt template will be automatically loaded at model selection. For unknown models (e.g.: manually downloaded .gguf files), the default `{prompt}` template will be applied.
+    - ***Update of Whisper module :*** New default model (updated to whisper-large-v3), which also add the Cantonese language support.
   * **2023-11-13** : 🔥 ***New audio module : MusicGen Melody*** 🔥 Using the melody feature of MusicGen, this new module allow to generate music by extracting the melody of an audio file or recording from a microphone. 
   * **2023-11-12** : 
     - 🔥 ***New image module : PixArt-Alpha*** 🔥 Adding module [PixArt-Alpha](https://pixart-alpha.github.io/). Note that is module requires 8GB RAM for 512x512 default model, but 16GB for 1024x1024 model. Both models requires ***a lot*** of storage (around 25GB per model).
