@@ -9,7 +9,7 @@
 cd ./biniou
 source ./env/bin/activate
 pip uninstall torch torchvision torchaudio
-pip install torch torchvision torchaudio # Re-installing the default cuda-enabled version.
+pip install torch==2.1.0 torchvision torchaudio # Re-installing the default cuda-enabled version.
 deactivate
 ./webui.sh
 ```
@@ -20,7 +20,7 @@ Rollback if not working :
 cd ./biniou
 source ./env/bin/activate
 pip uninstall torch torchvision torchaudio
-pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu # Re-installing the cpu-only version.
+pip install torch==2.1.0 torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu # Re-installing the cpu-only version.
 deactivate
 ./webui.sh
 ```
@@ -32,7 +32,7 @@ deactivate
 cd "%userprofile%\biniou"
 call venv.cmd
 pip uninstall torch torchvision torchaudio 
-pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+pip install torch==2.1.0 torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
 ```
 
 Rollback if not working :
@@ -41,5 +41,5 @@ Rollback if not working :
 cd "%userprofile%\biniou"
 call venv.cmd
 pip uninstall torch torchvision torchaudio 
-pip install torch torchvision torchaudio
+pip install torch==2.1.0 torchvision torchaudio
 ```
