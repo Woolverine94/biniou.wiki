@@ -1,4 +1,6 @@
 ## Updates archive
+  * **2023-11-17** : 🔥 ***New image module : MagicMix*** 🔥 MagicMix offers a very simple and fun way to edit pictures by prompt, while preserving layouts. It is a good alternative to Instruct pix2pix and img2img.
+  * **2023-11-15** : 🔥 ***New audio module : MusicLDM*** 🔥 MusicLDM allow generation of music using a prompt and a negative prompt. A very interesting alternative to Musicgen. 
   * **2023-11-14** : 
     - 🔥 ***Chatbot llama-cpp module updates*** 🔥 New default model for the Chatbot, **Openchat-3.5**. This model is supposed to compete with GPT-3.5, which from the firsts tests under biniou ... really seems to be the case ! Also adding **zephyr-7B-beta** to the models list.
     - ***New chatbot feature :*** automatic prompt template management. For each model in the built-in list, a corresponding prompt template will be automatically loaded at model selection. For unknown models (e.g.: manually downloaded .gguf files), the default `{prompt}` template will be applied.
