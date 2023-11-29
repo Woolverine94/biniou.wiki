@@ -7,6 +7,7 @@
   * **Output(s) :** Output text
   * **HF models pages :**
     - [TheBloke/openchat_3.5-GGUF](https://huggingface.co/TheBloke/openchat_3.5-GGUF)
+    - [TheBloke/Starling-LM-7B-alpha-GGUF](https://huggingface.co/TheBloke/Starling-LM-7B-alpha-GGUF)
     - [TheBloke/neural-chat-7B-v3-1-GGUF](https://huggingface.co/TheBloke/neural-chat-7B-v3-1-GGUF)
     - [TheBloke/CollectiveCognition-v1.1-Mistral-7B-GGUF](https://huggingface.co/TheBloke/CollectiveCognition-v1.1-Mistral-7B-GGUF)
     - [TheBloke/zephyr-7B-beta-GGUF](https://huggingface.co/TheBloke/zephyr-7B-beta-GGUF)
