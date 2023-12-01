@@ -1,3 +1,7 @@
+
+
+⚠️ *This module requires **at least** 16GB RAM* ⚠️
+
 ## Informations
   * **Module :** Stable Video Diffusion
   * **Function :** Generate video from an input image using [Stable Video Diffusion](https://stability.ai/news/stable-video-diffusion-open-ai-video-model)
