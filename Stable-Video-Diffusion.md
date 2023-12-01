@@ -19,6 +19,9 @@
 ## Examples
   * **Input image :** 
 
-![SVD_image_input](https://github.com/Woolverine94/biniou/assets/146110286/f048fa37-f2c1-46f5-abac-0543adc59a7e)
+![Woolverine94](https://github.com/Woolverine94/biniou/assets/146110286/bc0a3f68-fbd7-4b5f-9fe7-d40a3e662912)
 
   * **Output(s) :**
+
+https://github.com/Woolverine94/biniou/assets/146110286/12f88247-8a6a-42c8-8356-053a62f39619
+
