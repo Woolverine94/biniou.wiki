@@ -39,6 +39,7 @@
     + Video
       - [Modelscope txt2vid](Modelscope-txt2vid)
       - [Text2Video-Zero](Text2Video%E2%80%90Zero)
+      - [Stable Video Diffusion](Stable-Video-Diffusion)
       - [Video Instruct-pix2pix](Video-Instruct%E2%80%90pix2pix)
     + 3d
       - [Shap-E txt2shape](Shap%E2%80%90E-txt2shape)
