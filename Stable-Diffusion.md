@@ -6,6 +6,7 @@
   * **Output(s) :** Image(s)
   * **HF model page :**
     - [SG161222/Realistic_Vision_V3.0_VAE](https://huggingface.co/SG161222/Realistic_Vision_V3.0_VAE)
+    - [stabilityai/sd-turbo](https://huggingface.co/stabilityai/sd-turbo)
     - [stabilityai/sdxl-turbo](https://huggingface.co/stabilityai/sdxl-turbo)
     - [segmind/SSD-1B](https://huggingface.co/segmind/SSD-1B)
     - [ckpt/anything-v4.5-vae-swapped](https://huggingface.co/ckpt/anything-v4.5-vae-swapped)
