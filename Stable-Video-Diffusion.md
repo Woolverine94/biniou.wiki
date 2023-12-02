@@ -1,4 +1,4 @@
-
+[![Stable_Video_Diffusion](https://github.com/Woolverine94/biniou/assets/146110286/60992729-d374-4545-87ab-81c708774e29)](https://github.com/Woolverine94/biniou/assets/146110286/60992729-d374-4545-87ab-81c708774e29)
 
 ⚠️ *This module requires **at least** 16GB RAM* ⚠️
 
