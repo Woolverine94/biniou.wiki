@@ -1,4 +1,4 @@
-
+[![IP-Adapter](https://github.com/Woolverine94/biniou/assets/146110286/d1a26fa0-cc6c-477b-96cf-20117b30866d)](https://github.com/Woolverine94/biniou/assets/146110286/d1a26fa0-cc6c-477b-96cf-20117b30866d)
 
 ## Informations
   * **Module :** IP-Adapter
