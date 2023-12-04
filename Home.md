@@ -19,6 +19,7 @@
       - [Midjourney-mini](Midjourney%E2%80%90mini)
       - [PixArt-Alpha](PixArt%E2%80%90Alpha)
       - [img2img](img2img)
+      - [IP-Adapter](IP%E2%80%90Adapter)
       - [Image variation](Image-variation)
       - [Instruct pix2pix](Instruct-pix2pix)
       - [MagicMix](MagicMix)
