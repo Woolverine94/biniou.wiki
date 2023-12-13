@@ -8,6 +8,7 @@
   * Modules
     + Text
       - [Chatbot llama-cpp](Chatbot-llama%E2%80%90cpp)
+      - [Llava 1.5](Llava-1.5)
       - [GIT image captioning](GIT-image-captioning)
       - [Whisper](Whisper)
       - [nllb translation](nllb-translation)
