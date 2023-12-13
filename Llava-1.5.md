@@ -1,3 +1,7 @@
+
+[![Llava1-5](https://github.com/Woolverine94/biniou/assets/146110286/818f2179-7a5c-4bc8-a1c6-949f3ffbd35e)](https://github.com/Woolverine94/biniou/assets/146110286/818f2179-7a5c-4bc8-a1c6-949f3ffbd35e)
+
+
 ## Informations
   * **Module :** Llava 1.5 (gguf)
   * **Function :** Interrogate a chatbot about an input image using [llama-cpp-python](https://github.com/abetlen/llama-cpp-python), [Llava 1.5](https://llava-vl.github.io/) and [BakLLaVA](https://github.com/SkunkworksAI/BakLLaVA)
