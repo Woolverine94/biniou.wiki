@@ -48,4 +48,4 @@
       - [Shap-E txt2shape](Shap%E2%80%90E-txt2shape)
       - [Shap-E img2shape](Shap%E2%80%90E-img2shape)
   * [Updates archive](Updates-archive)
-  * [Experimental features](Experimental-features)
+<!--  * [Experimental features](Experimental-features) -->
