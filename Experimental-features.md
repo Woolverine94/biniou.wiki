@@ -1,3 +1,4 @@
+Outdated content, please click [here](CUDA-support).
 ## CUDA support
   * biniou has been thinked as a cpu-only-no-gpu-required application, but it should be really easy to make it use your NVIDIA GPU to accelerate inferences. As of commit [[630c975](https://github.com/Woolverine94/biniou/commit/630c9756ffdf8d80fd1e83195e2178610f8d08e3)] (11/27/23), biniou will support the following experimental features **for all modules, except Chatbot and Faceswap modules** as a test :
     - Autodetection of CUDA device and configuration of biniou to use it
