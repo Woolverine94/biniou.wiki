@@ -13,7 +13,7 @@
     - [TheBloke/MetaMath-Cybertron-Starling-GGUF](https://huggingface.co/TheBloke/MetaMath-Cybertron-Starling-GGUF)
     - [TheBloke/una-cybertron-7B-v2-GGUF](https://huggingface.co/TheBloke/una-cybertron-7B-v2-GGUF)
     - [TheBloke/Starling-LM-7B-alpha-GGUF](https://huggingface.co/TheBloke/Starling-LM-7B-alpha-GGUF)
-    - [TheBloke/neural-chat-7B-v3-1-GGUF](https://huggingface.co/TheBloke/neural-chat-7B-v3-1-GGUF)
+    - [TheBloke/neural-chat-7B-v3-3-GGUF](https://huggingface.co/TheBloke/neural-chat-7B-v3-3-GGUF)
     - [TheBloke/CollectiveCognition-v1.1-Mistral-7B-GGUF](https://huggingface.co/TheBloke/CollectiveCognition-v1.1-Mistral-7B-GGUF)
     - [TheBloke/zephyr-7B-beta-GGUF](https://huggingface.co/TheBloke/zephyr-7B-beta-GGUF)
     - [TheBloke/Yarn-Mistral-7B-128k-GGUF](https://huggingface.co/TheBloke/Yarn-Mistral-7B-128k-GGUF)
