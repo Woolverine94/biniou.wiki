@@ -3,6 +3,7 @@
   * [About biniou](About-biniou)
   * [Prerequisites](Prerequisites)
   * [Installation](Installation)
+  * [CUDA support](CUDA-support)
   * [Using biniou](Using-biniou)
   * [Good to know](Good-to-know)
   * Modules
