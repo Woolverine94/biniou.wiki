@@ -41,13 +41,9 @@ You can also access biniou from any device (including smartphones) on the same L
 
   4. **Update** this application (biniou + python virtual environment) by running from the biniou directory : 
 
-  - **for Linux :**
+  - **for GNU/Linux :** `./update.sh` (or `./update_cuda.sh` if you're using CUDA)
 
-```bash
-./update.sh
-```
-
-  - **for Windows, double-click `update_win.cmd`**
+  - **for Windows** : double-click `update_win.cmd` (or `update_win_cuda.cmd` if you're using CUDA)
 
   - **for Dockerfile :** update by reinstalling
 
