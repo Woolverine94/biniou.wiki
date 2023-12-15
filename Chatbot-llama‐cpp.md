@@ -7,6 +7,9 @@
   * **Output(s) :** Output text
   * **HF models pages :**
     - [TheBloke/openchat_3.5-GGUF](https://huggingface.co/TheBloke/openchat_3.5-GGUF)
+    - [TheBloke/SOLAR-10.7B-Instruct-v1.0-GGUF](https://huggingface.co/TheBloke/SOLAR-10.7B-Instruct-v1.0-GGUF)
+    - [TheBloke/mixtralnt-4x7b-test-GGUF](https://huggingface.co/TheBloke/mixtralnt-4x7b-test-GGUF)
+    - [TheBloke/Mistral-7B-Instruct-v0.2-GGUF](https://huggingface.co/TheBloke/Mistral-7B-Instruct-v0.2-GGUF)
     - [TheBloke/MetaMath-Cybertron-Starling-GGUF](https://huggingface.co/TheBloke/MetaMath-Cybertron-Starling-GGUF)
     - [TheBloke/una-cybertron-7B-v2-GGUF](https://huggingface.co/TheBloke/una-cybertron-7B-v2-GGUF)
     - [TheBloke/Starling-LM-7B-alpha-GGUF](https://huggingface.co/TheBloke/Starling-LM-7B-alpha-GGUF)
@@ -14,12 +17,12 @@
     - [TheBloke/CollectiveCognition-v1.1-Mistral-7B-GGUF](https://huggingface.co/TheBloke/CollectiveCognition-v1.1-Mistral-7B-GGUF)
     - [TheBloke/zephyr-7B-beta-GGUF](https://huggingface.co/TheBloke/zephyr-7B-beta-GGUF)
     - [TheBloke/Yarn-Mistral-7B-128k-GGUF](https://huggingface.co/TheBloke/Yarn-Mistral-7B-128k-GGUF)
-    - [TheBloke/Mistral-7B-v0.1-GGUF](https://huggingface.co/TheBloke/Mistral-7B-v0.1-GGUF)
-    - [TheBloke/Vigogne-2-7B-Instruct-GGUF](https://huggingface.co/TheBloke/Vigogne-2-7B-Instruct-GGUF)
-    - [TheBloke/Vigogne-2-13B-Instruct-GGUF](https://huggingface.co/TheBloke/Vigogne-2-13B-Instruct-GGUF)
-    - [TheBloke/Airoboros-L2-7B-2.1-GGUF](https://huggingface.co/TheBloke/Airoboros-L2-7B-2.1-GGUF)
-    - [TheBloke/Airoboros-L2-13B-2.1-GGUF](https://huggingface.co/TheBloke/Airoboros-L2-13B-2.1-GGUF)
     - [TheBloke/CodeLlama-13B-Instruct-GGUF](https://huggingface.co/TheBloke/CodeLlama-13B-Instruct-GGUF)
+<!--    - [TheBloke/Mistral-7B-v0.1-GGUF](https://huggingface.co/TheBloke/Mistral-7B-v0.1-GGUF) -->
+<!--    - [TheBloke/Vigogne-2-7B-Instruct-GGUF](https://huggingface.co/TheBloke/Vigogne-2-7B-Instruct-GGUF) -->
+<!--    - [TheBloke/Vigogne-2-13B-Instruct-GGUF](https://huggingface.co/TheBloke/Vigogne-2-13B-Instruct-GGUF) -->
+<!--    - [TheBloke/Airoboros-L2-7B-2.1-GGUF](https://huggingface.co/TheBloke/Airoboros-L2-7B-2.1-GGUF) -->
+<!--    - [TheBloke/Airoboros-L2-13B-2.1-GGUF](https://huggingface.co/TheBloke/Airoboros-L2-13B-2.1-GGUF) -->
 
 ## Help
   * **Usage :**<br/>
