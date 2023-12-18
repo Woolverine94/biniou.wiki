@@ -1,4 +1,17 @@
-Outdated content, please click [here](CUDA-support).
+## ROCm support under Linux
+  * As of commit [7c88732](https://github.com/Woolverine94/biniou/commit/7c88732ec8ef88835bf584181a37604f5b2dbca5), biniou introduce experimental ROCm support under GNU/Linux, via the `update_rocm.sh` script :
+
+  * Complementary prerequisites are a 4GB+ VRAM AMD GPU (or iGPU if eligible) using a working ROCm 5.6 environment and an already functional biniou standard installation.
+
+  * You can easily activate ROCm support by running :
+      - `update_rocm.sh` if you are a GNU/Linux user
+
+You must now always update biniou using this ROCm update scripts, as the standard update scripts will do a rollback to the cpu-only PyTorch version.
+
+>**Note:** I don't have access to AMD compatible hardware to validate that the modifications for the ROCm compatibility are working. Any feedback through a discussion (if working and give a significant boost to inferences duration) or an issue ticket (if not working or broken), with details on your setup and tested modules will be greatly appreciated 🙏.
+
+***Following content is outdated , please click [here](CUDA-support)***
+
 ## CUDA support
   * biniou has been thinked as a cpu-only-no-gpu-required application, but it should be really easy to make it use your NVIDIA GPU to accelerate inferences. As of commit [[630c975](https://github.com/Woolverine94/biniou/commit/630c9756ffdf8d80fd1e83195e2178610f8d08e3)] (11/27/23), biniou will support the following experimental features **for all modules, except Chatbot and Faceswap modules** as a test :
     - Autodetection of CUDA device and configuration of biniou to use it
@@ -44,4 +57,4 @@ call venv.cmd
 pip uninstall torch torchvision torchaudio 
 pip install torch==2.1.0 torchvision torchaudio
 ```
->**Note:** I don't have access to CUDA compatible hardware to validate that the modifications for the CUDA compatibility are working. Thanks to [@koinkoin-project](https://github.com/koinkoin-project) tests, we already validated that the detection of CUDA works, but biniou can't generate contents with only 2GB VRAM. Any feedback through a discussion (if working and give a significant boost to inferences duration) or an issue ticket (if not working or broken), with details on your config and tested modules will be greatly appreciated 🙏.
+>**Note:** I don't have access to CUDA compatible hardware to validate that the modifications for the CUDA compatibility are working. Thanks to [@koinkoin-project](https://github.com/koinkoin-project) tests, we already validated that the detection of CUDA works, but biniou can't generate contents with only 2GB VRAM. Any feedback through a discussion (if working and give a significant boost to inferences duration) or an issue ticket (if not working or broken), with details on your setup and tested modules will be greatly appreciated 🙏.
