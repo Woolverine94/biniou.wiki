@@ -1,4 +1,4 @@
-## ROCm support under Linux
+## ROCm support under GNU/Linux
   * As of commit [7c88732](https://github.com/Woolverine94/biniou/commit/7c88732ec8ef88835bf584181a37604f5b2dbca5), biniou introduce experimental ROCm support under GNU/Linux, via the `update_rocm.sh` script :
 
   * Complementary prerequisites are a 4GB+ VRAM AMD GPU (or iGPU if eligible) using a working ROCm 5.6 environment and an already functional biniou standard installation.
