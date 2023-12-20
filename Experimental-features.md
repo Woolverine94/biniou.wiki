@@ -10,6 +10,8 @@ You must now always update biniou using this ROCm update scripts, as the standar
 
 >**Note:** I don't have access to AMD compatible hardware to validate that the modifications for the ROCm compatibility are working. Any feedback through a discussion (if working and give a significant boost to inferences duration) or an issue ticket (if not working or broken), with details on your setup and tested modules will be greatly appreciated 🙏.
 
+---
+
 ***Following content is outdated , please click [here](CUDA-support)***
 
 ## CUDA support
