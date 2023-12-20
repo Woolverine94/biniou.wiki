@@ -7,7 +7,7 @@
     - If a trigger keyword is needed (and known !) for the LoRA model, it will be automatically added to the prompt.
 
 ## Adding LoRA models
-  * You can add customs or downloaded from [Hugging Face](https://huggingface.co) / [CivitAI](https://civitai.com/) LoRA models, by copying their `.safetensors` files to the directory :
+  * You can add customs or downloaded from [Hugging Face](https://huggingface.co) / [CivitAI](https://civitai.com/) LoRA models, by copying their `.safetensors` file to the directory :
     - For SD 1.5 : `./biniou/models/lora/SD/`
     - For SDXL : `./biniou/models/lora/SDXL/`
 
