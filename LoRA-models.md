@@ -13,15 +13,15 @@
     - [Norod78/SD15-IllusionDiffusionPattern-LoRA](https://huggingface.co/Norod78/SD15-IllusionDiffusionPattern-LoRA)
 
   * SDXL :
-    - [](https://huggingface.co/)
-    - [](https://huggingface.co/)
-    - [](https://huggingface.co/)
-    - [](https://huggingface.co/)
-    - [](https://huggingface.co/)
-    - [](https://huggingface.co/)
-    - [](https://huggingface.co/)
-    - [](https://huggingface.co/)
-    - [](https://huggingface.co/)
-    - [](https://huggingface.co/)
-    - [](https://huggingface.co/)
+    - [openskyml/dalle-3-xl](https://huggingface.co/openskyml/dalle-3-xl) : Mimic Dall-e 3 render
+    - [openskyml/soviet-diffusion-xl](https://huggingface.co/openskyml/soviet-diffusion-xl) : Generate vintage Soviet posters 
+    - [HarroweD/HarrlogosXL](https://huggingface.co/HarroweD/HarrlogosXL) : Logos creation 
+    - [SvenN/sdxl-emoji](https://huggingface.co/SvenN/sdxl-emoji) : Generate Emoji "Apple-style"
+    - [KappaNeuro/cute-animals](https://huggingface.co/KappaNeuro/cute-animals) : Create cute animals
+    - [ostris/ikea-instructions-lora-sdxl](https://huggingface.co/ostris/ikea-instructions-lora-sdxl) : Create fake Ikea instructions notices
+    - [ostris/super-cereal-sdxl-lora](https://huggingface.co/ostris/super-cereal-sdxl-lora) : Create fake cereal boxes
+    - [Norod78/SDXL-JojosoStyle-Lora-v2](https://huggingface.co/Norod78/SDXL-JojosoStyle-Lora-v2) : Generate anime images in the style of JoJo : Stone Ocean.
+    - [Norod78/SDXL-simpstyle-Lora-v2](https://huggingface.co/Norod78/SDXL-simpstyle-Lora-v2) : Give your images a Simpson style.
+    - [Norod78/SDXL-Caricaturized-Lora](https://huggingface.co/Norod78/SDXL-Caricaturized-Lora) : Create caricatures
+    - [Norod78/SDXL-StickerSheet-Lora](https://huggingface.co/Norod78/SDXL-StickerSheet-Lora) : Create a full sheet of stickers
     - [](https://huggingface.co/)
