@@ -20,9 +20,9 @@
   * SDXL :
     - [openskyml/dalle-3-xl](https://huggingface.co/openskyml/dalle-3-xl) : Mimic Dall-e 3 render
     - [KappaNeuro/1987-action-figure-playset-packaging](https://huggingface.co/KappaNeuro/1987-action-figure-playset-packaging)
-    - [KappaNeuro/director-tim-burton-style]:(https://huggingface.co/KappaNeuro/director-tim-burton-style)
-    - [KappaNeuro/vintage-postage-stamps]:(https://huggingface.co/KappaNeuro/vintage-postage-stamps)
-    - [KappaNeuro/diorama]:(https://huggingface.co/KappaNeuro/diorama)
+    - [KappaNeuro/director-tim-burton-style](https://huggingface.co/KappaNeuro/director-tim-burton-style)
+    - [KappaNeuro/vintage-postage-stamps](https://huggingface.co/KappaNeuro/vintage-postage-stamps)
+    - [KappaNeuro/diorama](https://huggingface.co/KappaNeuro/diorama)
     - [artificialguybr/movie-poster-redmond-for-sd-xl-create-movie-poster-images](https://huggingface.co/artificialguybr/movie-poster-redmond-for-sd-xl-create-movie-poster-images) : Generate movie posters
     - [KappaNeuro/movie-poster](https://huggingface.co/KappaNeuro/movie-poster) : Generate movie posters vintage style
     - [DoctorDiffusion/doctor-diffusion-s-xray-xl-lora](https://huggingface.co/DoctorDiffusion/doctor-diffusion-s-xray-xl-lora)
