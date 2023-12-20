@@ -19,6 +19,9 @@
 
   * SDXL :
     - [openskyml/dalle-3-xl](https://huggingface.co/openskyml/dalle-3-xl) : Mimic Dall-e 3 render
+    - [artificialguybr/movie-poster-redmond-for-sd-xl-create-movie-poster-images](https://huggingface.co/artificialguybr/movie-poster-redmond-for-sd-xl-create-movie-poster-images) : Generate movie posters
+    - [KappaNeuro/movie-poster](https://huggingface.co/KappaNeuro/movie-poster) : Generate movie posters vintage style
+    - [DoctorDiffusion/doctor-diffusion-s-xray-xl-lora](https://huggingface.co/DoctorDiffusion/doctor-diffusion-s-xray-xl-lora)
     - [openskyml/soviet-diffusion-xl](https://huggingface.co/openskyml/soviet-diffusion-xl) : Generate vintage Soviet posters 
     - [HarroweD/HarrlogosXL](https://huggingface.co/HarroweD/HarrlogosXL) : Logos creation 
     - [SvenN/sdxl-emoji](https://huggingface.co/SvenN/sdxl-emoji) : Generate Emoji "Apple-style"
