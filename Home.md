@@ -47,6 +47,7 @@
     + 3d
       - [Shap-E txt2shape](Shap%E2%80%90E-txt2shape)
       - [Shap-E img2shape](Shap%E2%80%90E-img2shape)
-  * [Updates archive](Updates-archive)
+<!-- [LoRA models](LoRA-models) -->
   * [Experimental features](Experimental-features)
+  * [Updates archive](Updates-archive)
 <!-- -->
