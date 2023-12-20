@@ -32,4 +32,3 @@
     - [Norod78/SDXL-simpstyle-Lora-v2](https://huggingface.co/Norod78/SDXL-simpstyle-Lora-v2) : Give your images a Simpson style.
     - [Norod78/SDXL-Caricaturized-Lora](https://huggingface.co/Norod78/SDXL-Caricaturized-Lora) : Create caricatures
     - [Norod78/SDXL-StickerSheet-Lora](https://huggingface.co/Norod78/SDXL-StickerSheet-Lora) : Create a full sheet of stickers
-    - [](https://huggingface.co/)
