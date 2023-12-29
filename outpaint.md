@@ -7,7 +7,10 @@
 * **Function :** Outpaint an input image, by defining borders and using a prompt and a negative prompt, with [Stable Diffusion](https://stability.ai/stablediffusion)
 * **Input(s) :** Input image, outpaint mask, prompt, negative prompt
 * **Output(s) :** Image(s)
-* **HF model page :** [Uminosachi/realisticVisionV30_v30VAE-inpainting](https://huggingface.co/Uminosachi/realisticVisionV30_v30VAE-inpainting) , [runwayml/stable-diffusion-inpainting](https://huggingface.co/runwayml/stable-diffusion-inpainting)
+* **HF model page :** 
+  - [Uminosachi/realisticVisionV30_v30VAE-inpainting](https://huggingface.co/Uminosachi/realisticVisionV30_v30VAE-inpainting)
+  - [diffusers/stable-diffusion-xl-1.0-inpainting-0.1](https://huggingface.co/Uminosachi/diffusers/stable-diffusion-xl-1.0-inpainting-0.1)
+  - [runwayml/stable-diffusion-inpainting](https://huggingface.co/runwayml/stable-diffusion-inpainting)
 ## Help
 * **Usage :**
   - Upload or import an image using the Input image field
