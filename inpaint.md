@@ -6,6 +6,7 @@
   * **Output(s) :** Image(s)
   * **HF model page :** 
     - [Uminosachi/realisticVisionV30_v30VAE-inpainting](https://huggingface.co/Uminosachi/realisticVisionV30_v30VAE-inpainting)
+    - [diffusers/stable-diffusion-xl-1.0-inpainting-0.1](https://huggingface.co/Uminosachi/diffusers/stable-diffusion-xl-1.0-inpainting-0.1)
     - [runwayml/stable-diffusion-inpainting](https://huggingface.co/runwayml/stable-diffusion-inpainting)
 ## Help
   * **Usage :**
