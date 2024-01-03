@@ -14,7 +14,7 @@
     - [segmind/SSD-1B](https://huggingface.co/segmind/SSD-1B)
     - [stabilityai/stable-diffusion-xl-base-1.0](https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0)
     - [runwayml/stable-diffusion-v1-5](https://huggingface.co/runwayml/stable-diffusion-v1-5)
-    - [nitrosocke/Ghibli-Diffusion](https://huggingface.co/nitrosocke/Ghibli-Diffusion),
+    - [nitrosocke/Ghibli-Diffusion](https://huggingface.co/nitrosocke/Ghibli-Diffusion)
 ## Help
   * **Usage :**
     - (optional) Modify the settings to use another model, generate several images in a single run or change dimensions of the outputs
