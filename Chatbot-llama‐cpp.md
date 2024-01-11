@@ -33,6 +33,7 @@
     - Click the Continue button to complete the last reply.<br/><br/>
   * **Models :**
     - You could place llama-cpp compatible .gguf models in the directory biniou/models/llamacpp. Restart Biniou to see them in the models list.
+    - You can also copy/paste in the Model dropdown menu a HF repo ID (e.g : TheBloke/some_model-GGUF) from [this list](https://huggingface.co/models?sort=trending&search=thebloke+gguf). You must also set manually prompt and system templates according to the model page.
 ## Examples
   * **Max tokens :** *512*
   * **Context size :** *1024*
