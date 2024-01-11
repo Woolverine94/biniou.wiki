@@ -19,6 +19,8 @@
 
   * SDXL :
     - [openskyml/dalle-3-xl](https://huggingface.co/openskyml/dalle-3-xl) : Mimic Dall-e 3 rendering
+    - [Pclanglais/Mickey-1928](https://huggingface.co/Pclanglais/Mickey-1928) : Mickey 1928 (Mickey Minnie Pete)
+    - [Norod78/SDXL-YarnArtStyle-LoRA](https://huggingface.co/Norod78/SDXL-YarnArtStyle-LoRA) : Yarn style
     - [KappaNeuro/1987-action-figure-playset-packaging](https://huggingface.co/KappaNeuro/1987-action-figure-playset-packaging) : Generate action figure packages 
     - [KappaNeuro/director-tim-burton-style](https://huggingface.co/KappaNeuro/director-tim-burton-style) : Give your creation a Tim Burton style
     - [KappaNeuro/vintage-postage-stamps](https://huggingface.co/KappaNeuro/vintage-postage-stamps) : Create vintage stamps
