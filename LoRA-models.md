@@ -3,7 +3,7 @@
     - Currently, only **Stable Diffusion**, **img2img**, **IP-Adapter** and **ControlNet** modules are compatibles.
     - You can find the LoRA options for these modules at the very bottom of their settings panels. 
     - After selection of a model in the model list, only LoRA compatibles with the model version will be displayed in the LoRA models list.
-    - Select a LoRA, and, if necessary, set its strength. 
+    - Select a LoRA model, and, if necessary, set its strength. 
     - If a trigger keyword is needed (and known !) for the LoRA model, it will be automatically added to the prompt.
 
 ## Adding LoRA models
@@ -38,3 +38,20 @@
     - [Norod78/SDXL-simpstyle-Lora-v2](https://huggingface.co/Norod78/SDXL-simpstyle-Lora-v2) : Give your images a Simpson style.
     - [Norod78/SDXL-Caricaturized-Lora](https://huggingface.co/Norod78/SDXL-Caricaturized-Lora) : Create caricatures
     - [Norod78/SDXL-StickerSheet-Lora](https://huggingface.co/Norod78/SDXL-StickerSheet-Lora) : Create a full sheet of stickers
+
+## Examples : 
+  * **Module :** *Stable Diffusion*
+  * **Prompt :** *A photo portrait of a beautiful woman laughing, looks happy and fullfilled, RAW photo, ultra realistic, intricate, highly detailed, sharp, clean* 
+  * **Negative Prompt :** *None* (SDXL-turbo model)
+
+*Examples of effects of LoRA models on images generated with the same seed, SDXL-Turbo model and defaults settings. Results are **NOT** cherrypicked.*
+
+Settings | Result
+--|--
+Model=stabilityai/sdxl-turbo \| XL model=True \| Sampler=Euler a \| Steps=1 \| CFG scale=0 \| Size=512x512 \| GFPGAN=True \| Token merging=0.6 \| nsfw_filter=True \| Seed List=**8852281397** - 00:01:10 (70 seconds) - **LoRA model=None** | [![image](https://github.com/Woolverine94/biniou/assets/146110286/1c25cdaf-8ccb-43b8-8052-b1d342636b13)](https://github.com/Woolverine94/biniou/assets/146110286/1c25cdaf-8ccb-43b8-8052-b1d342636b13)
+Model=stabilityai/sdxl-turbo \| XL model=True \| Sampler=Euler a \| Steps=1 \| CFG scale=0 \| Size=512x512 \| GFPGAN=True \| Token merging=0.6 \| nsfw_filter=True \| Seed List=**8852281397** - 00:01:13 (73 seconds) - **LoRA model=openskyml/dalle-3-xl** | [![image](https://github.com/Woolverine94/biniou/assets/146110286/2202aab5-3924-4fff-b3b3-a72c3c5b7647)](https://github.com/Woolverine94/biniou/assets/146110286/2202aab5-3924-4fff-b3b3-a72c3c5b7647)
+Model=stabilityai/sdxl-turbo \| XL model=True \| Sampler=Euler a \| Steps=1 \| CFG scale=0 \| Size=512x512 \| GFPGAN=True \| Token merging=0.6 \| nsfw_filter=True \| Seed List=**8852281397** - 00:01:09 (69 seconds) - **LoRA model=KappaNeuro/director-tim-burton-style** | [![image](https://github.com/Woolverine94/biniou/assets/146110286/dafc4267-4578-489f-9768-fd95b46b014f)](https://github.com/Woolverine94/biniou/assets/146110286/dafc4267-4578-489f-9768-fd95b46b014f)
+Model=stabilityai/sdxl-turbo \| XL model=True \| Sampler=Euler a \| Steps=1 \| CFG scale=0 \| Size=512x512 \| GFPGAN=True \| Token merging=0.6 \| nsfw_filter=True \| Seed List=**8852281397** - 00:01:14 (74 seconds) - **LoRA model=KappaNeuro/1987-action-figure-playset-packaging** | [![image](https://github.com/Woolverine94/biniou/assets/146110286/43e68d43-e332-410c-84c9-54179d2467a7)](https://github.com/Woolverine94/biniou/assets/146110286/43e68d43-e332-410c-84c9-54179d2467a7)
+Model=stabilityai/sdxl-turbo \| XL model=True \| Sampler=Euler a \| Steps=1 \| CFG scale=0 \| Size=512x512 \| GFPGAN=True \| Token merging=0.6 \| nsfw_filter=True \| Seed List=**8852281397** - 00:01:06 (66 seconds) - **LoRA model=Norod78/SDXL-Caricaturized-Lora** | [![image](https://github.com/Woolverine94/biniou/assets/146110286/06bf0430-4760-462f-ac11-a7c8dd36c7bb)](https://github.com/Woolverine94/biniou/assets/146110286/06bf0430-4760-462f-ac11-a7c8dd36c7bb)
+Model=stabilityai/sdxl-turbo \| XL model=True \| Sampler=Euler a \| Steps=1 \| CFG scale=0 \| Size=512x512 \| GFPGAN=True \| Token merging=0.6 \| nsfw_filter=True \| Seed List=**8852281397** - 00:01:09 (69 seconds) - **LoRA model=Norod78/SDXL-JojosoStyle-Lora-v2** | [![image](https://github.com/Woolverine94/biniou/assets/146110286/fedbccbf-0114-4e7b-9a03-2eaefe470e91)](https://github.com/Woolverine94/biniou/assets/146110286/fedbccbf-0114-4e7b-9a03-2eaefe470e91)
+Model=stabilityai/sdxl-turbo \| XL model=True \| Sampler=Euler a \| Steps=1 \| CFG scale=0 \| Size=512x512 \| GFPGAN=True \| Token merging=0.6 \| nsfw_filter=True \| Seed List=**8852281397** - 00:01:05 (65 seconds) - **LoRA model=SvenN/sdxl-emoji** | [![image](https://github.com/Woolverine94/biniou/assets/146110286/f8f17898-c636-40cf-9984-7e79b7b487af)](https://github.com/Woolverine94/biniou/assets/146110286/f8f17898-c636-40cf-9984-7e79b7b487af)
