@@ -29,6 +29,7 @@
       - [Paint by Example](Paint-by-Example)
       - [outpaint](outpaint)
       - [ControlNet](ControlNet)
+      - [IP-Adapter FaceID](IP%E2%80%90Adapter-FaceID)
       - [Insight Face faceswapping](Insight-Face-faceswapping)
       - [Real ESRGAN upscaler](Real-ESRGAN-upscaler)
       - [GFPGAN face restoration](GFPGAN-face-restoration)
