@@ -1,3 +1,5 @@
+[![Ip-Adapter_FaceID](https://github.com/Woolverine94/biniou/assets/146110286/07b2c2ec-e329-4b56-8fb3-56c594d485ec)](https://github.com/Woolverine94/biniou/assets/146110286/07b2c2ec-e329-4b56-8fb3-56c594d485ec)
+
 ## Informations
   * **Module :** IP-Adapter FaceID
   * **Function :** Generate images portrait using the face taken from the input image from a prompt and a negative prompt using [Stable Diffusion](https://stability.ai/stablediffusion), [IP-Adapter FaceID](https://huggingface.co/h94/IP-Adapter-FaceID) and [Insight face](https://github.com/deepinsight/insightface).
