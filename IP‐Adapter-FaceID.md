@@ -24,3 +24,15 @@
     - You could place [huggingface.co](https://huggingface.co/) or [civitai.com](https://www.civitai.com/) Stable diffusion based safetensors models in the directory /biniou/models/Stable Diffusion. Restart Biniou to see them in the models list.
   * **LoRA models :**
     - You could place [huggingface.co](https://huggingface.co/) or [civitai.com](https://www.civitai.com/) Stable diffusion based safetensors LoRA models in the directory ./biniou/models/lora/SD or ./biniou/models/lora/SDXL (depending on the LoRA model type : SD 1.5 or SDXL). Restart Biniou to see them in the models list.
+
+## Examples
+* **Input image :** 
+
+![mona_lisa](https://github.com/Woolverine94/biniou/assets/146110286/dd41d697-f807-4654-a91a-a9186f9eeabc)
+
+* **Prompt :** *a punk woman, eye contact, punk outfit, tattoo, background is a crowded street, RAW photo portrait, epic quality, intricate, epic details, sharp, clean, volumetric lighting, perfect lighting* 
+* **Negative Prompt :** *bad quality, low quality, medium quality, blurry, characters, logo, text* 
+* **Outputs :**
+
+![0_1705710418_191878](https://github.com/Woolverine94/biniou/assets/146110286/80982da3-cb9b-42a2-b34b-a8a8ea7331e5) | ![1_1705710432_4254632](https://github.com/Woolverine94/biniou/assets/146110286/f493154e-c300-438a-bdc4-a8b0926ed0d6)
+![2_1705710440_3135076](https://github.com/Woolverine94/biniou/assets/146110286/edc695c4-a356-4586-a56c-71b92080ef29) | ![3_1705710448_1805632](https://github.com/Woolverine94/biniou/assets/146110286/296e361c-d71a-4052-8616-ebdb37b62d10)
