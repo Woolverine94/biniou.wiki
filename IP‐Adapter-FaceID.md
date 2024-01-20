@@ -34,5 +34,6 @@
 * **Negative Prompt :** *bad quality, low quality, medium quality, blurry, characters, logo, text* 
 * **Outputs :**
 
-![0_1705710418_191878](https://github.com/Woolverine94/biniou/assets/146110286/80982da3-cb9b-42a2-b34b-a8a8ea7331e5) | ![1_1705710432_4254632](https://github.com/Woolverine94/biniou/assets/146110286/f493154e-c300-438a-bdc4-a8b0926ed0d6)
-![2_1705710440_3135076](https://github.com/Woolverine94/biniou/assets/146110286/edc695c4-a356-4586-a56c-71b92080ef29) | ![3_1705710448_1805632](https://github.com/Woolverine94/biniou/assets/146110286/296e361c-d71a-4052-8616-ebdb37b62d10)
+&nbsp; | &nbsp; | &nbsp; | &nbsp;
+:-: | :-: | :-: | :-:
+[![0_1705710418_191878](https://github.com/Woolverine94/biniou/assets/146110286/80982da3-cb9b-42a2-b34b-a8a8ea7331e5)](https://github.com/Woolverine94/biniou/assets/146110286/80982da3-cb9b-42a2-b34b-a8a8ea7331e5) | [![1_1705710432_4254632](https://github.com/Woolverine94/biniou/assets/146110286/f493154e-c300-438a-bdc4-a8b0926ed0d6)](https://github.com/Woolverine94/biniou/assets/146110286/f493154e-c300-438a-bdc4-a8b0926ed0d6) | [![2_1705710440_3135076](https://github.com/Woolverine94/biniou/assets/146110286/edc695c4-a356-4586-a56c-71b92080ef29)](https://github.com/Woolverine94/biniou/assets/146110286/edc695c4-a356-4586-a56c-71b92080ef29) | [![3_1705710448_1805632](https://github.com/Woolverine94/biniou/assets/146110286/296e361c-d71a-4052-8616-ebdb37b62d10)](https://github.com/Woolverine94/biniou/assets/146110286/296e361c-d71a-4052-8616-ebdb37b62d10)
