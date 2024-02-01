@@ -74,6 +74,11 @@ cd ./biniou
 ```bash
 docker build -t biniou https://github.com/Woolverine94/biniou.git
 ```
+ or, for CUDA support : 
+
+```bash
+docker build -t biniou https://raw.githubusercontent.com/Woolverine94/biniou/main/CUDA/Dockerfile
+```
   2. **Launch** the container : 
 ```bash
 docker run -it -p 7860:7860 \
@@ -83,4 +88,15 @@ docker run -it -p 7860:7860 \
 -v biniou_gfpgan:/home/biniou/biniou/gfpgan \
 biniou:latest
 ```
-><u>Note :</u> to save storage space, the previous container launch command defines common shared volumes for all biniou containers.<br/>
+
+ or, for CUDA support : 
+ 
+```bash
+docker run -it --gpus all --restart=always -p 7860:7860 \
+-v biniou_outputs:/home/biniou/biniou/outputs \
+-v biniou_models:/home/biniou/biniou/models \
+-v biniou_cache:/home/biniou/.cache/huggingface \
+-v biniou_gfpgan:/home/biniou/biniou/gfpgan \
+biniou:latest
+```
+><u>Note :</u> to save storage space, the previous container launch command defines common shared volumes for all biniou containers and ensure that the container auto-restart in case of OOM crash. Remove `--restart` and `-v` arguments if you didn't want these behaviors.<br/>
