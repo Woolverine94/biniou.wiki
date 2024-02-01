@@ -3,8 +3,7 @@
 
   * Complementary prerequisites are a 4GB+ VRAM AMD GPU (or iGPU if eligible) using a working ROCm 5.6 environment and an already functional biniou standard installation.
 
-  * You can easily activate ROCm support by running :
-      - `update_rocm.sh` if you are a GNU/Linux user
+  * You can easily activate ROCm support by selecting the type of optimization to activate (CPU, CUDA or ROCm for Linux), in the WebUI control module.
 
 You must now always update biniou using this ROCm update scripts, as the standard update scripts will do a rollback to the cpu-only PyTorch version.
 
