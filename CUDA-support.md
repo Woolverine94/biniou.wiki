@@ -5,9 +5,4 @@
     - If CUDA is enabled, using fp16 torch_dtype, which will force you to re-download the models, but half the size of them (when supported).
     - If CUDA is enabled, using cpu_offload to save as much VRAM as possible (when supported).
   * Complementary prerequisites are a 4GB+ VRAM Nvidia GPU using a working CUDA 12.1 environment and an already functional biniou standard installation.
-  * You can easily activate CUDA support by running :
-
-    - `update_cuda.sh` if you are a GNU/Linux user
-    - `update_win_cuda.cmd` if you are a Windows user
-
-You must now always update biniou using these CUDA updates scripts, as the standards updates scripts will do a rollback to the cpu-only PyTorch version.
+  * You can easily activate CUDA support by running selecting the type of optimization to activate (CPU, CUDA or ROCm for Linux), in the WebUI control module.
