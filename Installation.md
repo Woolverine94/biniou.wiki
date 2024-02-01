@@ -80,7 +80,7 @@ docker build -t biniou https://raw.githubusercontent.com/Woolverine94/biniou/mai
 ```
   2. **Launch** the container : 
 ```bash
-docker run -it -p 7860:7860 \
+docker run -it --restart=always -p 7860:7860 \
 -v biniou_outputs:/home/biniou/biniou/outputs \
 -v biniou_models:/home/biniou/biniou/models \
 -v biniou_cache:/home/biniou/.cache/huggingface \
