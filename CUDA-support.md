@@ -5,4 +5,4 @@
     - If CUDA is enabled, using fp16 torch_dtype, which will force you to re-download the models, but half the size of them (when supported).
     - If CUDA is enabled, using cpu_offload to save as much VRAM as possible (when supported).
   * Complementary prerequisites are a 4GB+ VRAM Nvidia GPU using a working CUDA 12.1 environment and an already functional biniou standard installation.
-  * You can easily activate CUDA support by running selecting the type of optimization to activate (CPU, CUDA or ROCm for Linux), in the WebUI control module.
+  * You can easily activate CUDA support by selecting the type of optimization to activate (CPU, CUDA or ROCm for Linux), in the WebUI control module.
