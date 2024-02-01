@@ -5,8 +5,6 @@
 
   * You can easily activate ROCm support by selecting the type of optimization to activate (CPU, CUDA or ROCm for Linux), in the WebUI control module.
 
-You must now always update biniou using this ROCm update scripts, as the standard update scripts will do a rollback to the cpu-only PyTorch version.
-
 >**Note:** I don't have access to AMD compatible hardware to validate that the modifications for the ROCm compatibility are working. Any feedback through a discussion (if working and give a significant boost to inferences duration) or an issue ticket (if not working or broken), with details on your setup and tested modules will be greatly appreciated 🙏.
 
 ---
