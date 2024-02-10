@@ -8,7 +8,12 @@
   * **Output(s) :** Image(s)
   * **HF model page :** 
     - [SimianLuo/LCM_Dreamshaper_v7](https://huggingface.co/SimianLuo/LCM_Dreamshaper_v7)
+    - [segmind/Segmind-VegaRT](https://huggingface.co/segmind/Segmind-VegaRT)
     - [latent-consistency/lcm-ssd-1b](https://huggingface.co/latent-consistency/lcm-ssd-1b)
+    - [latent-consistency/lcm-lora-sdv1-5](https://huggingface.co/latent-consistency/lcm-lora-sdv1-5) LoRA model for [SG161222/Realistic_Vision_V3.0_VAE](https://huggingface.co/SG161222/Realistic_Vision_V3.0_VAE)
+    - [latent-consistency/lcm-lora-sdxl](https://huggingface.co/latent-consistency/lcm-lora-sdxl) LoRA model for [stabilityai/stable-diffusion-xl-base-1.0](https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0) 
+
+
 ## Help
   * **Usage :**
     - Fill the prompt with what you want to see in your output image
