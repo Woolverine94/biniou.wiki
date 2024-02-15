@@ -1,6 +1,6 @@
 ## About LoRA models in biniou
   * Since commit [540a437](https://github.com/Woolverine94/biniou/commit/540a4370192d313f65a5cb69da5c1c4907412b53), biniou offers experimental support for LoRA models on Stable Diffusion SD 1.5/SDXL-based models : 
-    - Currently, only **Stable Diffusion**, **img2img**, **IP-Adapter** and **ControlNet** modules are compatibles.
+    - Currently, only **Stable Diffusion**, **LCM**, **img2img**, **IP-Adapter**, **ControlNet** and **IP-Adapter FaceID** modules are compatibles.
     - You can find the LoRA options for these modules at the very bottom of their settings panels. 
     - After selection of a model in the model list, only LoRA compatibles with the model version will be displayed in the LoRA models list.
     - Select a LoRA model, and, if necessary, set its strength. 
