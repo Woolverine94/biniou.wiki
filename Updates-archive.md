@@ -1,4 +1,5 @@
 ## Updates archive
+  * **2024-02-01** : 🔥 ***CUDA support for Docker*** 🔥 : Following [contribution](https://github.com/Woolverine94/biniou/discussions/12#discussion-6161761) of [@AndrewDigitalChaos](https://github.com/AndrewDigitalChaos) (a huge thanks 🙏), biniou should now take benefits of CUDA acceleration in Docker. See [here](#dockerfile) for details. Any feedbacks will be really appreciated.
   * **2024-01-30** : 🔥 ***WebUI control module*** 🔥 : Adding a control module for the WebUI : you can now restart/stop biniou, reload UI and update directly through the WebUI.
   * **2024-01-27** : ***SD models downloader module*** : You can now download .safetensors Stable Diffusion-based models files from this module. Restart biniou to see them appears in the models list.
   * **2024-01-26** : ***LoRA models manager module*** : Using this new feature in the Global settings tab, you can now administrate LoRA models directly from biniou's interface.
