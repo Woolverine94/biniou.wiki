@@ -4,7 +4,12 @@
   * **Function :** Generate video from a prompt and a negative prompt using [AnimateLCM](https://animatelcm.github.io/) with [Stable Diffusion](https://stability.ai/stablediffusion) Models
   * **Input(s) :** Prompt, negative prompt
   * **Output(s) :** Video
-  * **HF model page :** [SG161222/Realistic_Vision_V3.0_VAE](https://huggingface.co/SG161222/Realistic_Vision_V3.0_VAE), [digiplay/AbsoluteReality_v1.8.1](https://huggingface.co/digiplay/AbsoluteReality_v1.8.1), [runwayml/stable-diffusion-v1-5](https://huggingface.co/runwayml/stable-diffusion-v1-5), [nitrosocke/Ghibli-Diffusion](https://huggingface.co/nitrosocke/Ghibli-Diffusion)
+  * **HF model page :** 
+    - [emilianJR/epiCRealism](https://huggingface.co/emilianJR/epiCRealism)
+    - [SG161222/Realistic_Vision_V3.0_VAE](https://huggingface.co/SG161222/Realistic_Vision_V3.0_VAE)
+    - [digiplay/AbsoluteReality_v1.8.1](https://huggingface.co/digiplay/AbsoluteReality_v1.8.1)
+    - [runwayml/stable-diffusion-v1-5](https://huggingface.co/runwayml/stable-diffusion-v1-5)
+    - [nitrosocke/Ghibli-Diffusion](https://huggingface.co/nitrosocke/Ghibli-Diffusion)
 ## Help
   * **Usage :**
     - (optional) Modify the settings to use another model, modify the number of frames to generate or change dimensions of the outputs
