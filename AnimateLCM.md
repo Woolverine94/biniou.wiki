@@ -1,3 +1,5 @@
+![Screenshot 2024-02-20 at 05-09-33 biniou](https://github.com/Woolverine94/biniou/assets/146110286/c2fdd7f0-f8b1-4696-96d5-7843d9732921)
+
 ⚠️ This module requires at least 16GB RAM ⚠️
 ## Informations
   * **Module :** AnimateLCM
