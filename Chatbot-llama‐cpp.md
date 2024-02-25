@@ -7,6 +7,9 @@
   * **Output(s) :** Output text
   * **HF models pages :**
     - [TheBloke/openchat_3.5-GGUF](https://huggingface.co/TheBloke/openchat_3.5-GGUF)
+    - [sayhan/gemma-7b-it-GGUF-quantized](https://huggingface.co/sayhan/gemma-7b-it-GGUF-quantized)
+    - [mlabonne/gemma-2b-it-GGUF](https://huggingface.co/mlabonne/gemma-2b-it-GGUF)
+    - [mlabonne/AlphaMonarch-7B-GGUF](https://huggingface.co/mlabonne/AlphaMonarch-7B-GGUF)
     - [TheBloke/SOLAR-10.7B-Instruct-v1.0-GGUF](https://huggingface.co/TheBloke/SOLAR-10.7B-Instruct-v1.0-GGUF)
     - [TheBloke/phi-2-GGUF](https://huggingface.co/TheBloke/phi-2-GGUF)
     - [TheBloke/mixtralnt-4x7b-test-GGUF](https://huggingface.co/TheBloke/mixtralnt-4x7b-test-GGUF)
