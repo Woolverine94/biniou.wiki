@@ -3,7 +3,7 @@
 
 
 ## Informations
-  * **Module :** Llava 1.5 (gguf)
+  * **Module :** Llava (gguf)
   * **Function :** Interrogate a chatbot about an input image using [llama-cpp-python](https://github.com/abetlen/llama-cpp-python), [Llava 1.5](https://llava-vl.github.io/) and [BakLLaVA](https://github.com/SkunkworksAI/BakLLaVA)
   * **Input(s) :** Input image, Input text
   * **Output(s) :** Output text
