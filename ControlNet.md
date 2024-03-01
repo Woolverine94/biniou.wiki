@@ -25,6 +25,14 @@
     - [lllyasviel/control_v11p_sd15_openpose](https://huggingface.co/lllyasviel/control_v11p_sd15_openpose)
     - [lllyasviel/control_v11p_sd15_scribble](https://huggingface.co/lllyasviel/control_v11p_sd15_scribble)
     - [lllyasviel/control_v11p_sd15_softedge](https://huggingface.co/lllyasviel/control_v11p_sd15_softedge)
+    - [Nacholmo/controlnet-qr-pattern-v2](https://huggingface.co/Nacholmo/controlnet-qr-pattern-v2)
+    - [monster-labs/control_v1p_sd15_qrcode_monster](https://huggingface.co/monster-labs/control_v1p_sd15_qrcode_monster)
+    - [patrickvonplaten/controlnet-canny-sdxl-1.0](https://huggingface.co/patrickvonplaten/controlnet-canny-sdxl-1.0)
+    - [patrickvonplaten/controlnet-depth-sdxl-1.0](https://huggingface.co/patrickvonplaten/controlnet-depth-sdxl-1.0)
+    - [thibaud/controlnet-openpose-sdxl-1.0](https://huggingface.co/thibaud/controlnet-openpose-sdxl-1.0)
+    - [SargeZT/controlnet-sd-xl-1.0-softedge-dexined](https://huggingface.co/SargeZT/controlnet-sd-xl-1.0-softedge-dexined)
+    - [Nacholmo/controlnet-qr-pattern-sdxl](https://huggingface.co/Nacholmo/controlnet-qr-pattern-sdxl)
+    - [monster-labs/control_v1p_sdxl_qrcode_monster](https://huggingface.co/monster-labs/control_v1p_sdxl_qrcode_monster)
 ## Help
   * **Usage :**
     - (optional) Modify the settings to use another model, change the settings for ControlNet or adjust threshold on canny
