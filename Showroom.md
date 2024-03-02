@@ -14,6 +14,14 @@
 
 [![1023577637_1709165841_4242449](https://github.com/Woolverine94/biniou/assets/146110286/cfa621a1-14ca-489c-8d98-e713927982f4)](https://github.com/Woolverine94/biniou/assets/146110286/cfa621a1-14ca-489c-8d98-e713927982f4)
 
+## img2img module
+
+**Generation settings :** Model=dataautogpt3/ProteusV0.4 | XL model=True | Sampler=DPM++ 2M SDE Karras | Steps=35 | CFG scale=7.5 | Size=687x1024 | GFPGAN=True | Token merging=0.6 | LoRA model=KappaNeuro/1987-action-figure-playset-packaging | LoRA weight=1 | Textual inversion= | nsfw_filter=True | Denoising strength=0.75 | Prompt=1987 Action Figure Playset Packaging - , Mona Lisa as an action figure toy in his package, RAW photo, ultra realistic, photo realistic, masterpiece, high quality, intricate, highly detailed, dramatic, epic, sharp, clean, 8k uhd, perfect lighting, most beautiful image ever seen | Negative prompt=out of frame, bad quality, worst quality, ugly, blurry, (bad and ugly hands:1.3), (bad and ugly faces:1.3), (bad and ugly eyes:1.3), text, characters, logo
+
+Original image | Output image
+--|--
+[![Mona_Lisa](https://github.com/Woolverine94/biniou/assets/146110286/cd7f300e-0627-49b5-a75b-5538b3a4904c)](https://github.com/Woolverine94/biniou/assets/146110286/cd7f300e-0627-49b5-a75b-5538b3a4904c) | [![1709410730_6573734](https://github.com/Woolverine94/biniou/assets/146110286/06444fa8-a7b0-4e9e-9f10-41f0c5c4b99f)](https://github.com/Woolverine94/biniou/assets/146110286/06444fa8-a7b0-4e9e-9f10-41f0c5c4b99f)
+
 ## ControlNet module
 
 **Generation settings :** Model=dataautogpt3/ProteusV0.4 | XL model=True | Sampler=DPM++ 2M SDE Karras | Steps=25 | CFG scale=7.5 | Size=1024x1024 | ControlNet strength=0.8 | Start ControlNet=0.0 | Stop ControlNet=1.0 | GFPGAN=True | Token merging=0.6 | LoRA model= | LoRA weight=1 | Textual inversion= | nsfw_filter=True | ControlNet model=patrickvonplaten/controlnet-canny-sdxl-1.0 | Prompt=an elegant woman of the 18th century in a street of Paris in 1780, RAW photo portrait, ultra realistic, photo realistic, masterpiece, high quality, intricate, highly detailed, dramatic, epic, sharp, clean, 8k uhd, perfect lighting, most beautiful image ever seen | Negative prompt=out of frame, bad quality, worst quality, ugly, blurry, (bad and ugly hands:1.3), (bad and ugly faces:1.3), (bad and ugly eyes:1.3), text, characters, logo | Seed List=6640698516
