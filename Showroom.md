@@ -1,9 +1,14 @@
 ***⚠️ Work in progress ⚠️***
 
 Text modules
+
 [Images modules](#image-modules)
+
 Audio modules
+
 Video modules
+
+---
 
 # Image modules
 
