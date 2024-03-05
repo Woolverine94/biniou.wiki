@@ -34,7 +34,7 @@ Original image | Output image
 
 ## IP-Adapter module
 
-**Generation settings :** Model=stabilityai/sdxl-turbo | XL model=True | Sampler=Euler a | Steps=4 | CFG scale=0 | Size=687x1024 | GFPGAN=False | Token merging=0.6 | LoRA model= | LoRA weight=1 | Textual inversion= | nsfw_filter=True | Denoising strength=0.3 | Prompt=a moutain landscape, RAW photo, ultra realistic, photo realistic, masterpiece, high quality, intricate, highly detailed, dramatic, epic, sharp, clean, 8k uhd, perfect lighting, most beautiful image ever seen | Negative prompt=out of frame, bad quality, worst quality, ugly, blurry, (bad and ugly hands:1.3), (bad and ugly faces:1.3), (bad and ugly eyes:1.3), text, characters, logo
+**Generation settings :** Model=stabilityai/sdxl-turbo | XL model=True | Sampler=Euler a | Steps=4 | CFG scale=0 | Size=687x1024 | GFPGAN=False | Token merging=0.6 | LoRA model= | LoRA weight=1 | Textual inversion= | nsfw_filter=True | Denoising strength=0.28 | Prompt=a moutain landscape, RAW photo, ultra realistic, photo realistic, masterpiece, high quality, intricate, highly detailed, dramatic, epic, sharp, clean, 8k uhd, perfect lighting, most beautiful image ever seen | Negative prompt=Negative prompt=out of frame, bad quality, worst quality, ugly, blurry, text, characters, logo
 
 **RealESRGAN settings :** Model=RealESRGAN_x2.pth | Scale=x2 | GFPGAN=True | 
 
