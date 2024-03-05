@@ -35,16 +35,12 @@ Original image | Output image
 ## IP-Adapter module
 
 **Generation settings :** Model=stabilityai/sdxl-turbo | XL model=True | Sampler=Euler a | Steps=4 | CFG scale=0 | Size=687x1024 | GFPGAN=False | Token merging=0.6 | LoRA model= | LoRA weight=1 | Textual inversion= | nsfw_filter=True | Denoising strength=0.3 | Prompt=a moutain landscape, RAW photo, ultra realistic, photo realistic, masterpiece, high quality, intricate, highly detailed, dramatic, epic, sharp, clean, 8k uhd, perfect lighting, most beautiful image ever seen | Negative prompt=out of frame, bad quality, worst quality, ugly, blurry, (bad and ugly hands:1.3), (bad and ugly faces:1.3), (bad and ugly eyes:1.3), text, characters, logo
-+
+
 **RealESRGAN settings :** Model=RealESRGAN_x2.pth | Scale=x2 | GFPGAN=True | 
 
 Original image | IP Adapter image | Output image
 --|--|--
 [![Mona_Lisa](https://github.com/Woolverine94/biniou/assets/146110286/cd7f300e-0627-49b5-a75b-5538b3a4904c)](https://github.com/Woolverine94/biniou/assets/146110286/cd7f300e-0627-49b5-a75b-5538b3a4904c) | [![mountain](https://github.com/Woolverine94/biniou/assets/146110286/24321e73-e3bd-47c5-92e4-0508e541a942)](https://github.com/Woolverine94/biniou/assets/146110286/24321e73-e3bd-47c5-92e4-0508e541a942) | [![1709607068_7565813](https://github.com/Woolverine94/biniou/assets/146110286/d60e7a60-0db2-4f36-bfad-2c305a779f0a)](https://github.com/Woolverine94/biniou/assets/146110286/d60e7a60-0db2-4f36-bfad-2c305a779f0a)
-
-
-
-<!-- [![1709443810_6130424](https://github.com/Woolverine94/biniou/assets/146110286/8b7c4622-de1c-4a7d-bbfb-4eb24f3b017d)](https://github.com/Woolverine94/biniou/assets/146110286/8b7c4622-de1c-4a7d-bbfb-4eb24f3b017d) -->
 
 ## ControlNet module
 
