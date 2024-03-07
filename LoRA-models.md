@@ -15,10 +15,16 @@
 
 ## Built-in LoRA models list (by Stable Diffusion model version):
   * SD 1.5 :
+    - [Kvikontent/midjourney-v6](https://huggingface.co/Kvikontent/midjourney-v6)
     - [Norod78/SD15-IllusionDiffusionPattern-LoRA](https://huggingface.co/Norod78/SD15-IllusionDiffusionPattern-LoRA)
 
   * SDXL :
     - [openskyml/dalle-3-xl](https://huggingface.co/openskyml/dalle-3-xl) : Mimic Dall-e 3 rendering
+    - [artificialguybr/ps1redmond-ps1-game-graphics-lora-for-sdxl](https://huggingface.co/artificialguybr/ps1redmond-ps1-game-graphics-lora-for-sdxl) : PS1 graphics
+    - [ProomptEngineer/pe-old-school-cartoon-style](https://huggingface.co/ProomptEngineer/pe-old-school-cartoon-style) : Generate old school cartoons images
+    - [goofyai/3d_render_style_xl](https://huggingface.co/goofyai/3d_render_style_xl) : beautiful 3d render style
+    - [artificialguybr/StickersRedmond](https://huggingface.co/artificialguybr/StickersRedmond) : Stickers-like style
+    - [TheLastBen/William_Eggleston_Style_SDXL](https://huggingface.co/TheLastBen/William_Eggleston_Style_SDXL) : Generate images in the style of William Eggleston.
     - [Pclanglais/Mickey-1928](https://huggingface.co/Pclanglais/Mickey-1928) : Mickey 1928 (Mickey Minnie Pete)
     - [Norod78/SDXL-YarnArtStyle-LoRA](https://huggingface.co/Norod78/SDXL-YarnArtStyle-LoRA) : Yarn style
     - [KappaNeuro/1987-action-figure-playset-packaging](https://huggingface.co/KappaNeuro/1987-action-figure-playset-packaging) : Generate action figure packages 
