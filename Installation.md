@@ -7,6 +7,16 @@ biniou uses a Python virtual environment, therefore it is cross-platform and you
 <p align="justify">biniou itself works inside his Python virtual environment and thus, should be harmless to your system, but its prerequisites could conflict with already installed softwares. If you're not sure how to install, and have this option, use the <a href="#dockerfile">Dockerfile install method</a>, which does not modify at all your operating system and create an isolated docker container. You could also use a virtual machine with a supported OS.</p>
 
 ## Debian 12 /  Ubuntu 22.04.3 / Linux Mint 21.2
+
+### One-click installer : 
+
+  1. **Copy/paste and execute** the following command in a terminal : 
+```bash
+sh <(curl https://raw.githubusercontent.com/Woolverine94/biniou/main/oci-debian.sh || wget -O - https://raw.githubusercontent.com/Woolverine94/biniou/main/oci-debian.sh)
+```
+
+### Manual installation : 
+
   1. **Install** the pre-requisites as root :
 ```bash
 apt install git pip python3 python3-venv gcc perl make ffmpeg openssl
