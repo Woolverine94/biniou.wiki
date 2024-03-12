@@ -1,49 +1,49 @@
 ***⚠️ Work in progress ⚠️***
 
-Text modules
+# Showroom
 
-[Images modules](#image-modules)
-
-Audio modules
-
-Video modules
+[ Text modules | [Images modules](#image-modules) | Audio modules | Video modules ]
 
 ---
 
-# Image modules
-
-## Stable Diffusion module
-
+## Image modules
+### Stable Diffusion module
 |**Generation settings**
 |:--:
-|Model=dataautogpt3/ProteusV0.4 \| XL model=True \| Sampler=DPM++ 2M SDE Karras \| Steps=25 \| CFG scale=7 \| Size=1024x1024 \| GFPGAN=True \| Token merging=0.6 \| LoRA model= \| LoRA weight=1 \| Textual inversion= \| nsfw_filter=True \| Prompt=Ghost in the Shell Stand Alone Complex, action pose, RAW photo, ultra realistic, masterpiece, best quality, intricate, highly detailed, sharp, clean, perfect lightning \| Negative prompt=out of frame, bad quality, worst quality, ugly, blurry, (bad and ugly hands:1.3),  (bad and ugly faces:1.3), (bad and ugly eyes:1.3), text, characters, logo \| Seed List=8693806620
+|Model=**dataautogpt3/ProteusV0.4** \| XL model=True \| Sampler=**DPM++ 2M SDE Karras** \| Steps=**25** \| CFG scale=7 \| Size=1024x1024 \| GFPGAN=True \| Token merging=0.6 \| LoRA model= \| LoRA weight=1 \| Textual inversion= \| nsfw_filter=True \| Prompt=**Ghost in the Shell Stand Alone Complex, action pose, RAW photo, ultra realistic, masterpiece, best quality, intricate, highly detailed, sharp, clean, perfect lightning** \| Negative prompt=**out of frame, bad quality, worst quality, ugly, blurry, (bad and ugly hands:1.3),  (bad and ugly faces:1.3), (bad and ugly eyes:1.3), text, characters, logo** \| Seed List=8693806620
 |**Output(s)**
 |[![8693806620_1709080867_2153425](https://github.com/Woolverine94/biniou/assets/146110286/5da06867-114c-4dc5-9ce9-5111bca768f3)](https://github.com/Woolverine94/biniou/assets/146110286/5da06867-114c-4dc5-9ce9-5111bca768f3)
 
 |**Generation settings** 
 |:--:
-|Model=segmind/SSD-1B \| XL model=True \| Sampler=UniPC \| Steps=10 \| CFG scale=7 \| Size=1024x1024 \| GFPGAN=False \| Token merging=0.6 \| LoRA model= \| LoRA weight=1 \| Textual inversion= \| nsfw_filter=True \| Prompt=an octopus with the head of a cute fluffy kitten, tropical underwater, RAW photo, photo realistic, ultra realistic, masterpiece, highest quality, intricate, highly detailed, sharp clean, perfect lighting, most beautiful image ever seen \| Negative prompt=out of frame, bad quality, worst quality, ugly, blurry, text, characters, logo \| Seed List=3453188039
+|Model=**segmind/SSD-1B** \| XL model=True \| Sampler=UniPC \| Steps=10 \| CFG scale=7 \| Size=1024x1024 \| GFPGAN=**False** \| Token merging=0.6 \| LoRA model= \| LoRA weight=1 \| Textual inversion= \| nsfw_filter=True \| Prompt=**an octopus with the head of a cute fluffy kitten, tropical underwater, RAW photo, photo realistic, ultra realistic, masterpiece, highest quality, intricate, highly detailed, sharp clean, perfect lighting, most beautiful image ever seen** \| Negative prompt=**out of frame, bad quality, worst quality, ugly, blurry, text, characters, logo** \| Seed List=3453188039
 |**Output(s)**
 |[![3453188039_1709861757_3883991](https://github.com/Woolverine94/biniou/assets/146110286/f3704a84-e04a-4b30-b9a1-557861fbbb4f)](https://github.com/Woolverine94/biniou/assets/146110286/f3704a84-e04a-4b30-b9a1-557861fbbb4f)
 
-## LCM module
+### LCM module
 |**Generation settings**
 |:--:
-|Model=latent-consistency/lcm-lora-sdxl \| Steps=4 \| CFG scale=0 \| Size=1024x1024 \| GFPGAN=True \| LoRA model= \| LoRA weight=1 \| Textual inversion= \| nsfw_filter=True \| Prompt=Cyberpunk synthwave style, [Wolverine\|Predator] wearing high-tech heavily damaged armor, action pose, RAW photo portrait, ultra realistic, masterpiece, best quality, intricate, highly detailed, sharp, clean, perfect lightning \| Seed List=1023577637
+|Model=**latent-consistency/lcm-lora-sdxl** \| Steps=4 \| CFG scale=0 \| Size=1024x1024 \| GFPGAN=True \| LoRA model= \| LoRA weight=1 \| Textual inversion= \| nsfw_filter=True \| Prompt=**Cyberpunk synthwave style, [Wolverine\|Predator] wearing high-tech heavily damaged armor, action pose, RAW photo portrait, ultra realistic, masterpiece, best quality, intricate, highly detailed, sharp, clean, perfect lightning** \| Seed List=1023577637
 |**Output(s)**
 |[![1023577637_1709165841_4242449](https://github.com/Woolverine94/biniou/assets/146110286/cfa621a1-14ca-489c-8d98-e713927982f4)](https://github.com/Woolverine94/biniou/assets/146110286/cfa621a1-14ca-489c-8d98-e713927982f4)
 
-## img2img module
+### PixArt-alpha module
+|**Generation settings**
+|:--:
+|Model=**PixArt-alpha/PixArt-LCM-XL-2-1024-MS** \| Sampler=LCM \| Steps=**8** \| CFG scale=0 \| Size=1024x1024 \| GFPGAN=**False** \| Token merging=0.6 \| nsfw_filter=True \| Prompt=**an anthropomorphic black cat wearing a fancy suit, looks like a dandy, eye contact, background is a Montmartre's cabaret in 1890, RAW photo, photo realistic, ultra realistic, masterpiece, high quality, highly detailed, insane details, intricate, sharp, clean, dramatic lighting, ray-tracing, intricate reflections, most beautiful image ever seen** \| Negative prompt=**out of frame, bad quality, worst quality, ugly, blurry, text, characters, logo** \| Seed List=6459874205
+|**Output(s)**
+|[![6459874205_1710285103_0913286](https://github.com/Woolverine94/biniou/assets/146110286/05abcf37-f857-4df5-83a1-7de1f599026c)](https://github.com/Woolverine94/biniou/assets/146110286/05abcf37-f857-4df5-83a1-7de1f599026c)
 
-**Generation settings :** Model=dataautogpt3/ProteusV0.4 | XL model=True | Sampler=DPM++ 2M SDE Karras | Steps=35 | CFG scale=7.5 | Size=687x1024 | GFPGAN=True | Token merging=0.6 | LoRA model=KappaNeuro/1987-action-figure-playset-packaging | LoRA weight=1 | Textual inversion= | nsfw_filter=True | Denoising strength=0.75 | Prompt=1987 Action Figure Playset Packaging - , Mona Lisa as an action figure toy in his package, RAW photo, ultra realistic, photo realistic, masterpiece, high quality, intricate, highly detailed, dramatic, epic, sharp, clean, 8k uhd, perfect lighting, most beautiful image ever seen | Negative prompt=out of frame, bad quality, worst quality, ugly, blurry, (bad and ugly hands:1.3), (bad and ugly faces:1.3), (bad and ugly eyes:1.3), text, characters, logo
+### img2img module
+**Generation settings :** Model=**dataautogpt3/ProteusV0.4** | XL model=True | Sampler=**DPM++ 2M SDE Karras** | Steps=**35** | CFG scale=7.5 | Size=687x1024 | GFPGAN=True | Token merging=0.6 | LoRA model=**KappaNeuro/1987-action-figure-playset-packaging** | LoRA weight=1 | Textual inversion= | nsfw_filter=True | Denoising strength=0.75 | Prompt=**1987 Action Figure Playset Packaging - , Mona Lisa as an action figure toy in his package, RAW photo, ultra realistic, photo realistic, masterpiece, high quality, intricate, highly detailed, dramatic, epic, sharp, clean, 8k uhd, perfect lighting, most beautiful image ever seen** | Negative prompt=**out of frame, bad quality, worst quality, ugly, blurry, (bad and ugly hands:1.3), (bad and ugly faces:1.3), (bad and ugly eyes:1.3), text, characters, logo**
 
 Original image | Output image
 --|--
 [![Mona_Lisa](https://github.com/Woolverine94/biniou/assets/146110286/cd7f300e-0627-49b5-a75b-5538b3a4904c)](https://github.com/Woolverine94/biniou/assets/146110286/cd7f300e-0627-49b5-a75b-5538b3a4904c) | [![1709410730_6573734](https://github.com/Woolverine94/biniou/assets/146110286/06444fa8-a7b0-4e9e-9f10-41f0c5c4b99f)](https://github.com/Woolverine94/biniou/assets/146110286/06444fa8-a7b0-4e9e-9f10-41f0c5c4b99f)
 
-## IP-Adapter module
+### IP-Adapter module
 
-**Generation settings :** Model=stabilityai/sdxl-turbo | XL model=True | Sampler=Euler a | Steps=4 | CFG scale=0 | Size=687x1024 | GFPGAN=False | Token merging=0.6 | LoRA model= | LoRA weight=1 | Textual inversion= | nsfw_filter=True | Denoising strength=0.28 | Prompt=a moutain landscape, RAW photo, ultra realistic, photo realistic, masterpiece, high quality, intricate, highly detailed, dramatic, epic, sharp, clean, 8k uhd, perfect lighting, most beautiful image ever seen | Negative prompt=Negative prompt=out of frame, bad quality, worst quality, ugly, blurry, text, characters, logo
+**Generation settings :** Model=**stabilityai/sdxl-turbo** | XL model=True | Sampler=Euler a | Steps=4 | CFG scale=0 | Size=687x1024 | GFPGAN=**False** | Token merging=0.6 | LoRA model= | LoRA weight=1 | Textual inversion= | nsfw_filter=True | Denoising strength=**0.28** | Prompt=**a moutain landscape, RAW photo, ultra realistic, photo realistic, masterpiece, high quality, intricate, highly detailed, dramatic, epic, sharp, clean, 8k uhd, perfect lighting, most beautiful image ever seen** | Negative prompt=**Negative prompt=out of frame, bad quality, worst quality, ugly, blurry, text, characters, logo**
 
 **RealESRGAN settings :** Model=RealESRGAN_x2.pth | Scale=x2 | GFPGAN=True | 
 
@@ -51,9 +51,9 @@ Original image | IP Adapter image | Output image
 --|--|--
 [![Mona_Lisa](https://github.com/Woolverine94/biniou/assets/146110286/cd7f300e-0627-49b5-a75b-5538b3a4904c)](https://github.com/Woolverine94/biniou/assets/146110286/cd7f300e-0627-49b5-a75b-5538b3a4904c) | [![mountain](https://github.com/Woolverine94/biniou/assets/146110286/24321e73-e3bd-47c5-92e4-0508e541a942)](https://github.com/Woolverine94/biniou/assets/146110286/24321e73-e3bd-47c5-92e4-0508e541a942) | [![1709607068_7565813](https://github.com/Woolverine94/biniou/assets/146110286/d60e7a60-0db2-4f36-bfad-2c305a779f0a)](https://github.com/Woolverine94/biniou/assets/146110286/d60e7a60-0db2-4f36-bfad-2c305a779f0a)
 
-## ControlNet module
+### ControlNet module
 
-**Generation settings :** Model=dataautogpt3/ProteusV0.4 | XL model=True | Sampler=DPM++ 2M SDE Karras | Steps=25 | CFG scale=7.5 | Size=1024x1024 | ControlNet strength=0.8 | Start ControlNet=0.0 | Stop ControlNet=1.0 | GFPGAN=True | Token merging=0.6 | LoRA model= | LoRA weight=1 | Textual inversion= | nsfw_filter=True | ControlNet model=patrickvonplaten/controlnet-canny-sdxl-1.0 | Prompt=an elegant woman of the 18th century in a street of Paris in 1780, RAW photo portrait, ultra realistic, photo realistic, masterpiece, high quality, intricate, highly detailed, dramatic, epic, sharp, clean, 8k uhd, perfect lighting, most beautiful image ever seen | Negative prompt=out of frame, bad quality, worst quality, ugly, blurry, (bad and ugly hands:1.3), (bad and ugly faces:1.3), (bad and ugly eyes:1.3), text, characters, logo | Seed List=6640698516
+**Generation settings :** Model=**dataautogpt3/ProteusV0.4** | XL model=True | Sampler=**DPM++ 2M SDE Karras** | Steps=**25** | CFG scale=7.5 | Size=1024x1024 | ControlNet strength=**0.8** | Start ControlNet=0.0 | Stop ControlNet=1.0 | GFPGAN=True | Token merging=0.6 | LoRA model= | LoRA weight=1 | Textual inversion= | nsfw_filter=True | ControlNet model=**patrickvonplaten/controlnet-canny-sdxl-1.0** | Prompt=**an elegant woman of the 18th century in a street of Paris in 1780, RAW photo portrait, ultra realistic, photo realistic, masterpiece, high quality, intricate, highly detailed, dramatic, epic, sharp, clean, 8k uhd, perfect lighting, most beautiful image ever seen** | Negative prompt=**out of frame, bad quality, worst quality, ugly, blurry, (bad and ugly hands:1.3), (bad and ugly faces:1.3), (bad and ugly eyes:1.3), text, characters, logo** | Seed List=6640698516
 
 Original image | Control image | Output image
 --|--|--
@@ -61,7 +61,7 @@ Original image | Control image | Output image
 
 ___
 
-**Generation settings :** Model=digiplay/AbsoluteReality_v1.8.1 | XL model=False | Sampler=DPM++ 2M SDE Karras | Steps=25 | CFG scale=7.5 | Size=384x512 | ControlNet strength=1.0 | Start ControlNet=0.0 | Stop ControlNet=1.0 | GFPGAN=False | Token merging=0.6 | LoRA model= | LoRA weight=1 | Textual inversion= | nsfw_filter=True | ControlNet model=Nacholmo/controlnet-qr-pattern-v2 | Prompt=a huge high wave on a beach shore, britain beach, beautiful and intricate sea, foam, beautiful summer day with high blue sky, RAW dynamic photo, photo realistic, ultra realistic, high quality, masterpiece, highly detailed, intricate, sharp, clean, hard lighting, most beautiful image ever seen | Negative prompt=out of frame, bad quality, medium quality, blurry, ugly, duplicate, text, characters, logo | Seed List=1373263174
+**Generation settings :** Model=**digiplay/AbsoluteReality_v1.8.1** | XL model=False | Sampler=**DPM++ 2M SDE Karras** | Steps=**25** | CFG scale=7.5 | Size=384x512 | ControlNet strength=1.0 | Start ControlNet=0.0 | Stop ControlNet=1.0 | GFPGAN=**False** | Token merging=0.6 | LoRA model= | LoRA weight=1 | Textual inversion= | nsfw_filter=True | ControlNet model=**Nacholmo/controlnet-qr-pattern-v2** | Prompt=**a huge high wave on a beach shore, britain beach, beautiful and intricate sea, foam, beautiful summer day with high blue sky, RAW dynamic photo, photo realistic, ultra realistic, high quality, masterpiece, highly detailed, intricate, sharp, clean, hard lighting, most beautiful image ever seen** | Negative prompt=**out of frame, bad quality, medium quality, blurry, ugly, duplicate, text, characters, logo** | Seed List=1373263174
 
 Original image | Control image | Output image
 --|--|--
