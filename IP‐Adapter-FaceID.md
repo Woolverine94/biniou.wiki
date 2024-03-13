@@ -2,7 +2,7 @@
 
 ## Informations
   * **Module :** IP-Adapter FaceID
-  * **Function :** Generate portraits using the face taken from the input image, a prompt and a negative prompt using [Stable Diffusion](https://stability.ai/stablediffusion), [IP-Adapter FaceID](https://huggingface.co/h94/IP-Adapter-FaceID) and [Insight face](https://github.com/deepinsight/insightface).
+  * **Function :** Generate portraits using the face taken from the input image, a prompt and a negative prompt using [Stable Diffusion](https://stability.ai/stablediffusion), [IP-Adapter FaceID](https://huggingface.co/h94/IP-Adapter-FaceID), [Insight face](https://github.com/deepinsight/insightface) and [Photomaker](https://huggingface.co/TencentARC/PhotoMaker).
   * **Input(s) :** Input image, prompt, negative prompt
   * **Output(s) :** Image(s)
   * **HF model page :** 
