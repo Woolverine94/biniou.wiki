@@ -1,7 +1,7 @@
 [![Ip-Adapter_FaceID](https://github.com/Woolverine94/biniou/assets/146110286/07b2c2ec-e329-4b56-8fb3-56c594d485ec)](https://github.com/Woolverine94/biniou/assets/146110286/07b2c2ec-e329-4b56-8fb3-56c594d485ec)
 
 ## Informations
-  * **Module :** IP-Adapter FaceID
+  * **Module :** Photobooth
   * **Function :** Generate portraits using the face taken from the input image, a prompt and a negative prompt using [Stable Diffusion](https://stability.ai/stablediffusion), [IP-Adapter FaceID](https://huggingface.co/h94/IP-Adapter-FaceID), [Insight face](https://github.com/deepinsight/insightface) and [Photomaker](https://huggingface.co/TencentARC/PhotoMaker).
   * **Input(s) :** Input image, prompt, negative prompt
   * **Output(s) :** Image(s)
