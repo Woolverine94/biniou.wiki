@@ -66,3 +66,11 @@ ___
 Original image | Control image | Output image
 --|--|--
 [![poseidon](https://github.com/Woolverine94/biniou/assets/146110286/17add3aa-4979-4b67-98ec-4edaad37caa7)](https://github.com/Woolverine94/biniou/assets/146110286/17add3aa-4979-4b67-98ec-4edaad37caa7)|[![controlnet](https://github.com/Woolverine94/biniou/assets/146110286/964b2395-a758-4bb1-a7b4-098e9c9d3002)](https://github.com/Woolverine94/biniou/assets/146110286/964b2395-a758-4bb1-a7b4-098e9c9d3002)|[![1373263174_1709761665_94103](https://github.com/Woolverine94/biniou/assets/146110286/8dd8f3f9-3b2a-4eb2-ad8b-2a88eede1c63)](https://github.com/Woolverine94/biniou/assets/146110286/8dd8f3f9-3b2a-4eb2-ad8b-2a88eede1c63)
+
+### Photobooth module
+
+**Generation settings :** Model=**SG161222/RealVisXL_V3.0** \| XL model=True \| Sampler=UniPC \| Steps=15 \| CFG scale=7.5 \| Size=1024x1024 \| GFPGAN=True \| Token merging=0.6 \| LoRA model= \| LoRA weight=1 \| Textual inversion= \| nsfw_filter=True \| Denoising strength=1 \| Prompt=**RAW photo medium shot of an img man posing in toga, eye contact, background is antique Athens, beautiful sunny day,  photo realistic, ultra realistic, masterpiece, best quality, dramatic, epic, intricate, highly detailed, sharp, clean, sharp focus, perfect lighting, most beautiful image ever seen** \| Negative prompt=**out of frame, bad quality, worst quality, ugly, blurry, (bad and ugly hands:1.3), (bad and ugly faces:1.3), (bad and ugly eyes:1.3), text, characters, logo** \| Seed List=3654233768
+
+Original image | Output image
+--|--
+[![Socrate_du_Louvre](https://github.com/Woolverine94/biniou/assets/146110286/5af28e3f-132e-471f-8af4-16f9452990d9)](https://github.com/Woolverine94/biniou/assets/146110286/5af28e3f-132e-471f-8af4-16f9452990d9)|[![3654233768_1710810025_6133533](https://github.com/Woolverine94/biniou/assets/146110286/41b0d00b-b938-48ff-8e2a-757e7513cb0e)](https://github.com/Woolverine94/biniou/assets/146110286/41b0d00b-b938-48ff-8e2a-757e7513cb0e)
