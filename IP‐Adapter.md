@@ -2,7 +2,7 @@
 
 ## Informations
   * **Module :** IP-Adapter
-  * **Function :** Transform an input image, with a conditional IP-Adapter image, a prompt and a negative prompt using [Stable Diffusion](https://stability.ai/stablediffusion) and [IP-Adapter](https://ip-adapter.github.io/)
+  * **Function :** Transform an input image, with a conditional IP-Adapter image, a prompt and a negative prompt using [Stable Diffusion](https://stability.ai/stablediffusion), [IP-Adapter](https://ip-adapter.github.io/) and [ostris/ip-composition-adapter](https://huggingface.co/ostris/ip-composition-adapter)
   * **Input(s) :** Input image, conditional IP-Adapter image, prompt, negative prompt
   * **Output(s) :** Image(s)
   * **HF model page :**
@@ -17,14 +17,18 @@
     - [nitrosocke/Ghibli-Diffusion](https://huggingface.co/nitrosocke/Ghibli-Diffusion)
 ## Help
   * **Usage :**
-    - Upload or import an image as an Input image
+    - (optional) Modify the settings to use another model or generate several images in a single run
+    - (optional) Select a LoRA model and set its weight
+    - Select the IP-Adapter type to use : standard (image to image + prompt) or composition (import composition into the output image)
+    - Upload or import an image as an Input image (if using standard IP-Adapter)
     - Upload an image as an IP-Adapter image
     - Set the balance between the input image and the prompts (Ip-Adapter image, prompts, negative prompt) by choosing a denoising strength value between 0.01 and 1 : 0.01 will mostly ignore the prompts, 1 will completely ignore the input image
     - Fill the prompt with what you want to see in your output image
     - Fill the negative prompt with what you DO NOT want to see in your output image
-    - (optional) Modify the settings to use another model or generate several images in a single run
     - Click the Generate button
     - After generation, generated images are displayed in the gallery. Save them individually or create a downloadable zip of the whole gallery.
+  * **LoRA models :**
+    - You could place [huggingface.co](https://huggingface.co/) or [civitai.com](https://www.civitai.com/) Stable diffusion based safetensors LoRA models in the directory ./biniou/models/lora/SD or ./biniou/models/lora/SDXL (depending on the LoRA model type : SD 1.5 or SDXL). Restart Biniou to see them in the models list.
 
 ## Examples : 
   * **Input image :** 
