@@ -10,6 +10,7 @@
     - [stabilityai/sdxl-turbo](https://huggingface.co/stabilityai/sdxl-turbo)
     - [dataautogpt3/OpenDalleV1.1](https://huggingface.co/dataautogpt3/OpenDalleV1.1)
     - [dataautogpt3/ProteusV0.4](https://huggingface.co/dataautogpt3/ProteusV0.4)
+    - [cagliostrolab/animagine-xl-3.1](https://huggingface.co/cagliostrolab/animagine-xl-3.1)
     - [digiplay/AbsoluteReality_v1.8.1](https://huggingface.co/digiplay/AbsoluteReality_v1.8.1)
     - [gsdf/Counterfeit-V2.5](https://huggingface.co/gsdf/Counterfeit-V2.5)
     - [stabilityai/stable-diffusion-xl-base-1.0](https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0)
