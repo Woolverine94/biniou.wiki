@@ -20,6 +20,8 @@
 
   * SDXL :
     - [openskyml/dalle-3-xl](https://huggingface.co/openskyml/dalle-3-xl) : Mimic Dall-e 3 rendering
+    - [ByteDance/SDXL-Lightning](https://huggingface.co/ByteDance/SDXL-Lightning) : Speed up generation using this LoRA model
+    - [ostris/face-helper-sdxl-lora](https://huggingface.co/ostris/face-helper-sdxl-lora) : Generate realistic photo portraits of fictional characters
     - [artificialguybr/ps1redmond-ps1-game-graphics-lora-for-sdxl](https://huggingface.co/artificialguybr/ps1redmond-ps1-game-graphics-lora-for-sdxl) : PS1 graphics
     - [ProomptEngineer/pe-old-school-cartoon-style](https://huggingface.co/ProomptEngineer/pe-old-school-cartoon-style) : Generate old school cartoons images
     - [goofyai/3d_render_style_xl](https://huggingface.co/goofyai/3d_render_style_xl) : beautiful 3d render style
