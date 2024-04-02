@@ -7,6 +7,10 @@
   * **Output(s) :** Output text
   * **HF models pages :**
     - [TheBloke/openchat_3.5-GGUF](https://huggingface.co/TheBloke/openchat_3.5-GGUF)
+    - [LoneStriker/Starling-LM-7B-beta-GGUF](https://huggingface.co/LoneStriker/Starling-LM-7B-beta-GGUF)
+    - [NousResearch/Hermes-2-Pro-Mistral-7B-GGUF](https://huggingface.co/NousResearch/Hermes-2-Pro-Mistral-7B-GGUF)
+    - [Lewdiculous/Kunoichi-DPO-v2-7B-GGUF-Imatrix](https://huggingface.co/Lewdiculous/Kunoichi-DPO-v2-7B-GGUF-Imatrix)
+    - [dranger003/MambaHermes-3B-GGUF](https://huggingface.co/dranger003/MambaHermes-3B-GGUF)
     - [sayhan/gemma-7b-it-GGUF-quantized](https://huggingface.co/sayhan/gemma-7b-it-GGUF-quantized)
     - [mlabonne/gemma-2b-it-GGUF](https://huggingface.co/mlabonne/gemma-2b-it-GGUF)
     - [mlabonne/AlphaMonarch-7B-GGUF](https://huggingface.co/mlabonne/AlphaMonarch-7B-GGUF)
