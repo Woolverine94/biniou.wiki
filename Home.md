@@ -1,6 +1,7 @@
 # Welcome to the biniou wiki!
 ## Menu
   * [About biniou](About-biniou)
+  * [Showroom](Showroom)
   * [Prerequisites](Prerequisites)
   * [Installation](Installation)
   * [CUDA support](CUDA-support)
