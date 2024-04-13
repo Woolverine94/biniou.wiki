@@ -6,6 +6,8 @@
   * **Output(s) :** Image(s)
   * **HF model page :**
     - [SG161222/Realistic_Vision_V3.0_VAE](https://huggingface.co/SG161222/Realistic_Vision_V3.0_VAE)
+    - [playgroundai/playground-v2-512px-base](https://huggingface.co/playgroundai/playground-v2-512px-base)
+    - [playgroundai/playground-v2-1024px-aesthetic](https://huggingface.co/playgroundai/playground-v2-1024px-aesthetic)
     - [stabilityai/sd-turbo](https://huggingface.co/stabilityai/sd-turbo)
     - [stabilityai/sdxl-turbo](https://huggingface.co/stabilityai/sdxl-turbo)
     - [thibaud/sdxl_dpo_turbo](https://huggingface.co/thibaud/sdxl_dpo_turbo)
