@@ -1,6 +1,5 @@
 [![text2video-zero](https://github.com/Woolverine94/biniou/assets/146110286/2763c53a-b4dc-452f-8d98-c5bd710800a9)](https://github.com/Woolverine94/biniou/assets/146110286/2763c53a-b4dc-452f-8d98-c5bd710800a9)
 
-
 ## Informations
   * **Module :** Text2Video-Zero
   * **Function :** Generate video from a prompt and a negative prompt using [Text2Video-Zero](https://github.com/Picsart-AI-Research/Text2Video-Zero) with [Stable Diffusion](https://stability.ai/stablediffusion) Models
@@ -8,6 +7,8 @@
   * **Output(s) :** Video
   * **HF model page :** 
     - [SG161222/Realistic_Vision_V3.0_VAE](https://huggingface.co/SG161222/Realistic_Vision_V3.0_VAE)
+    - [playgroundai/playground-v2-512px-base](https://huggingface.co/playgroundai/playground-v2-512px-base)
+    - [playgroundai/playground-v2-1024px-aesthetic](https://huggingface.co/playgroundai/playground-v2-1024px-aesthetic)
     - [stabilityai/sdxl-turbo](https://huggingface.co/stabilityai/sdxl-turbo) 
     - [cagliostrolab/animagine-xl-3.1](https://huggingface.co/cagliostrolab/animagine-xl-3.1) 
     - [dataautogpt3/OpenDalleV1.1](https://huggingface.co/dataautogpt3/OpenDalleV1.1)
