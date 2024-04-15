@@ -1,4 +1,5 @@
 ## Updates archive
+  * **2024-04-08** : 🔥 ***Exif option in Global settings*** 🔥 : Adding an opt-out option for inclusion of generation settings in exif metadatas of the generated images. 
   * **2024-04-07** : 🔥 ***Support for JPEG outputs*** 🔥 : Adding an option to Global Settings that let you choose between PNG (default) and JPEG format for output images.
   * **2024-04-06** : ***Bugfix and updates*** :
     - Fixing a bug following models renaming in the repository that completely broke AnimateLCM module.
