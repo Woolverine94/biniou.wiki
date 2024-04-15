@@ -1,5 +1,6 @@
 biniou uses a Python virtual environment, therefore it is cross-platform and you can run it on the following platforms :<br/><br/>
   • <a href="#GNULinux">GNU/Linux</a><br/>
+&nbsp;&nbsp;&nbsp;&nbsp; • <a href="#OpenSUSE-Leap-155--OpenSUSE-Tumbleweed">OpenSUSE Leap 15.5 / OpenSUSE Tumbleweed</a><br/>
 &nbsp;&nbsp;&nbsp;&nbsp; • <a href="#Rocky-93--Alma-93--CentOS-Stream-9">Rocky 9.3 /  Alma 9.3 / CentOS Stream 9</a><br/>
 &nbsp;&nbsp;&nbsp;&nbsp; • <a href="#debian-12--ubuntu-22043--linux-mint-212">Debian 12 / Ubuntu 22.04.3 / Linux Mint 21.2</a><br/>
   • <a href="#windows-10--windows-11">Windows 10 / Windows 11</a><br/>
@@ -9,6 +10,15 @@ biniou uses a Python virtual environment, therefore it is cross-platform and you
 <p align="justify">biniou itself works inside his Python virtual environment and thus, should be harmless to your system, but its prerequisites could conflict with already installed softwares. If you're not sure how to install, and have this option, use the <a href="#dockerfile">Dockerfile install method</a>, which does not modify at all your operating system and create an isolated docker container. You could also use a virtual machine with a supported OS.</p>
 
 ## GNU/Linux
+
+### OpenSUSE Leap 15.5 / OpenSUSE Tumbleweed
+
+#### One-click installer : 
+
+  1. **Copy/paste and execute** the following command in a terminal : 
+```bash
+sh <(curl https://raw.githubusercontent.com/Woolverine94/biniou/main/oci-opensuse.sh || wget -O - https://raw.githubusercontent.com/Woolverine94/biniou/main/oci-opensuse.sh)
+```
 
 ### Rocky 9.3 / Alma 9.3 / CentOS Stream 9
 
