@@ -7,6 +7,7 @@
   * **Output(s) :** Generated music
   * **HF model page :** 
     - [ucsd-reach/musicldm](https://huggingface.co/ucsd-reach/musicldm)
+    - [sanchit-gandhi/musicldm-full](https://huggingface.co/sanchit-gandhi/musicldm-full)
 ## Help
   * **Usage :**
     - Fill the prompt by describing the music you want to generate
