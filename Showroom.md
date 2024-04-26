@@ -2,7 +2,7 @@
 
 # Showroom
 
-[ Text modules | [Images modules](#image-modules) | Audio modules | Video modules ]
+[ Text modules | [Images modules](#image-modules) | Audio modules | [Video modules](#video-modules) ]
 
 ---
 
