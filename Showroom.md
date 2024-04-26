@@ -74,3 +74,13 @@ Original image | Control image | Output image
 Original image | Output image
 --|--
 [![Socrate_du_Louvre](https://github.com/Woolverine94/biniou/assets/146110286/5af28e3f-132e-471f-8af4-16f9452990d9)](https://github.com/Woolverine94/biniou/assets/146110286/5af28e3f-132e-471f-8af4-16f9452990d9)|[![3654233768_1710810025_6133533](https://github.com/Woolverine94/biniou/assets/146110286/41b0d00b-b938-48ff-8e2a-757e7513cb0e)](https://github.com/Woolverine94/biniou/assets/146110286/41b0d00b-b938-48ff-8e2a-757e7513cb0e)
+
+## Video modules
+### AnimateDiff module
+|**Generation settings**
+|:--:
+|Model=emilianJR/epiCRealism \| Adapter=ByteDance/AnimateDiff-Lightning \| Sampler=Euler \| Steps=4 \| CFG scale=1 \| Video length=16 frames \| Size=512x512 \| GFPGAN=True \| Token merging=0 \| nsfw_filter=True \| Prompt=a cute kitten playing with a red ball, background is a beautiful garden, beautiful summer day with great blue sky, RAW photo, photo realistic, ultra realistic, (masterpiece:1.3), highly detailed, intricate, intricate shadows, sharp, clean, perfect lighting \| Negative prompt=cartoon, animation, out of frame, poorly drawn, low quality, extra limb, missing limb, floating limbs, disconnected limbs, amputation, twins, duplicate, error, blurry, ugly, text, character, logo \| Seed List=2808597512
+|**Output(s)**
+|https://github.com/Woolverine94/biniou/assets/146110286/ef23f479-5943-417a-9ad6-bd83591f5d3b
+
+
