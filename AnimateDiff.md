@@ -23,7 +23,7 @@
     - You could place [huggingface.co](https://huggingface.co/) or [civitai.com](https://www.civitai.com/) Stable diffusion based safetensors models in the directory /biniou/models/Stable Diffusion. Restart Biniou to see them in the models list.
 ## Examples
   * **Prompt :** *A space rocket with trails of smoke behind it launching into space from the desert, 4k, high resolution*
-  * **Negative prompt :*bad quality, worst quality, low resolution*
+  * **Negative prompt :** *bad quality, worst quality, low resolution*
   * **Output :** 
 
 https://github.com/Woolverine94/biniou/assets/146110286/bc6809fe-7ae5-419b-a51b-ae760a7b05e1
