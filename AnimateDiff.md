@@ -2,7 +2,7 @@
 
 ⚠️ This module requires at least 16GB RAM ⚠️
 ## Informations
-  * **Module :** AnimateLCM
+  * **Module :** AnimateDiff
   * **Function :** Generate video from a prompt and a negative prompt using [AnimateLCM](https://animatelcm.github.io/) with [Stable Diffusion](https://stability.ai/stablediffusion) Models
   * **Input(s) :** Prompt, negative prompt
   * **Output(s) :** Video
