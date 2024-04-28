@@ -23,6 +23,13 @@
   - a 64 bit OS :
     - Debian 12 
     - Ubuntu 22.04.3 
+    - Linux Mint 21.2
+    - Rocky 9.3
+    - Alma 9.3
+    - CentOS Stream 9
+    - Fedora 39
+    - OpenSUSE Leap 15.5
+    - OpenSUSE Tumbleweed
     - Windows 10 22H2
     - Windows 11 22H2
     - macOS ???
