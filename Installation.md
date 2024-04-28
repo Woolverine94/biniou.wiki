@@ -1,7 +1,7 @@
 biniou uses a Python virtual environment, therefore it is cross-platform and you can run it on the following platforms :<br/><br/>
   • <a href="#GNULinux">GNU/Linux</a><br/>
 &nbsp;&nbsp;&nbsp;&nbsp; • <a href="#OpenSUSE-Leap-155--OpenSUSE-Tumbleweed">OpenSUSE Leap 15.5 / OpenSUSE Tumbleweed</a><br/>
-&nbsp;&nbsp;&nbsp;&nbsp; • <a href="#Rocky-93--Alma-93--CentOS-Stream-9">Rocky 9.3 /  Alma 9.3 / CentOS Stream 9</a><br/>
+&nbsp;&nbsp;&nbsp;&nbsp; • <a href="#Rocky-93--Alma-93--CentOS-Stream-9--Fedora-39">Rocky 9.3 /  Alma 9.3 / CentOS Stream 9 / Fedora 39</a><br/>
 &nbsp;&nbsp;&nbsp;&nbsp; • <a href="#debian-12--ubuntu-22043--linux-mint-212">Debian 12 / Ubuntu 22.04.3 / Linux Mint 21.2</a><br/>
   • <a href="#windows-10--windows-11">Windows 10 / Windows 11</a><br/>
   • <a href="#macos-homebrew-install">macOS Homebrew install</a><br/>
@@ -20,7 +20,7 @@ biniou uses a Python virtual environment, therefore it is cross-platform and you
 sh <(curl https://raw.githubusercontent.com/Woolverine94/biniou/main/oci-opensuse.sh || wget -O - https://raw.githubusercontent.com/Woolverine94/biniou/main/oci-opensuse.sh)
 ```
 
-### Rocky 9.3 / Alma 9.3 / CentOS Stream 9
+### Rocky 9.3 / Alma 9.3 / CentOS Stream 9 / Fedora 39
 
 #### One-click installer : 
 
