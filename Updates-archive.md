@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2024-05-04** : 🔥 ***Updates for Video modules*** 🔥 > Following commit [05b772e](https://github.com/Woolverine94/biniou/commit/05b772ed6c164881df6ca00c919232a66cee387a), all video modules support now the following features :
+
+    - Choice for outputs format : .mp4 video or looped animated .gif.
+    - Generation settings are included in the metadatas of both files format.
+    - FPS setting (for modules lacking it).
   * **2024-05-01** : 🔥 ***Adding support for model aipicasso/emi-2*** 🔥 > Stable Diffusion, img2img, IP-Adapter, ControlNet, Photobooth and Text2Video-Zero can now use the Japanese anime-specialized model [aipicasso/emi-2](https://huggingface.co/aipicasso/emi-2).
   * **2024-04-29** : 🔥 ***Llava modules updates*** 🔥 > Adding support for models [xtuner/llava-llama-3-8b-v1_1-gguf](https://huggingface.co/xtuner/llava-llama-3-8b-v1_1-gguf) and [xtuner/llava-phi-3-mini-gguf](https://huggingface.co/xtuner/llava-phi-3-mini-gguf) to llava module and making llava-llama-3-8b-v1_1-gguf the default model. 
   * **2024-04-28** : 🔥 ***Support for LoRA model Hyper-SD*** 🔥 > All modules compatible with LoRA models can now takes benefits of [ByteDance/Hyper-SD](https://huggingface.co/ByteDance/Hyper-SD). Hyper-SD LoRA model will allow fast generation in 1,2,4 or 8 steps (2 by default) for both SD1.5 and SDXL models. Quality of results depends on model used, but it's always fast !
