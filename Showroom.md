@@ -51,6 +51,14 @@ Original image | IP Adapter image | Output image
 --|--|--
 [![Mona_Lisa](https://github.com/Woolverine94/biniou/assets/146110286/cd7f300e-0627-49b5-a75b-5538b3a4904c)](https://github.com/Woolverine94/biniou/assets/146110286/cd7f300e-0627-49b5-a75b-5538b3a4904c) | [![mountain](https://github.com/Woolverine94/biniou/assets/146110286/24321e73-e3bd-47c5-92e4-0508e541a942)](https://github.com/Woolverine94/biniou/assets/146110286/24321e73-e3bd-47c5-92e4-0508e541a942) | [![1709607068_7565813](https://github.com/Woolverine94/biniou/assets/146110286/d60e7a60-0db2-4f36-bfad-2c305a779f0a)](https://github.com/Woolverine94/biniou/assets/146110286/d60e7a60-0db2-4f36-bfad-2c305a779f0a)
 
+### Inpaint module
+
+**Generation settings :** Model=**diffusers/stable-diffusion-xl-1.0-inpainting-0.1** \| Sampler=UniPC \| Steps=10 \| CFG scale=7.5 \| Size=1024x1024 \| GFPGAN=False \| Token merging=0.6 \| CLIP skip=None \| nsfw_filter=True \| Denoising strength=1 \| Prompt=**a mountain lake at sunset,  vivid colors, RAW photo, photo realistic, ultra realistic, intricate, highly detailed, sharp, clean, perfect lighting, golden hour** \| Negative prompt=**out of frame, bad quality, medium quality, blurry, ugly, duplicate, text, characters, logo** \| Seed List=2973008017
+
+Original image | Inpaint mask | Output image
+--|--|--
+[![tropical beach](https://github.com/Woolverine94/biniou/assets/146110286/1a5eb00e-bc0c-4f65-9f80-83374d0d3ea5)](https://github.com/Woolverine94/biniou/assets/146110286/1a5eb00e-bc0c-4f65-9f80-83374d0d3ea5) | [![inpaint_mask](https://github.com/Woolverine94/biniou/assets/146110286/a2092652-943a-480a-ad6d-815f04554e12)](https://github.com/Woolverine94/biniou/assets/146110286/a2092652-943a-480a-ad6d-815f04554e12) | [![Ice_sea](https://github.com/Woolverine94/biniou/assets/146110286/eb6ce19a-c609-4cb2-aa6f-da4400103bf2)](https://github.com/Woolverine94/biniou/assets/146110286/eb6ce19a-c609-4cb2-aa6f-da4400103bf2)
+
 ### ControlNet module
 
 **Generation settings :** Model=**dataautogpt3/ProteusV0.4** | XL model=True | Sampler=**DPM++ 2M SDE Karras** | Steps=**25** | CFG scale=7.5 | Size=1024x1024 | ControlNet strength=**0.8** | Start ControlNet=0.0 | Stop ControlNet=1.0 | GFPGAN=True | Token merging=0.6 | LoRA model= | LoRA weight=1 | Textual inversion= | nsfw_filter=True | ControlNet model=**patrickvonplaten/controlnet-canny-sdxl-1.0** | Prompt=**an elegant woman of the 18th century in a street of Paris in 1780, RAW photo portrait, ultra realistic, photo realistic, masterpiece, high quality, intricate, highly detailed, dramatic, epic, sharp, clean, 8k uhd, perfect lighting, most beautiful image ever seen** | Negative prompt=**out of frame, bad quality, worst quality, ugly, blurry, (bad and ugly hands:1.3), (bad and ugly faces:1.3), (bad and ugly eyes:1.3), text, characters, logo** | Seed List=6640698516
