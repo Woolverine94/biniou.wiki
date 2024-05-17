@@ -84,6 +84,17 @@ Original image | Output image
 [![Socrate_du_Louvre](https://github.com/Woolverine94/biniou/assets/146110286/5af28e3f-132e-471f-8af4-16f9452990d9)](https://github.com/Woolverine94/biniou/assets/146110286/5af28e3f-132e-471f-8af4-16f9452990d9)|[![3654233768_1710810025_6133533](https://github.com/Woolverine94/biniou/assets/146110286/41b0d00b-b938-48ff-8e2a-757e7513cb0e)](https://github.com/Woolverine94/biniou/assets/146110286/41b0d00b-b938-48ff-8e2a-757e7513cb0e)
 
 ## Audio modules
+
+### <u>MusicGen module</u>
+
+|**Generation settings**
+|:--:
+|Model=**facebook/musicgen-stereo-large** \| Duration=**20** \| CFG scale=3 \| Use sampling=True \| Temperature=1 \| Top_k=250 \| Top_p=0 \| Prompt=**techno music with a strong, upbeat tempo and high melodic riffs, high quality, clear**
+|**Output audio**
+
+[techno.webm](https://github.com/Woolverine94/biniou/assets/146110286/b68566af-5a9a-41fd-a008-ba432950023c)
+
+
 ### <u>MusicGen Melody module</u>
 
 **Generation settings :** Model=**facebook/musicgen-stereo-melody-large** \| Duration=**10** \| CFG scale=3 \| Use sampling=True \| Temperature=1 \| Top_k=250 \| Top_p=0 \| Source audio type=audio \| Prompt=**reggae song, guitars and drums, high quality, clean, sharp**
