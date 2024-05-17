@@ -2,7 +2,7 @@
 
 # Showroom
 
-[ Text modules | [Images modules](#image-modules) | Audio modules | [Video modules](#video-modules) ]
+[ Text modules | [Images modules](#image-modules) | [Audio modules](#audio-modules) | [Video modules](#video-modules) ]
 
 ---
 
@@ -88,9 +88,13 @@ Original image | Output image
 
 **Generation settings :** Model=**facebook/musicgen-stereo-melody-large** \| Duration=**10** \| CFG scale=3 \| Use sampling=True \| Temperature=1 \| Top_k=250 \| Top_p=0 \| Source audio type=audio \| Prompt=**reggae song, guitars and drums, high quality, clean, sharp**
 
-Original audio|Output audio
---|--
-<audio src="https://github.com/Woolverine94/biniou/assets/146110286/6bd066e8-80f2-4a79-9154-dfce2ea9386e"></audio>|<audio src="https://github.com/Woolverine94/biniou/assets/146110286/13ffb79b-fcfe-4312-9fdd-ea7f87955ed3"></audio>
+**Original audio**
+
+https://github.com/Woolverine94/biniou/assets/146110286/6bd066e8-80f2-4a79-9154-dfce2ea9386e
+
+**Output audio**
+
+https://github.com/Woolverine94/biniou/assets/146110286/13ffb79b-fcfe-4312-9fdd-ea7f87955ed3
 
 ## Video modules
 ### <u>AnimateDiff module</u>
