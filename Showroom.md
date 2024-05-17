@@ -2,9 +2,19 @@
 
 # Showroom
 
-[ Text modules | [Images modules](#image-modules) | [Audio modules](#audio-modules) | [Video modules](#video-modules) ]
+[ [Text modules](#text-modules) | [Images modules](#image-modules) | [Audio modules](#audio-modules) | [Video modules](#video-modules) ]
 
 ---
+
+## Text modules
+### <u>Llava module</u>
+**Generation settings :** Model=xtuner/llava-llama-3-8b-v1_1-gguf \| Max tokens=512 \| Stream results=False \| n_ctx=8192 \| Repeat penalty=1.1 \| Temperature=0.8 \| Top_k=40 \| Top_p=0.95 \| Prompt template=<\|begin_of_text\|><\|start_header_id\|>system<\|end_header_id\|>
+{system}<\|eot_id\|><\|start_header_id\|>user<\|end_header_id\|>
+{prompt}<\|eot_id\|><\|start_header_id\|>assistant<\|end_header_id\|> \| Prompt=**Describe precisely this picture** \| Seed=1337
+
+Input image|Output text
+--|--
+![1715789168_7222316_4453734597](https://github.com/Woolverine94/biniou/assets/146110286/9ac9de9e-b3f1-494c-99f7-2f369dd733a6)|The image captures a beautiful moment on a beach at sunset. A couple is standing close together, their bodies angled towards each other in a warm embrace. The woman, clad in a vibrant orange dress, and the man, wearing a crisp white shirt paired with dark pants, both radiate joy as they smile at the camera.</br>The backdrop of this intimate moment is nothing short of breathtaking. Palm trees sway gently on the beach, their silhouettes adding to the tropical ambiance. The sun, just beginning its descent, casts long shadows and bathes everything in a warm glow. Its reflection dances on the surface of the ocean that lies before them.</br>Despite the multitude of elements in this image, there's an undeniable focus on the couple. They are positioned centrally, drawing the viewer's attention immediately to their happiness and closeness. The rest of the scene, while equally captivating, serves as a beautiful frame around this central moment. It's a snapshot of love, shared joy, and the serenity that comes with being one with nature.
 
 ## Image modules
 ### <u>Stable Diffusion module</u>
