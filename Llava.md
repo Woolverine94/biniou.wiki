@@ -8,7 +8,10 @@
   * **Input(s) :** Input image, Input text
   * **Output(s) :** Output text
   * **HF models pages :** 
-    - [mys/ggml_bakllava-1](https://huggingface.co/mys/ggml_bakllava-1) 
+    - [xtuner/llava-llama-3-8b-v1_1-gguf](https://huggingface.co/xtuner/llava-llama-3-8b-v1_1-gguf)
+    - [xtuner/llava-phi-3-mini-gguf](https://huggingface.co/xtuner/llava-phi-3-mini-gguf)
+    - [mys/ggml_bakllava-1](https://huggingface.co/mys/ggml_bakllava-1)
+    - [cmp-nct/llava-1.6-gguf](https://huggingface.co/cmp-nct/llava-1.6-gguf)
     - [mys/ggml_llava-v1.5-7b](https://huggingface.co/mys/ggml_llava-v1.5-7b)
     - [mys/ggml_llava-v1.5-13b](https://huggingface.co/mys/ggml_llava-v1.5-13b)
 
