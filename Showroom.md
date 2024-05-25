@@ -30,6 +30,12 @@ Input image|Output text
 |**Output(s)**
 |[![3453188039_1709861757_3883991](https://github.com/Woolverine94/biniou/assets/146110286/f3704a84-e04a-4b30-b9a1-557861fbbb4f)](https://github.com/Woolverine94/biniou/assets/146110286/f3704a84-e04a-4b30-b9a1-557861fbbb4f)
 
+|**Generation settings** 
+|:--:
+|Model=**sd-community/sdxl-flash** \| XL model=True \| Sampler=DPM++ SDE \| Steps=6 \| CFG scale=3 \| Size=1024x1024 \| GFPGAN=**False** \| Token merging=0.6 \| CLIP skip=None \| LoRA model= \| LoRA weight=1 \| Textual inversion= \| nsfw_filter=True \| Prompt=**(monochrome manga drawing with thick black lines, art by Leiji Matsumoto:1.3), 8k uhd, (masterpiece:1.3), a cowboy on the surface of an alien planet, solo, space ships in the background, action pose, intricate, highly detailed sharp, clean** \| Negative prompt=**3d, cgi, digital painting, photorealistic, realistic, out of frame, bad quality, medium quality, blurry, ugly, duplicate** \| Seed List=8684570949
+|**Output(s)**
+|[![1716487201_4365876_8684570949](https://github.com/Woolverine94/biniou/assets/146110286/5a05a68d-9975-4733-9934-e0e241713b69)](https://github.com/Woolverine94/biniou/assets/146110286/5a05a68d-9975-4733-9934-e0e241713b69)
+
 ### <u>LCM module</u>
 |**Generation settings**
 |:--:
