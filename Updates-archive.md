@@ -1,4 +1,5 @@
 ## Updates archive
+  * **2024-05-18** : 🔥 ***Support for TCD LoRA models*** 🔥 > Adding support for LoRA models [h1t/TCD-SD15-LoRA](https://huggingface.co/h1t/TCD-SD15-LoRA) and [h1t/TCD-SDXL-LoRA](https://huggingface.co/h1t/TCD-SDXL-LoRA) to modules Stable Diffusion, Img2img, IP-Adapter, Controlnet and Photobooth. These 2-8 steps LoRA models are similar to Hyper-SD.
   * **2024-05-17** : 🔥 ***Adding WebUI translation feature and support for french language*** 🔥 > 
     - You can now use biniou WebUI in French by setting the default language option to "lang_FR" in the Global settings panel (restart biniou and reload the  WebUI).
     - Adding support for model [NousResearch/Hermes-2-Theta-Llama-3-8B-GGUF](https://huggingface.co/NousResearch/Hermes-2-Theta-Llama-3-8B-GGUF) to the Chatbot module.
