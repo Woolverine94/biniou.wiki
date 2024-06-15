@@ -36,6 +36,13 @@ Input image|Output text
 |**Output(s)**
 |[![1716487201_4365876_8684570949](https://github.com/Woolverine94/biniou/assets/146110286/5a05a68d-9975-4733-9934-e0e241713b69)](https://github.com/Woolverine94/biniou/assets/146110286/5a05a68d-9975-4733-9934-e0e241713b69)
 
+|**Generation settings** 
+|:--:
+|Model=v2ray/stable-diffusion-3-medium-diffusers \| XL model=False \| Sampler=Flow Match Euler \| Steps=20 \| CFG scale=7 \| Size=1024x1024 \| GFPGAN=False \| Token merging=0.6 \| CLIP skip=None \| AYS=False \| LoRA model= \| LoRA weight=1 \| Textual inversion= \| nsfw_filter=True \| Prompt=an old angry fat black cat holding a panel with text that reads "FEED ME NOW !", background is a cozy living room, RAW photo, photo realistic, ultra realistic, insane details, intricate, sharp, clean \| Negative prompt= \| Seed List=5574921008
+|**Output(s)**
+|[![1718410048_285324_5574921008](https://github.com/Woolverine94/biniou/assets/146110286/3a9d91f8-7c37-4ecc-ae08-352224825203)](https://github.com/Woolverine94/biniou/assets/146110286/3a9d91f8-7c37-4ecc-ae08-352224825203)
+
+
 ### <u>LCM module</u>
 |**Generation settings**
 |:--:
