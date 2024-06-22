@@ -1,4 +1,5 @@
 ## Updates archive
+  * **2024-06-09** : 🔥 ***Update of model Fluently-XL-v4*** 🔥 > Replacing model Fluently-XL-v4 by its final version, [Fluently-XL-Final](https://hf.co/Fluently-XL-Final).
   * **2024-06-08** : 🔥 ***New inpaint/outpaint models and LoRA models*** 🔥 >
      - Adding support for models [Lykon/dreamshaper-8-inpainting](https://hf.co/Lykon/dreamshaper-8-inpainting), [Sanster/anything-4.0-inpainting](https://hf.co/Sanster/anything-4.0-inpainting) and updating default model to [Uminosachi/realisticVisionV51_v51VAE-inpainting](https://hf.co/Uminosachi/realisticVisionV51_v51VAE-inpainting) in inpaint and outpaint modules.
     - Adding support for LoRA models [jasperai/flash-sd](https://hf.co/jasperai/flash-sd), [jasperai/flash-sdxl](https://hf.co/jasperai/flash-sdxl) and [sd-community/sdxl-flash-lora](https://hf.co/sd-community/sdxl-flash-lora). With respectively 2,4 and 6 steps, the use of these LoRA models will greatly accelerate your inferences at the cost of a small loss of quality (nearly imperceptible for the latter one).
