@@ -1,4 +1,8 @@
 ## Updates archive
+  * **2024-07-13** : 🔥 ***Updates of model list in several modules*** 🔥 >
+    - Add support for SDXL LoRA [KappaNeuro/studio-ghibli-style](https://hf.co/KappaNeuro/studio-ghibli-style) to all eligible modules.
+    - Add support for [bartowski/internlm2_5-7b-chat-1m-GGUF](https://hf.co/bartowski/internlm2_5-7b-chat-1m-GGUF) and [bartowski/codegeex4-all-9b-GGUF](https://hf.co/bartowski/codegeex4-all-9b-GGUF) to Chatbot module.
+    - Add support for [bee-kake/nanollava-1.5-gguf](https://hf.co/bee-kake/nanollava-1.5-gguf) to Llava module.
   * **2024-07-09** : 🔥 ***Support for Mann-E__Turbo*** 🔥 > Add support for LoRA model [mann-e/Mann-E_Turbo](https://hf.co/mann-e/Mann-E_Turbo) to all eligible modules. Using this 6-10 steps LoRA model, you can use Mann-E in combination with any other SDXL model.
   * **2024-07-08** : 🔥 ***Support for Mann-E_Dreams*** 🔥 > Extending support for model [mann-e/Mann-E_Dreams](https://hf.co/mann-e/Mann-E_Dreams) to all Stable Diffusion-based modules.
   * **2024-07-07** : 🔥 ***Support for Mann-E_Dreams*** 🔥 > Adding support for model [mann-e/Mann-E_Dreams](https://hf.co/mann-e/Mann-E_Dreams) to Stable Diffusion module. This atypical (768x768) SDXL model can generate beautiful results in only 6-10 steps. 
