@@ -4,7 +4,7 @@ biniou uses a Python virtual environment, therefore it is cross-platform and you
 &nbsp;&nbsp;&nbsp;&nbsp; • <a href="#Rocky-93--Alma-93--CentOS-Stream-9--Fedora-39">Rocky 9.3 /  Alma 9.3 / CentOS Stream 9 / Fedora 39</a><br/>
 &nbsp;&nbsp;&nbsp;&nbsp; • <a href="#debian-12--ubuntu-22043--ubuntu-2404--linux-mint-212">Debian 12 / Ubuntu 22.04.3 / Ubuntu 24.04 / Linux Mint 21.2</a><br/>
   • <a href="#windows-10--windows-11">Windows 10 / Windows 11</a><br/>
-  • <a href="#macos-homebrew-install">macOS Homebrew install</a><br/>
+  • <a href="#macos-intel-homebrew-install">macOS Intel Homebrew install</a><br/>
   • <a href="#dockerfile">Docker via Dockerfile</a><br/>
 
 <p align="justify">biniou itself works inside his Python virtual environment and thus, should be harmless to your system, but its prerequisites could conflict with already installed softwares. If you're not sure how to install, and have this option, use the <a href="#dockerfile">Dockerfile install method</a>, which does not modify at all your operating system and create an isolated docker container. You could also use a virtual machine with a supported OS.</p>
@@ -80,8 +80,8 @@ Windows installation has more prerequisites than GNU/Linux one, and requires fol
 
 All the installation is automated, but Windows UAC will ask you confirmation for each software installed during the "prerequisites" phase. You can avoid this by running the choosen installer as administrator.
 
-## macOS Homebrew install
-⚠️ Homebrew install is ***theoretically*** compatible with macOS, but has not been tested. Use at your own risk. ⚠️
+## macOS Intel Homebrew install
+⚠️ Homebrew install is ***theoretically*** compatible with macOS Intel, but has not been tested. Use at your own risk. Also note that biniou is currently incompatible with Apple silicon. ⚠️
   1. **Install** [Homebrew](https://brew.sh/) for your operating system
   2. **Install** required homebrew "bottles" : 
 ```bash
