@@ -1,6 +1,6 @@
 ## Prerequisites
 * **Minimal hardware :**
-  - 64bit CPU
+  - 64bit CPU (AMD64 architecture ONLY)
   - 8GB RAM
   - Storage requirements :
     - for Linux : at least 20GB for installation without models.
@@ -10,7 +10,7 @@
   - Internet access (required only for installation) : unlimited bandwith optical fiber internet access
 
 * **Recommended hardware :**
-  - Massively multicore 64bit CPU
+  - Massively multicore 64bit CPU (AMD64 architecture ONLY) and a GPU compatible with CUDA or ROCm
   - 16GB+ RAM
   - Storage requirements :
     - for Linux : around 100GB for installation including all defaults models.
@@ -34,4 +34,4 @@
     - Windows 11 22H2
     - macOS ???
 
-><u>Note :</u> biniou does not still support Cuda or ROCm and thus does not need a dedicated GPU to run. You can install it in a virtual machine.
+><u>Note :</u> biniou support Cuda or ROCm but does not require a dedicated GPU to run. You can install it in a virtual machine.
