@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2024-08-17** : 🔥 ***This week's updates*** 🔥 >
+    - Add support for [bartowski/gemma-2-2b-it-abliterated-GGUF](https://hf.co/bartowski/gemma-2-2b-it-abliterated-GGUF), [bartowski/Qwen2-Math-7B-Instruct-GGUF](https://hf.co/bartowski/Qwen2-Math-7B-Instruct-GGUF) and [bartowski/Peach-9B-8k-Roleplay-GGUF](https://hf.co/bartowski/Peach-9B-8k-Roleplay-GGUF) to Chatbot module.
+    - Add support for SD 1.5 model [xyn-ai/anything-v4.0](https://hf.co/xyn-ai/anything-v4.0), [fluently/Fluently-anime](https://hf.co/fluently/Fluently-anime), [fluently/Fluently-epic](https://hf.co/fluently/Fluently-epic) and SDXL Models [yodayo-ai/clandestine-xl-1.0](https://hf.co/yodayo-ai/clandestine-xl-1.0), [GraydientPlatformAPI/epicrealism-lightning-xl](https://hf.co/GraydientPlatformAPI/epicrealism-lightning-xl) to Stable Diffusion-based module.
+    - Bugfixes for Photobooth module.
+  * **2024-08-11** : 🔥 ***Add categories to Chatbot module and LoRA models*** 🔥 > Following previous updates, adding models categories to the Chatbot module models list, and to the LoRA models list, for each eligible modules.
   * **2024-08-10** : 🔥 ***This week's updates*** 🔥 >
     - Add support for [cognitivecomputations/dolphin-2.9.3-mistral-nemo-12b-gguf](https://hf.co/cognitivecomputations/dolphin-2.9.3-mistral-nemo-12b-gguf) to Chatbot module. 
     - Add support for SD 1.5 model [SG161222/Paragon_V1.0](https://hf.co/SG161222/Paragon_V1.0) and SDXL Models [mann-e/Mann-E_Art](https://hf.co/mann-e/Mann-E_Art), [etri-vilab/koala-lightning-700m](https://hf.co/etri-vilab/koala-lightning-700m) and [etri-vilab/koala-lightning-1b](https://hf.co/etri-vilab/koala-lightning-1b) to Stable Diffusion-based module.
