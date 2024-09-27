@@ -1,4 +1,18 @@
 ## Updates archive
+  * **2024-09-07** : 🔥 ***This week's updates*** 🔥 >
+    - Update of Tiny model [bartowski/Phi-3.5-mini-instruct-GGUF](https://hf.co/bartowski/Phi-3.5-mini-instruct-GGUF) to [Phi-3.5-mini-instruct_Uncensored-GGUF](https://hf.co/Phi-3.5-mini-instruct_Uncensored-GGUF) for Chatbot module.
+    - Update for SDXL family model RealvisXL to [SG161222/RealVisXL_V5.0](https://hf.co/SG161222/RealVisXL_V5.0) and fast SDXL Model [SG161222/RealVisXL_V5.0_Lightning](https://hf.co/SG161222/RealVisXL_V5.0_Lightning) to Stable Diffusion-based module.
+    - Add support for SDXL model [GraydientPlatformAPI/flashback-xl](https://hf.co/GraydientPlatformAPI/flashback-xl) to Stable Diffusion-based module.
+    - Add support for Fast SDXL LoRA models [GraydientPlatformAPI/lightning-faster-lora](https://hf.co/GraydientPlatformAPI/lightning-faster-lora) to Stable Diffusion-based module.
+    - Add support for multiple LoRA (up to 5 !) in the Stable Diffusion module. It will be extended to others eligibles modules after further testing. Please note that only the first LoRA model list display Fast LoRA models, as there's no reason to use several of them.
+    - Bugfixes for CUDA optimization in Chatbot and llava modules thanks to [@natlamir](https://github.com/natlamir).
+    - Workaround for installation of biniou on Apple silicon thanks to [@lepicodon](https://github.com/lepicodon).
+  * **2024-08-31** : 🔥 ***This week's updates*** 🔥 >
+    - Add support for [model bartowski/Llama-3.1-Storm-8B-GGUF](https://hf.co/bartowski/Llama-3.1-Storm-8B-GGUF) and [bartowski/xLAM-7b-r-GGUF](https://hf.co/bartowski/xLAM-7b-r-GGUF) to Chatbot module.
+    - Add support for SD 1.5 model [Yntec/VisionVision](https://hf.co/Yntec/VisionVision), SDXL anime model [stablediffusionapi/anime-journey-v2](https://hf.co/stablediffusionapi/anime-journey-v2) and fast SDXL Model [GraydientPlatformAPI/lustify-lightning](https://hf.co/GraydientPlatformAPI/lustify-lightning) to Stable Diffusion-based module.
+    - Add support for SDXL LoRA models [goofyai/disney_style_xl](https://hf.co/goofyai/disney_style_xl), [goofyai/cyborg_style_xl](https://hf.co/goofyai/cyborg_style_xl) and [goofyai/Leonardo_Ai_Style_Illustration](https://hf.co/goofyai/Leonardo_Ai_Style_Illustration) to Stable Diffusion-based module.
+    - Add support for custom install path in install_win.cmd. 
+    - Bugfixes and typofix to various modules : thanks to [@trolley813](https://github.com/trolley813), [@vincent0408](https://github.com/vincent0408) and [@eltociear](https://github.com/eltociear).
   * **2024-08-24** : 🔥 ***This week's updates*** 🔥 >
     - Add support for [mlabonne/Hermes-3-Llama-3.1-8B-lorablated-GGUF](https://hf.co/mlabonne/Hermes-3-Llama-3.1-8B-lorablated-GGUF), [bartowski/2B_or_not_2B-GGUF](https://hf.co/bartowski/2B_or_not_2B-GGUF), [mradermacher/Bio-Medical-Llama-3.1-8B-GGUF](https://hf.co/mradermacher/Bio-Medical-Llama-3.1-8B-GGUF) and [bartowski/Phi-3.5-mini-instruct-GGUF](https://hf.co/bartowski/Phi-3.5-mini-instruct-GGUF) to Chatbot module.
     - Add support for ControlNet model [brad-twinkl/controlnet-union-sdxl-1.0-promax](https://hf.co/brad-twinkl/controlnet-union-sdxl-1.0-promax) to ControlNet module.
