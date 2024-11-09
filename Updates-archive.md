@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2024-10-19** : 🔥 ***This week's updates*** 🔥 >
+    - Add support for SDXL anime model [Bakanayatsu/ponyDiffusion-V6-XL-Turbo-DPO](https://hf.co/Bakanayatsu/ponyDiffusion-V6-XL-Turbo-DPO) and SDXL model [comin/IterComp](https://hf.co/comin/IterComp).
+    - Add support for SDXL "Sliders" LoRA models [LyliaEngine/add-detail-xl](https://hf.co/LyliaEngine/add-detail-xl), [ntc-ai/SDXL-LoRA-slider.pixar-style](https://hf.co/ntc-ai/SDXL-LoRA-slider.pixar-style) and [ntc-ai/SDXL-LoRA-slider.Studio-Ghibli-style](https://hf.co/ntc-ai/SDXL-LoRA-slider.Studio-Ghibli-style).
+    - Code enhancement for Photobooth module.
+    - Bugfixes for critical errors in install scripts.
   * **2024-10-19** : 🔥 ***Installer bugfix and re-enabling audiocraft*** 🔥 >
 Audiocraft is usable again, bugfix for dependencies hell at installation time and bugfix for huggingface_hub error at startup.
   * **2024-10-18** : 🔥 ***Disabling audiocraft-based modules*** 🔥 >
