@@ -1,4 +1,17 @@
 ## Updates archive
+
+  * **2024-12-21** : 🔥 ***This week's updates*** 🔥 >
+    - Add support for Chatbot specialized model [bartowski/oxy-1-small-GGUF](https://hf.co/bartowski/oxy-1-small-GGUF) and upgrade of Chatbot model Granite 3.0 8B to [bartowski/granite-3.1-8b-instruct-GGUF](https://hf.co/bartowski/granite-3.1-8b-instruct-GGUF).
+    - Add support for SDXL model  [Spestly/OdysseyXL-1.0](https://hf.co/Spestly/OdysseyXL-1.0).
+    - Add support for SD 3.5 "fast" LoRA model [sunhaha123/stable-diffusion-3.5-medium-turbo](https://hf.co/sunhaha123/stable-diffusion-3.5-medium-turbo) (8 steps inferences).
+    - Add support for Flux LoRA models [SouthbayJay/t-shirt-vector-style-flux](https://hf.co/SouthbayJay/t-shirt-vector-style-flux), [fofr/flux-handwriting](https://hf.co/fofr/flux-handwriting), [Norod78/chalk-board-drawing-flux](https://hf.co/Norod78/chalk-board-drawing-flux), [Norod78/humeow-flux](https://hf.co/Norod78/humeow-flux), [Norod78/ms-fluentui-style-emoji-flux](https://hf.co/Norod78/ms-fluentui-style-emoji-flux), [leonel4rd/Shogunflux](https://hf.co/leonel4rd/Shogunflux), [strangerzonehf/Flux-3D-Emojies-LoRA](https://hf.co/strangerzonehf/Flux-3D-Emojies-LoRA) and [Nishitbaria/Anime-style-flux-lora-Large](https://hf.co/Nishitbaria/Anime-style-flux-lora-Large).
+  * **2024-12-14** : 🔥 ***This week's updates*** 🔥 >
+    - Add support for Chatbot model [bartowski/EuroLLM-9B-Instruct-GGUF](https://hf.co/bartowski/EuroLLM-9B-Instruct-GGUF) and Chatbot "Tiny" model [bartowski/Hermes-3-Llama-3.2-3B-GGUF](https://hf.co/bartowski/Hermes-3-Llama-3.2-3B-GGUF).
+    - Add support for SDXL model  [dataautogpt3/ProteusSigma](https://hf.co/dataautogpt3/ProteusSigma).
+    - Add support for Flux "fast" LoRA model [alimama-creative/FLUX.1-Turbo-Alpha](https://hf.co/alimama-creative/FLUX.1-Turbo-Alpha) (8 steps inferences).
+    - Add support for Flux LoRA models [strangerzonehf/Flux-Icon-Kit-LoRA](https://hf.co/strangerzonehf/Flux-Icon-Kit-LoRA), [strangerzonehf/Flux-Ghibli-Art-LoRA](https://hf.co/strangerzonehf/Flux-Ghibli-Art-LoRA), [UmeAiRT/FLUX.1-dev-LoRA-Modern_Pixel_art](https://hf.co/UmeAiRT/FLUX.1-dev-LoRA-Modern_Pixel_art), [prithivMLmods/Flux.1-Dev-Stamp-Art-LoRA](https://hf.co/prithivMLmods/Flux.1-Dev-Stamp-Art-LoRA), [glif-loradex-trainer/insectagon_Eightball_comics](https://hf.co/glif-loradex-trainer/insectagon_Eightball_comics) and [strangerzonehf/Flux-Xmas-3D-LoRA](https://hf.co/strangerzonehf/Flux-Xmas-3D-LoRA).
+    - Update of Flux LoRA model [kudzueye/Boreal](https://hf.co/kudzueye/Boreal) to [kudzueye/boreal-flux-dev-v2](https://hf.co/kudzueye/boreal-flux-dev-v2).
+    - Bugfixes for WebUI when using Flux models and crash following peft upgrade.
   * **2024-12-07** : 🔥 ***This week's updates*** 🔥 >
     - Add support for Chatbot models [bartowski/Teuken-7B-instruct-research-v0.4-GGUF](https://hf.co/bartowski/Teuken-7B-instruct-research-v0.4-GGUF) and [bartowski/deepthought-8b-llama-v0.01-alpha-GGUF](https://hf.co/bartowski/deepthought-8b-llama-v0.01-alpha-GGUF).
     - Add support for Flux Fast LoRA model [RED-AIGC/TDD](https://hf.co/RED-AIGC/TDD).
