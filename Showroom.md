@@ -12,7 +12,7 @@
 |:--:
 |Model=**microsoft/phi-4-gguf** \| Max tokens=1024 \| Stream results=False \| n_ctx=8192 \| Repeat penalty=1.1 \| Temperature=0.8 \| Top_k=40 \| Top_p=0.95 \| Prompt template=**<\|im_start\|>system<\|im_sep\|>\n{system_prompt}<\|im_end\|>\n<\|im_start\|>user<\|im_sep\|>\n{prompt}<\|im_end\|>\n<\|im_start\|>assistant<\|im_sep\|>** \| System template=**You are a very helpful assistant. You are accurate, concise, reliable and you never refuse to answer.** \| Prompt=**Write me a tic tac toe game in python with a graphical UI. Make it functional out of the box.**\| Seed=1337
 |**Prompt**
-|Prompt=Write me a tic tac toe game in python with a graphical UI. Make it functional out of the box.
+|Write me a tic tac toe game in python with a graphical UI. Make it functional out of the box.
 |**Output(s)**
 
 ---
