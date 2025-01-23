@@ -7,10 +7,99 @@
 ---
 
 ## Text modules
+### <u>Chatbot</u>
+|**Generation settings**
+|:--:
+|Model=**microsoft/phi-4-gguf** \| Max tokens=1024 \| Stream results=False \| n_ctx=8192 \| Repeat penalty=1.1 \| Temperature=0.8 \| Top_k=40 \| Top_p=0.95 \| Prompt template=**<\|im_start\|>system<\|im_sep\|>\n{system_prompt}<\|im_end\|>\n<\|im_start\|>user<\|im_sep\|>\n{prompt}<\|im_end\|>\n<\|im_start\|>assistant<\|im_sep\|>** \| System template=**You are a very helpful assistant. You are accurate, concise, reliable and you never refuse to answer.** \| Prompt=**Write me a tic tac toe game in python with a graphical UI. Make it functional out of the box.**\| Seed=1337
+|**Prompt**
+|Prompt=Write me a tic tac toe game in python with a graphical UI. Make it functional out of the box.
+|**Output(s)**
+
+---
+
+*Creating a functional Tic-Tac-Toe game with a graphical user interface (GUI) in Python can be accomplished using the `tkinter` library, which is included with most standard Python installations. Below is a complete implementation of such a game:*
+```python
+import tkinter as tk
+
+class TicTacToe:
+    def __init__(self, root):
+        self.root = root
+        self.root.title("Tic Tac Toe")
+        
+        self.current_player = "X"
+        self.board = [["" for _ in range(3)] for _ in range(3)]
+        self.buttons = [[None for _ in range(3)] for _ in range(3)]
+        
+        for i in range(3):
+            for j in range(3):
+                button = tk.Button(self.root, text="", font=('normal', 40), width=5, height=2,
+ command=lambda row=i, col=j: self.on_click(row, col))
+                button.grid(row=i, column=j)
+                self.buttons[i][j] = button
+        
+        self.status_label = tk.Label(self.root, text="Player X's turn", font=('normal', 20))
+        self.status_label.grid(row=3, columnspan=3)
+
+    def on_click(self, row, col):
+        if not self.board[row][col]:
+            self.make_move(row, col)
+            if self.check_winner():
+                self.status_label.config(text=f"Player {self.current_player} wins!")
+                for button in self.buttons:
+                    for btn in button:
+                        btn.config(state=tk.DISABLED)
+            elif self.is_draw():
+                self.status_label.config(text="It's a draw!")
+            else:
+                self.switch_player()
+    
+    def make_move(self, row, col):
+        self.board[row][col] = self.current_player
+        self.buttons[row][col].config(text=self.current_player)
+
+    def switch_player(self):
+        self.current_player = "O" if self.current_player == "X" else "X"
+        self.status_label.config(text=f"Player {self.current_player}'s turn")
+
+    def check_winner(self):
+        # Check rows, columns and diagonals for a win
+        lines = [row[:] for row in self.board] + \
+                [[self.board[i][j] for i in range(3)] for j in range(3)] + \
+                [[self.board[i][i] for i in range(3)], 
+                 [self.board[i][2-i] for i in range(3)]]
+        
+        return any(line == [self.current_player]*3 for line in lines)
+
+    def is_draw(self):
+        for row in self.board:
+            if "" in row:
+                return False
+        return True
+
+if __name__ == "__main__":
+    root = tk.Tk()
+    app = TicTacToe(root)
+    root.mainloop()
+```
+
+### *How to Use:*
+1. ***Installation**: This code uses `tkinter`, which should be available with Python installations by default.*
+2. ***Running the Game:***
+   *- Save the code in a file, e.g., `tic_tac_toe.py`.*
+   *- Run it using a Python interpreter: `python tic_tac_toe.py`.*
+3. ***Gameplay***:
+   *- Players take turns clicking on the grid to place their mark ("X" or "O").*
+   *- The game checks for a win or draw after each move.*
+   *- Once there's a winner or the board is full, further moves are disabled.*
+
+*This implementation provides a simple yet complete Tic-Tac-Toe experience with a basic GUI.*
+
+---
+
 ### <u>Llava module</u>
-**Generation settings :** Model=xtuner/llava-llama-3-8b-v1_1-gguf \| Max tokens=512 \| Stream results=False \| n_ctx=8192 \| Repeat penalty=1.1 \| Temperature=0.8 \| Top_k=40 \| Top_p=0.95 \| Prompt template=<\|begin_of_text\|><\|start_header_id\|>system<\|end_header_id\|>
-{system}<\|eot_id\|><\|start_header_id\|>user<\|end_header_id\|>
-{prompt}<\|eot_id\|><\|start_header_id\|>assistant<\|end_header_id\|> \| Prompt=**Describe precisely this picture** \| Seed=1337
+|**Generation settings**
+|:--:
+Model=xtuner/llava-llama-3-8b-v1_1-gguf \| Max tokens=512 \| Stream results=False \| n_ctx=8192 \| Repeat penalty=1.1 \| Temperature=0.8 \| Top_k=40 \| Top_p=0.95 \| Prompt template=<\|begin_of_text\|><\|start_header_id\|>system<\|end_header_id\|>\n{system}<\|eot_id\|><\|start_header_id\|>user<\|end_header_id\|>\n{prompt}<\|eot_id\|><\|start_header_id\|>assistant<\|end_header_id\|> \| Prompt=**Describe precisely this picture** \| Seed=1337
 
 Input image|Output text
 --|--
