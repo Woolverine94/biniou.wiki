@@ -1,5 +1,12 @@
 ## Updates archive
 
+  * **2024-12-28** : 🔥 ***This week's updates*** 🔥 >
+    - Add support for Chatbot specialized models [bartowski/Tulu-MathLingo-8B-GGUF](https://hf.co/bartowski/Tulu-MathLingo-8B-GGUF), [AlicanKiraz0/SenecaLLM-Q4_K_M-GGUF](https://hf.co/AlicanKiraz0/SenecaLLM-Q4_K_M-GGUF) and Chatbot model [bartowski/moxin-chat-7b-GGUF](https://hf.co/bartowski/moxin-chat-7b-GGUF).
+    - Add support for SD 3.5 Large model [aipicasso/emi-3](https://hf.co/aipicasso/emi-3).
+    - Add support for SD 3.5 Medium Turbo (8 steps) model [tensorart/stable-diffusion-3.5-medium-turbo](https://hf.co/tensorart/stable-diffusion-3.5-medium-turbo).
+    - Add support for SDXL fast (4 steps) LoRA model [alimama-creative/slam-lora-sdxl](https://hf.co/alimama-creative/slam-lora-sdxl).
+    - Add support for Flux LoRA models [Datou1111/Yoji_Shinkawa](https://hf.co/Datou1111/Yoji_Shinkawa), [youknownothing/flux_dreamscape](https://hf.co/youknownothing/flux_dreamscape), [Datou1111/shou_xin](https://hf.co/Datou1111/shou_xin), [glif-loradex-trainer/swapagrawal14_tattoo_artist_v1](https://hf.co/glif-loradex-trainer/swapagrawal14_tattoo_artist_v1), [gokaygokay/Flux-Engrave-LoRA](https://hf.co/gokaygokay/Flux-Engrave-LoRA), [gokaygokay/Flux-Mosaic-LoRA](https://hf.co/gokaygokay/Flux-Mosaic-LoRA), [glif-loradex-trainer/quitters_flux_dev_gc_boxart](https://hf.co/glif-loradex-trainer/quitters_flux_dev_gc_boxart) and [glif-loradex-trainer/x_bulbul_x_Playstation_2_Game_Covers](https://hf.co/glif-loradex-trainer/x_bulbul_x_Playstation_2_Game_Covers).
+    - Add support for Flux models [black-forest-labs/FLUX.1-schnell](https://hf.co/black-forest-labs/FLUX.1-schnell), [ChuckMcSneed/FLUX.1-dev](https://hf.co/ChuckMcSneed/FLUX.1-dev) and  [sayakpaul/FLUX.1-merged](https://hf.co/sayakpaul/FLUX.1-merged). Please note that these 3 huges (but highly qualitatives !) models will requires at least 70GB RAM for CPU-only inferences.
   * **2024-12-21** : 🔥 ***This week's updates*** 🔥 >
     - Add support for Chatbot specialized model [bartowski/oxy-1-small-GGUF](https://hf.co/bartowski/oxy-1-small-GGUF) and upgrade of Chatbot model Granite 3.0 8B to [bartowski/granite-3.1-8b-instruct-GGUF](https://hf.co/bartowski/granite-3.1-8b-instruct-GGUF).
     - Add support for SDXL model  [Spestly/OdysseyXL-1.0](https://hf.co/Spestly/OdysseyXL-1.0).
