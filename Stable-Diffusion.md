@@ -6,35 +6,26 @@
   * **Output(s) :** Image(s)
   * **HF model page :**
 
-    - [SG161222/Realistic_Vision_V3.0_VAE](https://huggingface.co/SG161222/Realistic_Vision_V3.0_VAE)
-    - [IDKiro/sdxs-512-dreamshaper](https://huggingface.co/IDKiro/sdxs-512-dreamshaper)
-    - [IDKiro/sdxs-512-0.9](https://huggingface.co/IDKiro/sdxs-512-0.9)
-    - [RunDiffusion/Juggernaut-XL-Lightning](https://huggingface.co/RunDiffusion/Juggernaut-XL-Lightning)
-    - [Fluently-XL-v3-Lightning](https://huggingface.co/fluently/Fluently-XL-v3-Lightning),
-    - [fluently/Fluently-XL-v4](https://huggingface.co/fluently/Fluently-XL-v4)
-    - [recoilme/ColorfulXL-Lightning](https://huggingface.co/recoilme/ColorfulXL-Lightning)
-    - [playgroundai/playground-v2-512px-base](https://huggingface.co/playgroundai/playground-v2-512px-base)
-    - [playgroundai/playground-v2-1024px-aesthetic](https://huggingface.co/playgroundai/playground-v2-1024px-aesthetic)
-    - [playgroundai/playground-v2.5-1024px-aesthetic](https://huggingface.co/playgroundai/playground-v2.5-1024px-aesthetic)
-    - [stabilityai/sd-turbo](https://huggingface.co/stabilityai/sd-turbo)
-    - [stabilityai/sdxl-turbo](https://huggingface.co/stabilityai/sdxl-turbo)
-    - [thibaud/sdxl_dpo_turbo](https://huggingface.co/thibaud/sdxl_dpo_turbo)
-    - [SG161222/RealVisXL_V4.0_Lightning](https://huggingface.co/SG161222/RealVisXL_V4.0_Lightning)
-    - [cagliostrolab/animagine-xl-3.1](https://huggingface.co/cagliostrolab/animagine-xl-3.1)
-    - [aipicasso/emi-2](https://huggingface.co/aipicasso/emi-2)
-    - [IDEA-CCNL/Taiyi-Stable-Diffusion-XL-3.5B](https://huggingface.co/IDEA-CCNL/Taiyi-Stable-Diffusion-XL-3.5B)
-    - [dataautogpt3/OpenDalleV1.1](https://huggingface.co/dataautogpt3/OpenDalleV1.1)
-    - [dataautogpt3/ProteusV0.4](https://huggingface.co/dataautogpt3/ProteusV0.4)
-    - [dataautogpt3/ProteusV0.4-Lightning](https://huggingface.co/dataautogpt3/ProteusV0.4-Lightning)
-    - [etri-vilab/koala-1b](https://huggingface.co/etri-vilab/koala-1b)
-    - [etri-vilab/koala-700m](https://huggingface.co/etri-vilab/koala-700m)
-    - [digiplay/AbsoluteReality_v1.8.1](https://huggingface.co/digiplay/AbsoluteReality_v1.8.1)
-    - [segmind/Segmind-Vega](https://huggingface.co/segmind/Segmind-Vega)
-    - [segmind/SSD-1B](https://huggingface.co/segmind/SSD-1B)
-    - [gsdf/Counterfeit-V2.5](https://huggingface.co/gsdf/Counterfeit-V2.5)
-    - [stabilityai/stable-diffusion-xl-base-1.0](https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0)
-    - [runwayml/stable-diffusion-v1-5](https://huggingface.co/runwayml/stable-diffusion-v1-5)
-    - [nitrosocke/Ghibli-Diffusion](https://huggingface.co/nitrosocke/Ghibli-Diffusion)
+-[ 👍 SD15 ]-: [SG161222/Realistic_Vision_V3.0_VAE](https://huggingface.co/SG161222/Realistic_Vision_V3.0_VAE), [Yntec/VisionVision](https://huggingface.co/Yntec/VisionVision), [fluently/Fluently-epic](https://huggingface.co/fluently/Fluently-epic), [SG161222/Paragon_V1.0](https://huggingface.co/SG161222/Paragon_V1.0), [digiplay/AbsoluteReality_v1.8.1](https://huggingface.co/digiplay/AbsoluteReality_v1.8.1), [digiplay/majicMIX_realistic_v7](https://huggingface.co/digiplay/majicMIX_realistic_v7), [SPO-Diffusion-Models/SPO-SD-v1-5_4k-p_10ep](https://huggingface.co/SPO-Diffusion-Models/SPO-SD-v1-5_4k-p_10ep), [digiplay/PerfectDeliberate_v5](https://huggingface.co/digiplay/PerfectDeliberate_v5), [runwayml/stable-diffusion-v1-5](https://huggingface.co/runwayml/stable-diffusion-v1-5),
+
+-[ 👍 🚀 Fast SD15 ]-: [IDKiro/sdxs-512-0.9](https://huggingface.co/IDKiro/sdxs-512-0.9), [IDKiro/sdxs-512-dreamshaper](https://huggingface.co/IDKiro/sdxs-512-dreamshaper), [stabilityai/sd-turbo](https://huggingface.co/stabilityai/sd-turbo),
+
+-[ 👍 🇯🇵 Anime SD15 ]-: [gsdf/Counterfeit-V2.5](https://huggingface.co/gsdf/Counterfeit-V2.5), [fluently/Fluently-anime](https://huggingface.co/fluently/Fluently-anime), [xyn-ai/anything-v4.0](https://huggingface.co/xyn-ai/anything-v4.0), [nitrosocke/Ghibli-Diffusion](https://huggingface.co/nitrosocke/Ghibli-Diffusion),
+
+-[ 👌 🐢 SDXL ]-: [fluently/Fluently-XL-Final](https://huggingface.co/fluently/Fluently-XL-Final), [SG161222/RealVisXL_V5.0](https://huggingface.co/SG161222/RealVisXL_V5.0), [Corcelio/mobius](https://huggingface.co/Corcelio/mobius), [misri/juggernautXL_juggXIByRundiffusion](https://huggingface.co/misri/juggernautXL_juggXIByRundiffusion), [mann-e/Mann-E_Dreams](https://huggingface.co/mann-e/Mann-E_Dreams), [mann-e/Mann-E_Art](https://huggingface.co/mann-e/Mann-E_Art), [ehristoforu/Visionix-alpha](https://huggingface.co/ehristoforu/Visionix-alpha), [cutycat2000x/InterDiffusion-4.0](https://huggingface.co/cutycat2000x/InterDiffusion-4.0), [SPO-Diffusion-Models/SPO-SDXL_4k-p_10ep](https://huggingface.co/SPO-Diffusion-Models/SPO-SDXL_4k-p_10ep), [IDEA-CCNL/Taiyi-Stable-Diffusion-XL-3.5B](https://huggingface.co/IDEA-CCNL/Taiyi-Stable-Diffusion-XL-3.5B), [etri-vilab/koala-lightning-700m](https://huggingface.co/etri-vilab/koala-lightning-700m), [etri-vilab/koala-lightning-1b](https://huggingface.co/etri-vilab/koala-lightning-1b), [GraydientPlatformAPI/flashback-xl](https://huggingface.co/GraydientPlatformAPI/flashback-xl), [dataautogpt3/ProteusV0.5](https://huggingface.co/dataautogpt3/ProteusV0.5), [dataautogpt3/Proteus-v0.6](https://huggingface.co/dataautogpt3/Proteus-v0.6), [dataautogpt3/PrometheusV1](https://huggingface.co/dataautogpt3/PrometheusV1), [dataautogpt3/OpenDalleV1.1](https://huggingface.co/dataautogpt3/OpenDalleV1.1), [dataautogpt3/ProteusSigma](https://huggingface.co/dataautogpt3/ProteusSigma), [Chan-Y/Stable-Flash-Lightning](https://huggingface.co/Chan-Y/Stable-Flash-Lightning), [stablediffusionapi/protovision-xl-high-fidel](https://huggingface.co/stablediffusionapi/protovision-xl-high-fidel), [comin/IterComp](https://huggingface.co/comin/IterComp), [Spestly/OdysseyXL-1.0](https://huggingface.co/Spestly/OdysseyXL-1.0), [segmind/SSD-1B](https://huggingface.co/segmind/SSD-1B), [segmind/Segmind-Vega](https://huggingface.co/segmind/Segmind-Vega), [playgroundai/playground-v2-512px-base](https://huggingface.co/playgroundai/playground-v2-512px-base), [playgroundai/playground-v2-1024px-aesthetic](https://huggingface.co/playgroundai/playground-v2-1024px-aesthetic), [playgroundai/playground-v2.5-1024px-aesthetic](https://huggingface.co/playgroundai/playground-v2.5-1024px-aesthetic), [stabilityai/stable-diffusion-xl-base-1.0](https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0),
+
+-[ 👌 🚀 Fast SDXL ]-: [sd-community/sdxl-flash](https://huggingface.co/sd-community/sdxl-flash), [fluently/Fluently-XL-v3-Lightning](https://huggingface.co/fluently/Fluently-XL-v3-Lightning), [GraydientPlatformAPI/epicrealism-lightning-xl](https://huggingface.co/GraydientPlatformAPI/epicrealism-lightning-xl), [Lykon/dreamshaper-xl-lightning](https://huggingface.co/Lykon/dreamshaper-xl-lightning), [RunDiffusion/Juggernaut-XL-Lightning](https://huggingface.co/RunDiffusion/Juggernaut-XL-Lightning), [RunDiffusion/Juggernaut-X-Hyper](https://huggingface.co/RunDiffusion/Juggernaut-X-Hyper), [SG161222/RealVisXL_V5.0_Lightning](https://huggingface.co/SG161222/RealVisXL_V5.0_Lightning), [dataautogpt3/ProteusV0.4-Lightning](https://huggingface.co/dataautogpt3/ProteusV0.4-Lightning), [recoilme/ColorfulXL-Lightning](https://huggingface.co/recoilme/ColorfulXL-Lightning), [GraydientPlatformAPI/lustify-lightning](https://huggingface.co/GraydientPlatformAPI/lustify-lightning), [John6666/comradeship-xl-v9a-spo-dpo-flash-sdxl](https://huggingface.co/John6666/comradeship-xl-v9a-spo-dpo-flash-sdxl), [stablediffusionapi/dream-diffusion-lightning](https://huggingface.co/stablediffusionapi/dream-diffusion-lightning), [John6666/jib-mix-realistic-xl-v15-maximus-sdxl](https://huggingface.co/John6666/jib-mix-realistic-xl-v15-maximus-sdxl), [thibaud/sdxl_dpo_turbo](https://huggingface.co/thibaud/sdxl_dpo_turbo), [stabilityai/sdxl-turbo](https://huggingface.co/stabilityai/sdxl-turbo),
+
+-[ 👌 🇯🇵 Anime SDXL ]-: [GraydientPlatformAPI/geekpower-cellshade-xl](https://huggingface.co/GraydientPlatformAPI/geekpower-cellshade-xl), [cagliostrolab/animagine-xl-4.0](https://huggingface.co/cagliostrolab/animagine-xl-4.0), [Bakanayatsu/ponyDiffusion-V6-XL-Turbo-DPO](https://huggingface.co/Bakanayatsu/ponyDiffusion-V6-XL-Turbo-DPO), [OnomaAIResearch/Illustrious-xl-early-release-v0](https://huggingface.co/OnomaAIResearch/Illustrious-xl-early-release-v0), [GraydientPlatformAPI/sanae-xl](https://huggingface.co/GraydientPlatformAPI/sanae-xl), [yodayo-ai/clandestine-xl-1.0](https://huggingface.co/yodayo-ai/clandestine-xl-1.0), [stablediffusionapi/anime-journey-v2](https://huggingface.co/stablediffusionapi/anime-journey-v2), [aipicasso/emi-2](https://huggingface.co/aipicasso/emi-2), [aipicasso/emi-3](https://huggingface.co/aipicasso/emi-3),
+
+-[ 👏 🐢 SD3 ]-: [v2ray/stable-diffusion-3-medium-diffusers](https://huggingface.co/v2ray/stable-diffusion-3-medium-diffusers), [ptx0/sd3-reality-mix](https://huggingface.co/ptx0/sd3-reality-mix),
+
+-[ 👏 🐢 SD3.5 Large ]-: [adamo1139/stable-diffusion-3.5-large-turbo-ungated](https://huggingface.co/adamo1139/stable-diffusion-3.5-large-turbo-ungated), [ariG23498/sd-3.5-merged](https://huggingface.co/ariG23498/sd-3.5-merged), [aipicasso/emi-3](https://huggingface.co/aipicasso/emi-3),
+
+-[ 👏 🐢 SD3.5 Medium ]-: [adamo1139/stable-diffusion-3.5-medium-ungated](https://huggingface.co/adamo1139/stable-diffusion-3.5-medium-ungated), [tensorart/stable-diffusion-3.5-medium-turbo](https://huggingface.co/tensorart/stable-diffusion-3.5-medium-turbo),
+
+-[ 🏆 🐢 Flux ]-: [Freepik/flux.1-lite-8B](https://huggingface.co/Freepik/flux.1-lite-8B), [black-forest-labs/FLUX.1-schnell](https://huggingface.co/black-forest-labs/FLUX.1-schnell), [sayakpaul/FLUX.1-merged](https://huggingface.co/sayakpaul/FLUX.1-merged), [ChuckMcSneed/FLUX.1-dev](https://huggingface.co/ChuckMcSneed/FLUX.1-dev), [enhanceaiteam/Mystic](https://huggingface.co/enhanceaiteam/Mystic), [AlekseyCalvin/AuraFlux_merge_diffusers](https://huggingface.co/AlekseyCalvin/AuraFlux_merge_diffusers), [ostris/Flex.1-alpha](https://huggingface.co/ostris/Flex.1-alpha), [shuttleai/shuttle-jaguar](https://huggingface.co/shuttleai/shuttle-jaguar),
+
 ## Help
   * **Usage :**
     - (optional) Modify the settings to use another model, generate several images in a single run or change dimensions of the outputs
