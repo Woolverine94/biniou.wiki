@@ -1,11 +1,11 @@
 ## Updates archive
-  * 🆕 **2025-02-02** : 🔥 ***This week's updates*** 🔥 >
+  * **2025-02-02** : 🔥 ***This week's updates*** 🔥 >
     - Add support for Chatbot high-end models [bartowski/DeepSeek-R1-Distill-Qwen-14B-GGUF](https://hf.co/bartowski/DeepSeek-R1-Distill-Qwen-14B-GGUF), [bartowski/Mistral-Small-24B-Instruct-2501-GGUF](https://hf.co/bartowski/Mistral-Small-24B-Instruct-2501-GGUF) and update of [bartowski/Qwen2-Wukong-7B-GGUF](https://hf.co/bartowski/Qwen2-Wukong-7B-GGUF) to [bartowski/Qwen2.5-7B-Instruct-1M-GGUF](https://hf.co/bartowski/Qwen2.5-7B-Instruct-1M-GGUF).
     - Add support for Flux LoRA models [glif-loradex-trainer/insectagon_Architect_render1](https://hf.co/glif-loradex-trainer/insectagon_Architect_render1) and [cagrison/cyberpunk-anime](https://hf.co/cagrison/cyberpunk-anime).
     - Add support for Flux model [shuttleai/shuttle-jaguar](https://hf.co/shuttleai/shuttle-jaguar). Please note that this huge (but highly qualitatives !) model will requires at least 70GB RAM for CPU-only inferences.
     - Compatibility for the following OS : Alma 9.4/9.5, Rocky 9.4/9.5, Fedora 40/41 and Linux Mint 22/22.1.
     - Update of diffusers to 0.32.2
-  * 🆕 **2025-01-25** : 🔥 ***This week's updates*** 🔥 >
+  * **2025-01-25** : 🔥 ***This week's updates*** 🔥 >
     - Add support for Chatbot models [bartowski/DeepSeek-R1-Distill-Llama-8B-GGUF](https://hf.co/bartowski/DeepSeek-R1-Distill-Llama-8B-GGUF) and [mradermacher/Lucie-7B-Instruct-GGUF](https://hf.co/mradermacher/Lucie-7B-Instruct-GGUF).
     - Add support for Flux LoRA models [glif-loradex-trainer/i12bp8_appelsiensam_vintagesign_v1](https://hf.co/glif-loradex-trainer/i12bp8_appelsiensam_vintagesign_v1), [strangerzonehf/Ctoon-Plus-Plus](https://hf.co/strangerzonehf/Ctoon-Plus-Plus), [Jovie/Comics](https://hf.co/Jovie/Comics), [den123/squidgame](https://hf.co/den123/squidgame), [prithivMLmods/Logo-Design-Flux-LoRA](https://hf.co/prithivMLmods/Logo-Design-Flux-LoRA), [saurabhswami/Vibrant-tech-3D](https://hf.co/saurabhswami/Vibrant-tech-3D), [leonel4rd/Comicfx](https://hf.co/leonel4rd/Comicfx) and [noahyoungs/icon-generator](https://hf.co/noahyoungs/icon-generator).
     - Add support for Flux model [ostris/Flex.1-alpha](https://hf.co/ostris/Flex.1-alpha). Please note that this huge (but highly qualitatives !) model will requires at least 64GB RAM for CPU-only inferences.
