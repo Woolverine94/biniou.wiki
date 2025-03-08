@@ -1,4 +1,15 @@
 ## Updates archive
+  * **2025-02-15** : 🔥 ***This week's updates*** 🔥 >
+    - Add support for Chatbot model [bartowski/Falcon3-10B-Instruct-GGUF](https://hf.co/bartowski/Falcon3-10B-Instruct-GGUF), chatbot high-end models [bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF](https://hf.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF), [bartowski/krutrim-ai-labs_Krutrim-2-instruct-GGUF](https://hf.co/bartowski/krutrim-ai-labs_Krutrim-2-instruct-GGUF) and update of Granite model to [Triangle104/granite-3.2-8b-instruct-preview-Q5_K_M-GGUF](https://hf.co/Triangle104/granite-3.2-8b-instruct-preview-Q5_K_M-GGUF).
+    - Add support for Flux LoRA models [strangerzonehf/cinematicShot-Pics-Flux](https://hf.co/strangerzonehf/cinematicShot-Pics-Flux), [Shakker-Labs/FLUX.1-dev-LoRA-Dark-Fantasy](https://hf.co/Shakker-Labs/FLUX.1-dev-LoRA-Dark-Fantasy), [memyself/synthwaveglitch](https://hf.co/memyself/synthwaveglitch) and [WiroAI/Batman-Animated-Flux-LoRA](https://hf.co/WiroAI/Batman-Animated-Flux-LoRA).
+    - Add compatibility for Pop! OS and OpenMandriva.
+    - Add automation for built-in documentation of models lists.
+  * **2025-02-08** : 🔥 ***This week's updates*** 🔥 >
+    - Add support for Chatbot Tiny model [bartowski/AGI-0_Art-Skynet-3B-GGUF](https://hf.co/bartowski/AGI-0_Art-Skynet-3B-GGUF).
+    - Add support for Flux LoRA models [strangerzonehf/Realism-v3-Flux](https://hf.co/strangerzonehf/Realism-v3-Flux), [multimodalart/product-design](https://hf.co/multimodalart/product-design), [glif-loradex-trainer/fabian3000_pixelfighters](https://hf.co/glif-loradex-trainer/fabian3000_pixelfighters) and [prithivMLmods/Retro-Pixel-Flux-LoRA](https://hf.co/prithivMLmods/Retro-Pixel-Flux-LoRA).
+    - Add support for SDXL model [SG161222/RealVisXL_V5.0](https://hf.co/SG161222/RealVisXL_V5.0)
+    - Update of default SDXL Anime model to [GraydientPlatformAPI/geekpower-cellshade-xl](https://hf.co/GraydientPlatformAPI/geekpower-cellshade-xl)
+    - Add compatibility for CachyOS (Arch Linux family).
   * **2025-02-02** : 🔥 ***This week's updates*** 🔥 >
     - Add support for Chatbot high-end models [bartowski/DeepSeek-R1-Distill-Qwen-14B-GGUF](https://hf.co/bartowski/DeepSeek-R1-Distill-Qwen-14B-GGUF), [bartowski/Mistral-Small-24B-Instruct-2501-GGUF](https://hf.co/bartowski/Mistral-Small-24B-Instruct-2501-GGUF) and update of [bartowski/Qwen2-Wukong-7B-GGUF](https://hf.co/bartowski/Qwen2-Wukong-7B-GGUF) to [bartowski/Qwen2.5-7B-Instruct-1M-GGUF](https://hf.co/bartowski/Qwen2.5-7B-Instruct-1M-GGUF).
     - Add support for Flux LoRA models [glif-loradex-trainer/insectagon_Architect_render1](https://hf.co/glif-loradex-trainer/insectagon_Architect_render1) and [cagrison/cyberpunk-anime](https://hf.co/cagrison/cyberpunk-anime).
@@ -10,7 +21,6 @@
     - Add support for Flux LoRA models [glif-loradex-trainer/i12bp8_appelsiensam_vintagesign_v1](https://hf.co/glif-loradex-trainer/i12bp8_appelsiensam_vintagesign_v1), [strangerzonehf/Ctoon-Plus-Plus](https://hf.co/strangerzonehf/Ctoon-Plus-Plus), [Jovie/Comics](https://hf.co/Jovie/Comics), [den123/squidgame](https://hf.co/den123/squidgame), [prithivMLmods/Logo-Design-Flux-LoRA](https://hf.co/prithivMLmods/Logo-Design-Flux-LoRA), [saurabhswami/Vibrant-tech-3D](https://hf.co/saurabhswami/Vibrant-tech-3D), [leonel4rd/Comicfx](https://hf.co/leonel4rd/Comicfx) and [noahyoungs/icon-generator](https://hf.co/noahyoungs/icon-generator).
     - Add support for Flux model [ostris/Flex.1-alpha](https://hf.co/ostris/Flex.1-alpha). Please note that this huge (but highly qualitatives !) model will requires at least 64GB RAM for CPU-only inferences.
     - Update of default Flux model from [Freepik/flux.1-lite-8B-alpha](https://hf.co/Freepik/flux.1-lite-8B-alpha) to [Freepik/flux.1-lite-8B](https://hf.co/Freepik/flux.1-lite-8B).
-
   * **2025-01-18** : 🔥 ***This week's updates*** 🔥 >
     - Add support for Chatbot model [prithivMLmods/GWQ-9B-Preview2-Q5_K_M-GGUF](https://hf.co/prithivMLmods/GWQ-9B-Preview2-Q5_K_M-GGUF).
     - Add support for Flux LoRA models [ludocomito/flux-lora-caravaggio](https://hf.co/ludocomito/flux-lora-caravaggio), [strangerzonehf/Flux-Claude-Art](https://hf.co/strangerzonehf/Flux-Claude-Art), [WiroAI/GTA6-style-flux-lora](https://hf.co/WiroAI/GTA6-style-flux-lora), [strangerzonehf/Flux-Cardboard-Art-LoRA](https://hf.co/strangerzonehf/Flux-Cardboard-Art-LoRA), [strangerzonehf/Flux-Midjourney-Mix2-LoRA](https://hf.co/strangerzonehf/Flux-Midjourney-Mix2-LoRA), [strangerzonehf/Flux-Sketch-Ep-LoRA](https://hf.co/strangerzonehf/Flux-Sketch-Ep-LoRA), [alvdansen/flux_film_foto](https://hf.co/alvdansen/flux_film_foto) and [glif-loradex-trainer/x_bulbul_x_90s_anime](https://hf.co/glif-loradex-trainer/x_bulbul_x_90s_anime).
