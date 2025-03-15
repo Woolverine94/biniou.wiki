@@ -1,4 +1,11 @@
 ## Updates archive
+  * **2025-02-22** : 🔥 ***This week's updates*** 🔥 >
+    - Add support for Chatbot model [bartowski/nvidia_AceInstruct-7B-GGUF](https://hf.co/bartowski/nvidia_AceInstruct-7B-GGUF), chatbot maths specialized model [bartowski/internlm_OREAL-DeepSeek-R1-Distill-Qwen-7B-GGUF](https://hf.co/bartowski/internlm_OREAL-DeepSeek-R1-Distill-Qwen-7B-GGUF) and update of OLMoE model to [allenai/OLMoE-1B-7B-0125-Instruct-GGUF](https://hf.co/allenai/OLMoE-1B-7B-0125-Instruct-GGUF).
+    - Add support for Flux LoRA models [batchku/storai-persian-miniature](https://hf.co/batchku/storai-persian-miniature), [Shakker-Labs/FLUX.1-dev-LoRA-Miniature-World](https://hf.co/Shakker-Labs/FLUX.1-dev-LoRA-Miniature-World), [strangerzonehf/Flux-Super-Paint-LoRA](https://hf.co/strangerzonehf/Flux-Super-Paint-LoRA) and [aleksa-codes/flux-ghibsky-illustration](https://hf.co/aleksa-codes/flux-ghibsky-illustration).
+    - Bugfix for default Chatbot model failure.
+    - Code enhancement for ControlNet module.
+    - Update of Chatbot module defaults settings.
+    - Typofix in french language translation.
   * **2025-02-15** : 🔥 ***This week's updates*** 🔥 >
     - Add support for Chatbot model [bartowski/Falcon3-10B-Instruct-GGUF](https://hf.co/bartowski/Falcon3-10B-Instruct-GGUF), chatbot high-end models [bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF](https://hf.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF), [bartowski/krutrim-ai-labs_Krutrim-2-instruct-GGUF](https://hf.co/bartowski/krutrim-ai-labs_Krutrim-2-instruct-GGUF) and update of Granite model to [Triangle104/granite-3.2-8b-instruct-preview-Q5_K_M-GGUF](https://hf.co/Triangle104/granite-3.2-8b-instruct-preview-Q5_K_M-GGUF).
     - Add support for Flux LoRA models [strangerzonehf/cinematicShot-Pics-Flux](https://hf.co/strangerzonehf/cinematicShot-Pics-Flux), [Shakker-Labs/FLUX.1-dev-LoRA-Dark-Fantasy](https://hf.co/Shakker-Labs/FLUX.1-dev-LoRA-Dark-Fantasy), [memyself/synthwaveglitch](https://hf.co/memyself/synthwaveglitch) and [WiroAI/Batman-Animated-Flux-LoRA](https://hf.co/WiroAI/Batman-Animated-Flux-LoRA).
