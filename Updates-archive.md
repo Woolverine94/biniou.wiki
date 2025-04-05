@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2025-03-01** : 🔥 ***This week's updates*** 🔥 >
+    - Add support for Chatbot model [bartowski/NousResearch_DeepHermes-3-Llama-3-8B-Preview-GGUF](https://hf.co/bartowski/NousResearch_DeepHermes-3-Llama-3-8B-Preview-GGUF), high-end model [bartowski/arcee-ai_Arcee-Blitz-GGUF](https://hf.co/bartowski/arcee-ai_Arcee-Blitz-GGUF) and code model [bartowski/hkust-nlp_qwen2.5-7b-coder_codeio_pp-GGUF](https://hf.co/bartowski/hkust-nlp_qwen2.5-7b-coder_codeio_pp-GGUF).
+    - Add support for Flux LoRA models [Shakker-Labs/FLUX.1-dev-LoRA-AntiBlur](https://hf.co/Shakker-Labs/FLUX.1-dev-LoRA-AntiBlur) and [fffiloni/oniric-750](https://hf.co/fffiloni/oniric-750).
+    - Redesign of default light theme to enhance readability.
+    - Temporary bugfix for Windows installer/updater : newer Chatbot models wouldn't probably work for Windows users until a new release of llama-cpp-python.
   * **2025-02-27** : 🔥 ***Temporary Windows installer in degraded mode*** 🔥 > Windows installer is now usable, but with some limitations : most recents chatbot models *may* be unusable (all new architectures post-november 2024). This is an ugly temporary bugfix to allow deployment of biniou on Windows, hoping for a quick release of Llama-cpp-python 0.3.8. Also, a great thanks to [@AaronMickDee](https://github.com/AaronMickDee) for his contribution in this workaround. 
   * **2025-02-26** : 🔥 ***Windows installer temporarily broken*** 🔥 > Following february update of Visual Studio, llama-cpp-python can't compile anymore on Windows. See [#61](https://github.com/Woolverine94/biniou/issues/61) for details. Hoping for a fix very soon. 
   * **2025-02-22** : 🔥 ***This week's updates*** 🔥 >
