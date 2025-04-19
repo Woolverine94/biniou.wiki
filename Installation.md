@@ -158,7 +158,7 @@ docker run -it --restart=always -p 7860:7860 \
 -v biniou_models:/home/biniou/biniou/models \
 -v biniou_cache:/home/biniou/.cache/huggingface \
 -v biniou_gfpgan:/home/biniou/biniou/gfpgan \
-biniou:main
+ghcr.io/woolverine94/biniou:main
 ```
 or, with CUDA support :
 
@@ -168,6 +168,6 @@ docker run -it --gpus all --restart=always -p 7860:7860 \
 -v biniou_models:/home/biniou/biniou/models \
 -v biniou_cache:/home/biniou/.cache/huggingface \
 -v biniou_gfpgan:/home/biniou/biniou/gfpgan \
-biniou-cuda:main
+ghcr.io/woolverine94/biniou-cuda:main
 ```
 <u>Note :</u> to save storage space, the previous container launch command defines common shared volumes for all biniou containers and ensure that the container auto-restart in case of OOM crash. Remove `--restart` and `-v` arguments if you didn't want these behaviors.<br/>
