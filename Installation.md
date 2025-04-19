@@ -114,7 +114,22 @@ docker build -t biniou https://github.com/Woolverine94/biniou.git
 ```bash
 docker build -t biniou https://raw.githubusercontent.com/Woolverine94/biniou/main/CUDA/Dockerfile
 ```
-  2. **Launch** the container : 
+Alternatively, you can directly pull a weekly updated image from ghcr.io using  :
+
+```bash
+docker pull ghcr.io/woolverine94/biniou:main
+```
+
+ or, for CUDA support : 
+
+```bash
+docker pull ghcr.io/woolverine94/biniou-cuda:main
+```
+
+  2. **Launch** the container :
+
+     * For Dockerfile generated images :
+
 ```bash
 docker run -it --restart=always -p 7860:7860 \
 -v biniou_outputs:/home/biniou/biniou/outputs \
@@ -134,4 +149,23 @@ docker run -it --gpus all --restart=always -p 7860:7860 \
 -v biniou_gfpgan:/home/biniou/biniou/gfpgan \
 biniou:latest
 ```
-><u>Note :</u> to save storage space, the previous container launch command defines common shared volumes for all biniou containers and ensure that the container auto-restart in case of OOM crash. Remove `--restart` and `-v` arguments if you didn't want these behaviors.<br/>
+     * For docker images pulled from ghcr.io :
+```bash
+docker run -it --restart=always -p 7860:7860 \
+-v biniou_outputs:/home/biniou/biniou/outputs \
+-v biniou_models:/home/biniou/biniou/models \
+-v biniou_cache:/home/biniou/.cache/huggingface \
+-v biniou_gfpgan:/home/biniou/biniou/gfpgan \
+biniou:main
+```
+or, with CUDA support :
+
+```bash
+docker run -it --gpus all --restart=always -p 7860:7860 \
+-v biniou_outputs:/home/biniou/biniou/outputs \
+-v biniou_models:/home/biniou/biniou/models \
+-v biniou_cache:/home/biniou/.cache/huggingface \
+-v biniou_gfpgan:/home/biniou/biniou/gfpgan \
+biniou-cuda:main
+```
+<u>Note :</u> to save storage space, the previous container launch command defines common shared volumes for all biniou containers and ensure that the container auto-restart in case of OOM crash. Remove `--restart` and `-v` arguments if you didn't want these behaviors.<br/>
