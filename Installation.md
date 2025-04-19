@@ -128,7 +128,7 @@ docker pull ghcr.io/woolverine94/biniou-cuda:main
 
   2. **Launch** the container :
 
-     * For Dockerfile generated images :
+  - For Dockerfile generated images :
 
 ```bash
 docker run -it --restart=always -p 7860:7860 \
@@ -149,7 +149,9 @@ docker run -it --gpus all --restart=always -p 7860:7860 \
 -v biniou_gfpgan:/home/biniou/biniou/gfpgan \
 biniou:latest
 ```
-     * For docker images pulled from ghcr.io :
+
+  - For docker images pulled from ghcr.io :
+
 ```bash
 docker run -it --restart=always -p 7860:7860 \
 -v biniou_outputs:/home/biniou/biniou/outputs \
