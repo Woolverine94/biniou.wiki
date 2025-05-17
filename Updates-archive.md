@@ -1,4 +1,11 @@
 ## Updates archive
+  * **2025-04-12** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot code model [bartowski/agentica-org_DeepCoder-14B-Preview-GGUF](https://hf.co/bartowski/agentica-org_DeepCoder-14B-Preview-GGUF).
+    - Replace Chatbot models Gemma 3 27B and 12B with their QAT (Quantization Aware Training) counterparts [vinimuchulski/gemma-3-27b-it-qat-q4_0-gguf](https://hf.co/vinimuchulski/gemma-3-27b-it-qat-q4_0-gguf) and [vinimuchulski/gemma-3-12b-it-qat-q4_0-gguf](https://hf.co/vinimuchulski/gemma-3-12b-it-qat-q4_0-gguf). This special training greatly enhances the results provided by these models. Also add support for [vinimuchulski/gemma-3-4b-it-qat-q4_0-gguf](https://hf.co/vinimuchulski/gemma-3-4b-it-qat-q4_0-gguf). 
+    - Add support for Flux fast LoRA model [ostris/fluxdev2schnell-lora](https://hf.co/ostris/fluxdev2schnell-lora).
+    - Add support for Flux LoRA models [aleksa-codes/flux-ghibsky-illustration](https://hf.co/aleksa-codes/flux-ghibsky-illustration), [InstantX/FLUX.1-dev-LoRA-Makoto-Shinkai](https://hf.co/InstantX/FLUX.1-dev-LoRA-Makoto-Shinkai), [AlekseyCalvin/Deni_Style_Soviet_Agitprop_FluxLoRA_BySilverAgePoets](https://hf.co/AlekseyCalvin/Deni_Style_Soviet_Agitprop_FluxLoRA_BySilverAgePoets) and [elikoy/actionherofigurator](https://hf.co/elikoy/actionherofigurator).
+    - Add support for SDXL LoRA models [artificialguybr/StudioGhibliRedmond](https://hf.co/artificialguybr/StudioGhibliRedmond) and [artificialguybr/StudioGhibli.Redmond-V2](https://hf.co/artificialguybr/StudioGhibli.Redmond-V2). 
+    - Add preliminary support for AYS (Align Your Steps) with Flux.
   * **2025-04-05** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot Code model [bartowski/Tesslate_Tessa-T1-7B-GGUF](https://hf.co/bartowski/Tesslate_Tessa-T1-7B-GGUF) and high-end model [ginigen/Private-BitSix-Mistral-Small-3.1-24B-Instruct-2503](https://hf.co/ginigen/Private-BitSix-Mistral-Small-3.1-24B-Instruct-2503).
     - Add support for Flux Schnell model [AlekseyCalvin/PixelwaveFluxSchnell_Diffusers](https://hf.co/AlekseyCalvin/PixelwaveFluxSchnell_Diffusers).
