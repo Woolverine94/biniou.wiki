@@ -1,4 +1,10 @@
 ## Updates archive
+  * **2025-04-26** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot specialized model [bartowski/dreamgen_lucid-v1-nemo-GGUF](https://hf.co/bartowski/dreamgen_lucid-v1-nemo-GGUF) and long context chatbot model [bartowski/nvidia_Llama-3.1-8B-UltraLong-4M-Instruct-GGUF](https://hf.co/bartowski/nvidia_Llama-3.1-8B-UltraLong-4M-Instruct-GGUF).
+    - Add support for Llava model [light3611/llava-v1.6-finetuned-quantized-gguf](https://hf.co/light3611/llava-v1.6-finetuned-quantized-gguf).
+    - Update of ControlNet model FLUX.1-dev-ControlNet-Union-Pro to [Shakker-Labs/FLUX.1-dev-ControlNet-Union-Pro-2.0](https://hf.co/Shakker-Labs/FLUX.1-dev-ControlNet-Union-Pro-2.0).
+    - Add support for Flux LoRA models [ms2stationthis/dutchbaroqueflux](https://hf.co/ms2stationthis/dutchbaroqueflux) and [Borcherding/LogoIconEmojiMOE-v0.2-FLUX.1-dev-LoRA](https://hf.co/Borcherding/LogoIconEmojiMOE-v0.2-FLUX.1-dev-LoRA).
+    - Bugfix and updates for workflows.
   * **2025-04-19** : 🔥 ***Weekly update*** 🔥 >
     - Add automatic packages generation through github actions : you can now directly pull weekly updated docker images of biniou from ghcr.io !
     - Add support for Chatbot math model [bartowski/Skywork_Skywork-OR1-Math-7B-GGUF](https://hf.co/bartowski/Skywork_Skywork-OR1-Math-7B-GGUF).
