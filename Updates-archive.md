@@ -1,4 +1,12 @@
 ## Updates archive
+  * **2025-05-10** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for high-end (specialized in French language) Chatbot model [jpacifico/Chocolatine-2-14B-Instruct-v2.0.3-Q4_K_M-GGUF](https://hf.co/jpacifico/Chocolatine-2-14B-Instruct-v2.0.3-Q4_K_M-GGUF).
+    - Introducing support for Qwen3 models with [bartowski/mlabonne_Qwen3-8B-abliterated-GGUF](https://hf.co/bartowski/mlabonne_Qwen3-8B-abliterated-GGUF). You can easily enable/disable thinking on Qwen3 family models by using the switches `/think` and `/no_think` at the end of your prompts.
+    - Add support for Llava model [moondream/moondream2-gguf](https://hf.co/moondream/moondream2-gguf). Also adding code enhancement to Llava module.
+    - Add support for Flux Schnell model [mikeyandfriends/PixelWave_FLUX.1-schnell_04](https://hf.co/mikeyandfriends/PixelWave_FLUX.1-schnell_04).
+    - Add support for SD 1.5 LoRA models [leonel4rd/Hyperdetailer](https://hf.co/leonel4rd/Hyperdetailer) and [Ivan5d/lora_deep_sea](https://hf.co/Ivan5d/lora_deep_sea).
+    - Add support for Flux LoRA models [dvyio/flux-lora-medieval-illustration](https://hf.co/dvyio/flux-lora-medieval-illustration), [prithivMLmods/CAnime-LoRA](https://hf.co/prithivMLmods/CAnime-LoRA), [glif-loradex-trainer/Hailey_ConcertPoster](https://hf.co/glif-loradex-trainer/Hailey_ConcertPoster) and [rajkumaralma/Toy_Store](https://hf.co/rajkumaralma/Toy_Store). Using the latest, you can easily create "Starter Pack" contents !
+    - Code cleaning and re-ordering of models list in Chatbot module.
   * **2025-05-03** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot high-end models [bartowski/soob3123_Veritas-12B-GGUF](https://hf.co/bartowski/soob3123_Veritas-12B-GGUF), [bartowski/microsoft_Phi-4-reasoning-plus-GGUF](https://hf.co/bartowski/microsoft_Phi-4-reasoning-plus-GGUF) and maths specialized model[bartowski/nvidia_OpenMath-Nemotron-14B-Kaggle-GGUF](https://hf.co/bartowski/nvidia_OpenMath-Nemotron-14B-Kaggle-GGUF).
     - Add support for SDXL model [eramth/realism-sdxl](https://hf.co/eramth/realism-sdxl) to all Stable Diffusion-based modules.
