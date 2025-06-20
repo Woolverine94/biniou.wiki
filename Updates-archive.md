@@ -1,4 +1,10 @@
 ## Updates archive
+  * **2025-05-17** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for high-end Chatbot models [bartowski/Qwen_Qwen3-30B-A3B-GGUF](https://hf.co/bartowski/Qwen_Qwen3-30B-A3B-GGUF), [bartowski/Qwen_Qwen3-14B-GGUF](https://hf.co/bartowski/Qwen_Qwen3-14B-GGUF), [bartowski/ServiceNow-AI_Apriel-Nemotron-15b-Thinker-GGUF](https://hf.co/bartowski/ServiceNow-AI_Apriel-Nemotron-15b-Thinker-GGUF) and tiny model [bartowski/Qwen_Qwen3-4B-GGUF](https://hf.co/bartowski/Qwen_Qwen3-4B-GGUF).
+    - Add support for Llava model [bartowski/MiniCPM-V-2_6-GGUF](https://hf.co/bartowski/MiniCPM-V-2_6-GGUF).
+    - Add support for SD 1.5 model [digiplay/STRANGER-ANIME](https://hf.co/digiplay/STRANGER-ANIME).
+    - Add support for Flux LoRA models [Jonjew/ArtNouveauFashionIllustration](https://hf.co/Jonjew/ArtNouveauFashionIllustration) and [peter198477/DarkAnimeComics3D](https://hf.co/peter198477/DarkAnimeComics3D).
+    - Bugfix for interactions between modules Faceswap, Real ESRGAN and GFPGAN.
   * **2025-05-10** : 🔥 ***Weekly update*** 🔥 >
     - Add support for high-end (specialized in French language) Chatbot model [jpacifico/Chocolatine-2-14B-Instruct-v2.0.3-Q4_K_M-GGUF](https://hf.co/jpacifico/Chocolatine-2-14B-Instruct-v2.0.3-Q4_K_M-GGUF).
     - Introducing support for Qwen3 models with [bartowski/mlabonne_Qwen3-8B-abliterated-GGUF](https://hf.co/bartowski/mlabonne_Qwen3-8B-abliterated-GGUF). You can easily enable/disable thinking on Qwen3 family models by using the switches `/think` and `/no_think` at the end of your prompts.
