@@ -1,4 +1,8 @@
 ## Updates archive
+  * **2025-05-24** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot models [bartowski/THUDM_GLM-Z1-9B-0414-GGUF](https://hf.co/bartowski/THUDM_GLM-Z1-9B-0414-GGUF), [bartowski/facebook_KernelLLM-GGUF](https://hf.co/bartowski/facebook_KernelLLM-GGUF) and update of specialized model [bartowski/WhiteRabbitNeo_WhiteRabbitNeo-V3-7B-GGUF](https://hf.co/bartowski/WhiteRabbitNeo_WhiteRabbitNeo-V3-7B-GGUF).
+    - Add support for Flux model [minpeter/FLUX-Hyperscale-fused-fast](https://hf.co/minpeter/FLUX-Hyperscale-fused-fast).
+    - Add support for Flux LoRA models [GeorgyGUF/flux-lettering](https://hf.co/GeorgyGUF/flux-lettering), [multimodalart/isometric-skeumorphic-3d-bnb](https://hf.co/multimodalart/isometric-skeumorphic-3d-bnb), [glif-loradex-trainer/i12bp8_appelsiensam_light_art_v1](https://hf.co/glif-loradex-trainer/i12bp8_appelsiensam_light_art_v1), [glif-loradex-trainer/001_Detailed_Manga_Style-v2_1](https://hf.co/glif-loradex-trainer/001_Detailed_Manga_Style-v2_1),[diabolic6045/Flux_Wallpaper_Lora](https://hf.co/diabolic6045/Flux_Wallpaper_Lora) and [strangerzonehf/Flux-Nft-Exp](https://hf.co/strangerzonehf/Flux-Nft-Exp).
   * **2025-05-17** : 🔥 ***Weekly update*** 🔥 >
     - Add support for high-end Chatbot models [bartowski/Qwen_Qwen3-30B-A3B-GGUF](https://hf.co/bartowski/Qwen_Qwen3-30B-A3B-GGUF), [bartowski/Qwen_Qwen3-14B-GGUF](https://hf.co/bartowski/Qwen_Qwen3-14B-GGUF), [bartowski/ServiceNow-AI_Apriel-Nemotron-15b-Thinker-GGUF](https://hf.co/bartowski/ServiceNow-AI_Apriel-Nemotron-15b-Thinker-GGUF) and tiny model [bartowski/Qwen_Qwen3-4B-GGUF](https://hf.co/bartowski/Qwen_Qwen3-4B-GGUF).
     - Add support for Llava model [bartowski/MiniCPM-V-2_6-GGUF](https://hf.co/bartowski/MiniCPM-V-2_6-GGUF).
