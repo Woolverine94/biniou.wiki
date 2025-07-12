@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2025-06-07** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot model [bartowski/nvidia_AceReason-Nemotron-7B-GGUF](https://hf.co/bartowski/nvidia_AceReason-Nemotron-7B-GGUF) and Chatbot high-end model  [bartowski/mistralai_Devstral-Small-2505-GGUF](https://hf.co/bartowski/mistralai_Devstral-Small-2505-GGUF).
+    - Add support for gguf Flux model [city96/FLUX.1-schnell-gguf](https://hf.co/city96/FLUX.1-schnell-gguf). It halves the RAM pre-requisites for using Flux on cpu-only inference, making it usable with "only" 32GB RAM !
+    - Add support for SDXL model [yandex/stable-diffusion-xl-base-1.0-alchemist](https://hf.co/yandex/stable-diffusion-xl-base-1.0-alchemist).
+    - Add support for Flux LoRA models [glif-loradex-trainer/Swap_agrawal14_aestheticretrocapturez](https://hf.co/glif-loradex-trainer/Swap_agrawal14_aestheticretrocapturez), [CiroN2022/microverse-creator](https://hf.co/CiroN2022/microverse-creator), [CtrlAltArt/Flux_Playing_Card_Pictures](https://hf.co/CtrlAltArt/Flux_Playing_Card_Pictures) and  [Norod78/once-upon-a-time-cartoon-style-flux-v3](https://hf.co/Norod78/once-upon-a-time-cartoon-style-flux-v3).
   * **2025-05-31** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot model [bartowski/deepseek-ai_DeepSeek-R1-0528-Qwen3-8B-GGUF](https://hf.co/bartowski/deepseek-ai_DeepSeek-R1-0528-Qwen3-8B-GGUF), Chatbot high-end model  [bartowski/PrimeIntellect_INTELLECT-2-GGUF](https://hf.co/bartowski/PrimeIntellect_INTELLECT-2-GGUF) and french finetuned tiny model [MaziyarPanahi/calme-3.3-baguette-3b-GGUF](https://hf.co/MaziyarPanahi/calme-3.3-baguette-3b-GGUF).
     - Add support for Flux LoRA models [dvyio/flux-lora-film-noir](https://hf.co/dvyio/flux-lora-film-noir) and  [dvyio/flux-lora-soviet-propaganda](https://hf.co/dvyio/flux-lora-soviet-propaganda).
