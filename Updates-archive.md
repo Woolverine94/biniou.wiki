@@ -1,4 +1,8 @@
 ## Updates archive
+  * **2025-06-14** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot high-end model [bartowski/mistralai_Magistral-Small-2506-GGUF](https://hf.co/bartowski/mistralai_Magistral-Small-2506-GGUF) and Chatbot specialized in chemistry model [DevQuasar/futurehouse.ether0-GGUF](https://hf.co/DevQuasar/futurehouse.ether0-GGUF).
+    - Add support for Flux LoRA models [cocktailpeanut/banksy](https://hf.co/cocktailpeanut/banksy), [glif-loradex-trainer/an303042_Barcoded_v1_NoCap](https://hf.co/glif-loradex-trainer/an303042_Barcoded_v1_NoCap), [M00D/bubble-era](https://hf.co/M00D/bubble-era), [TheAwakenOne/caricature](https://hf.co/TheAwakenOne/caricature), [lichorosario/flux-lora-rtmi](https://hf.co/lichorosario/flux-lora-rtmi) and  [wavymulder/ASCII-flux-LoRA](https://hf.co/wavymulder/ASCII-flux-LoRA).
+    - Bugfix for 404 error when using Chatbot model [microsoft/phi-4-gguf](https://hf.co/microsoft/phi-4-gguf).
   * **2025-06-07** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot model [bartowski/nvidia_AceReason-Nemotron-7B-GGUF](https://hf.co/bartowski/nvidia_AceReason-Nemotron-7B-GGUF) and Chatbot high-end model  [bartowski/mistralai_Devstral-Small-2505-GGUF](https://hf.co/bartowski/mistralai_Devstral-Small-2505-GGUF).
     - Add support for gguf Flux model [city96/FLUX.1-schnell-gguf](https://hf.co/city96/FLUX.1-schnell-gguf). It halves the RAM pre-requisites for using Flux on cpu-only inference, making it usable with "only" 32GB RAM !
