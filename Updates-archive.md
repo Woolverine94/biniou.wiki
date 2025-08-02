@@ -1,4 +1,8 @@
 ## Updates archive
+  * **2025-06-28** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot tiny models [bartowski/nvidia_Llama-3.1-Nemotron-Nano-4B-v1.1-GGUF](https://hf.co/bartowski/nvidia_Llama-3.1-Nemotron-Nano-4B-v1.1-GGUF) and [bartowski/nvidia_Nemotron-Research-Reasoning-Qwen-1.5B-GGUF](https://hf.co/bartowski/nvidia_Nemotron-Research-Reasoning-Qwen-1.5B-GGUF).
+    - Add support for SD 1.5 models [ItsJayQz/GTA5_Artwork_Diffusion](https://hf.co/ItsJayQz/GTA5_Artwork_Diffusion) and  [Norod78/sd15-jojo-stone-ocean](https://hf.co/Norod78/sd15-jojo-stone-ocean).
+    - Add support for SD 1.5 LoRA models [SedatAl/pixel-art-LoRa](https://hf.co/SedatAl/pixel-art-LoRa) and [Saitun/catconcept](https://hf.co/Saitun/catconcept).
   * **2025-06-21** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot high-end model [bartowski/OpenBuddy_OpenBuddy-R1-0528-Distill-Qwen3-32B-Preview0-QAT-GGUF](https://hf.co/bartowski/OpenBuddy_OpenBuddy-R1-0528-Distill-Qwen3-32B-Preview0-QAT-GGUF) and Chatbot specialized model [Tesslate/UIGEN-T3-14B-Preview-Q8_0-GGUF](https://hf.co/Tesslate/UIGEN-T3-14B-Preview-Q8_0-GGUF).
     - Add support for Flux LoRA models [strangerzonehf/Dynamic-Silver-Flux](https://hf.co/strangerzonehf/Dynamic-Silver-Flux) and  [gokaygokay/Flux-Realistic-Backgrounds-LoRA](https://hf.co/gokaygokay/Flux-Realistic-Backgrounds-LoRA).
