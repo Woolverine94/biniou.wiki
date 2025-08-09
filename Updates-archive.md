@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2025-07-05** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot tiny model [bartowski/POLARIS-Project_Polaris-4B-Preview-GGUF](https://hf.co/bartowski/POLARIS-Project_Polaris-4B-Preview-GGUF). The Polaris reinforcement learning post-training method applied to this Qwen3-based model is absolutely amazing, leading to incredible results for a 4B model and it can easily compete with 32B+ models in most situations. Definitely worth the try if you have limited ressources !
+    - Add support for Chatbot high-end model [bartowski/HelpingAI_Dhanishtha-2.0-preview-GGUF](https://hf.co/bartowski/HelpingAI_Dhanishtha-2.0-preview-GGUF) and update of high-end model [bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF](https://hf.co/bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF).
+    - Add support for Flux LoRA models [OpenGenerativeAI/SYNTHWAVE](https://hf.co/OpenGenerativeAI/SYNTHWAVE), [derekl35/tarot-qlora-flux](https://hf.co/derekl35/tarot-qlora-flux), [strangerzonehf/Thread-of-Art-Flux](https://hf.co/strangerzonehf/Thread-of-Art-Flux), [Norod78/CartoonStyle-flux-lora](https://hf.co/Norod78/CartoonStyle-flux-lora), [renderartist/doodletoonflux](https://hf.co/renderartist/doodletoonflux) and  [Hectore/tshirt_design](https://hf.co/Hectore/tshirt_design).
+    - Enhancement for install and update scripts.
   * **2025-06-28** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot tiny models [bartowski/nvidia_Llama-3.1-Nemotron-Nano-4B-v1.1-GGUF](https://hf.co/bartowski/nvidia_Llama-3.1-Nemotron-Nano-4B-v1.1-GGUF) and [bartowski/nvidia_Nemotron-Research-Reasoning-Qwen-1.5B-GGUF](https://hf.co/bartowski/nvidia_Nemotron-Research-Reasoning-Qwen-1.5B-GGUF).
     - Add support for SD 1.5 models [ItsJayQz/GTA5_Artwork_Diffusion](https://hf.co/ItsJayQz/GTA5_Artwork_Diffusion) and  [Norod78/sd15-jojo-stone-ocean](https://hf.co/Norod78/sd15-jojo-stone-ocean).
