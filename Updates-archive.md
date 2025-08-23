@@ -1,4 +1,8 @@
 ## Updates archive
+  * **2025-07-19** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot model [DevQuasar/openbmb.MiniCPM4-8B-GGUF](https://hf.co/DevQuasar/openbmb.MiniCPM4-8B-GGUF), tiny model [mradermacher/Polaris-1.7B-Preview-GGUF](https://hf.co/mradermacher/Polaris-1.7B-Preview-GGUF), medical specialized model [bartowski/google_medgemma-27b-it-GGUF](https://hf.co/bartowski/google_medgemma-27b-it-GGUF) and update of high-end model Reka to [bartowski/RekaAI_reka-flash-3.1-GGUF](https://hf.co/bartowski/RekaAI_reka-flash-3.1-GGUF).
+    - Add support for SD 1.5 model [songkey/epicphotogasm_ultimateFidelity](https://hf.co/songkey/epicphotogasm_ultimateFidelity).
+    - Add support for Flux LoRA models [DavidBaloches/STYLIZARD_F1_3D_Stylized](https://hf.co/DavidBaloches/STYLIZARD_F1_3D_Stylized) and [davisbro/flux-multi-angle](https://hf.co/davisbro/flux-multi-angle).
   * **2025-07-12** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot high-end models [bartowski/cognitivecomputations_Dolphin-Mistral-24B-Venice-Edition-GGUF](https://hf.co/bartowski/cognitivecomputations_Dolphin-Mistral-24B-Venice-Edition-GGUF) and Chatbot Role playing specialized model [bartowski/TheDrummer_Cydonia-24B-v3.1-GGUF](https://hf.co/bartowski/TheDrummer_Cydonia-24B-v3.1-GGUF). Update of Chatbot high-end model Devstral to [bartowski/mistralai_Devstral-Small-2507-GGUF](https://hf.co/bartowski/mistralai_Devstral-Small-2507-GGUF) 
     - Add support for SDXL Anime model [zenless-lab/sdxl-anything-xl](https://hf.co/zenless-lab/sdxl-anything-xl).
