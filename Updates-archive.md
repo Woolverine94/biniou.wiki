@@ -1,4 +1,8 @@
 ## Updates archive
+  * **2025-07-26** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot model [bartowski/nvidia_OpenReasoning-Nemotron-7B-GGUF](https://hf.co/bartowski/nvidia_OpenReasoning-Nemotron-7B-GGUF), tiny models [bartowski/HuggingFaceTB_SmolLM3-3B-GGUF](https://hf.co/bartowski/HuggingFaceTB_SmolLM3-3B-GGUF) and [LiquidAI/LFM2-1.2B-GGUF](https://hf.co/LiquidAI/LFM2-1.2B-GGUF).
+    - Add support for SDXL LoRA models [ntc-ai/SDXL-LoRA-slider.laser-background](https://hf.co/ntc-ai/SDXL-LoRA-slider.laser-background), [CiroN2022/ascii-art](https://hf.co/CiroN2022/ascii-art), [KappaNeuro/isometric-cutaway](https://hf.co/KappaNeuro/isometric-cutaway) and [Blib-la/caricature_lora_sdxl](https://hf.co/Blib-la/caricature_lora_sdxl).
+    - Add support for Flux LoRA models [renderartist/classic-painting-flux](https://hf.co/renderartist/classic-painting-flux) and [alvdansen/sonny-anime-fixed](https://hf.co/alvdansen/sonny-anime-fixed).
   * **2025-07-19** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot model [DevQuasar/openbmb.MiniCPM4-8B-GGUF](https://hf.co/DevQuasar/openbmb.MiniCPM4-8B-GGUF), tiny model [mradermacher/Polaris-1.7B-Preview-GGUF](https://hf.co/mradermacher/Polaris-1.7B-Preview-GGUF), medical specialized model [bartowski/google_medgemma-27b-it-GGUF](https://hf.co/bartowski/google_medgemma-27b-it-GGUF) and update of high-end model Reka to [bartowski/RekaAI_reka-flash-3.1-GGUF](https://hf.co/bartowski/RekaAI_reka-flash-3.1-GGUF).
     - Add support for SD 1.5 model [songkey/epicphotogasm_ultimateFidelity](https://hf.co/songkey/epicphotogasm_ultimateFidelity).
