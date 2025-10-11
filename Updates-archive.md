@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2025-09-06** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot model [bartowski/glm-4-9b-chat-abliterated-GGUF](https://hf.co/bartowski/glm-4-9b-chat-abliterated-GGUF) and Chatbot high-end model [bartowski/TheDrummer_Skyfall-31B-v4-GGUF](https://hf.co/bartowski/TheDrummer_Skyfall-31B-v4-GGUF).
+    - Add support for Flux LoRA models  [nerijs/flux_prettyshot_v1](https://hf.co/nerijs/flux_prettyshot_v1), [gokaygokay/Flux-2D-Game-Assets-LoRA](https://hf.co/gokaygokay/Flux-2D-Game-Assets-LoRA),  [Kie-Fells/earl-moran-flux-32dim](https://hf.co/Kie-Fells/earl-moran-flux-32dim) and  [UmeAiRT/FLUX.1-dev-LoRA-Romanticism](https://hf.co/UmeAiRT/FLUX.1-dev-LoRA-Romanticism).
+    - Update for new visual identity (dark theme).
+    - Update of technical stack : huggingface-hub 0.34.4, transformers 4.51.3, diffusers 0.34.0 and peft 0.17.1.
   * **2025-08-30** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot model [bartowski/tencent_Hunyuan-7B-Instruct-GGUF](https://hf.co/bartowski/tencent_Hunyuan-7B-Instruct-GGUF), update of models AceReason-Nemotron to [bartowski/nvidia_AceReason-Nemotron-1.1-7B-GGUF](https://hf.co/bartowski/nvidia_AceReason-Nemotron-1.1-7B-GGUF) and Cydonia to [bartowski/TheDrummer_Cydonia-24B-v4.1-GGUF](https://hf.co/bartowski/TheDrummer_Cydonia-24B-v4.1-GGUF).
     - Add support for SD 1.5 model  [stablediffusionapi/anything-v5](https://hf.co/stablediffusionapi/anything-v5)
