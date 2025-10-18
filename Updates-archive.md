@@ -1,4 +1,11 @@
 ## Updates archive
+  * **2025-09-13** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot high-end model [bartowski/NousResearch_Hermes-4-14B-GGUF](https://hf.co/bartowski/NousResearch_Hermes-4-14B-GGUF), chatbot specialized model [bartowski/Aurore-Reveil_Koto-Small-7B-IT-GGUF](https://hf.co/bartowski/Aurore-Reveil_Koto-Small-7B-IT-GGUF) and update of MiniCPM4-8B-GGUF to [DevQuasar/openbmb.MiniCPM4.1-8B-GGUF](https://hf.co/DevQuasar/openbmb.MiniCPM4.1-8B-GGUF).
+    - Add support for Flux LoRA models [blurgy/CoMPaSS-FLUX.1](https://hf.co/blurgy/CoMPaSS-FLUX.1) and [saurabhswami/Tintincomicslora](https://hf.co/saurabhswami/Tintincomicslora).
+    - Add support for Instruct pix2pix model [Ekenayy/instruct-pix2pix-full](https://hf.co/Ekenayy/instruct-pix2pix-full).
+    - Add support for SDXL model [John6666/stellaratormix-photorealism-v30-sdxl](https://hf.co/John6666/stellaratormix-photorealism-v30-sdxl).
+    - Bugfix for workflow generating CUDA container.
+    - Bugfix and enhancement for Debian OCI installer.
   * **2025-09-06** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot model [bartowski/glm-4-9b-chat-abliterated-GGUF](https://hf.co/bartowski/glm-4-9b-chat-abliterated-GGUF) and Chatbot high-end model [bartowski/TheDrummer_Skyfall-31B-v4-GGUF](https://hf.co/bartowski/TheDrummer_Skyfall-31B-v4-GGUF).
     - Add support for Flux LoRA models  [nerijs/flux_prettyshot_v1](https://hf.co/nerijs/flux_prettyshot_v1), [gokaygokay/Flux-2D-Game-Assets-LoRA](https://hf.co/gokaygokay/Flux-2D-Game-Assets-LoRA),  [Kie-Fells/earl-moran-flux-32dim](https://hf.co/Kie-Fells/earl-moran-flux-32dim) and  [UmeAiRT/FLUX.1-dev-LoRA-Romanticism](https://hf.co/UmeAiRT/FLUX.1-dev-LoRA-Romanticism).
