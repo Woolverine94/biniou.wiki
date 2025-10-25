@@ -1,4 +1,10 @@
 ## Updates archive
+  * **2025-09-20** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot high-end model [bartowski/baidu_ERNIE-4.5-21B-A3B-Thinking-GGUF](https://hf.co/bartowski/baidu_ERNIE-4.5-21B-A3B-Thinking-GGUF) and chatbot code specialized model [unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF](https://hf.co/unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF).
+    - Add support for Flux model [AlekseyCalvin/FluxKrea_HSTurbo_Diffusers](https://hf.co/AlekseyCalvin/FluxKrea_HSTurbo_Diffusers).
+    - Add support for SDXL model [RunDiffusion/Juggernaut-XL-v6](https://hf.co/RunDiffusion/Juggernaut-XL-v6).
+    - Add support for Musicgen model [pharoAIsanders420/musicgen-stereo-dub](https://hf.co/pharoAIsanders420/musicgen-stereo-dub).
+    - Add support for Flux LoRA models [WizWhite/wizard-s-acid-reflux](https://hf.co/WizWhite/wizard-s-acid-reflux) and [fofr/flux-cassette-futurism](https://hf.co/fofr/flux-cassette-futurism).
   * **2025-09-13** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot high-end model [bartowski/NousResearch_Hermes-4-14B-GGUF](https://hf.co/bartowski/NousResearch_Hermes-4-14B-GGUF), chatbot specialized model [bartowski/Aurore-Reveil_Koto-Small-7B-IT-GGUF](https://hf.co/bartowski/Aurore-Reveil_Koto-Small-7B-IT-GGUF) and update of MiniCPM4-8B-GGUF to [DevQuasar/openbmb.MiniCPM4.1-8B-GGUF](https://hf.co/DevQuasar/openbmb.MiniCPM4.1-8B-GGUF).
     - Add support for Flux LoRA models [blurgy/CoMPaSS-FLUX.1](https://hf.co/blurgy/CoMPaSS-FLUX.1) and [saurabhswami/Tintincomicslora](https://hf.co/saurabhswami/Tintincomicslora).
