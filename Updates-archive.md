@@ -1,4 +1,10 @@
 ## Updates archive
+  * **2025-09-27** : 🔥 ***Weekly update*** 🔥 >
+    - Update of Chatbot specialized model Cydonia to [bartowski/TheDrummer_Cydonia-ReduX-22B-v1-GGUF](https://hf.co/bartowski/TheDrummer_Cydonia-ReduX-22B-v1-GGUF) and update of chatbot model Magistral small to [bartowski/mistralai_Magistral-Small-2509-GGUF](https://hf.co/bartowski/mistralai_Magistral-Small-2509-GGUF).
+    - Add support for Llava model [Steven0090/llava1.6-Mistral-7B-Instruct-v0.2-gguf](https://hf.co/Steven0090/llava1.6-Mistral-7B-Instruct-v0.2-gguf).
+    - Add support for Flux model [minpeter/FLUX-Hyperscale-fused](https://hf.co/minpeter/FLUX-Hyperscale-fused).
+    - Add support for Audiogen model [AkhilTolani/audiogen-v2](https://hf.co/AkhilTolani/audiogen-v2).
+    - Add support for Flux LoRA models [glif-loradex-trainer/Angelo-ec24_scifi_retro](https://hf.co/glif-loradex-trainer/Angelo-ec24_scifi_retro) and [tanzim1/Inkwatercolor](https://hf.co/tanzim1/Inkwatercolor).
   * **2025-09-20** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot high-end model [bartowski/baidu_ERNIE-4.5-21B-A3B-Thinking-GGUF](https://hf.co/bartowski/baidu_ERNIE-4.5-21B-A3B-Thinking-GGUF) and chatbot code specialized model [unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF](https://hf.co/unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF).
     - Add support for Flux model [AlekseyCalvin/FluxKrea_HSTurbo_Diffusers](https://hf.co/AlekseyCalvin/FluxKrea_HSTurbo_Diffusers).
