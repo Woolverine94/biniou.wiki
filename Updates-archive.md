@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2025-10-04** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot tiny models [LiquidAI/LFM2-2.6B-GGUF](https://hf.co/LiquidAI/LFM2-2.6B-GGUF) and [bartowski/arcee-ai_AFM-4.5B-GGUF](https://hf.co/bartowski/arcee-ai_AFM-4.5B-GGUF).
+    - Add support for SDXL lightning model [muverqqw/Dreamcoil-lightning](https://hf.co/muverqqw/Dreamcoil-lightning).
+    - Add support for nllb model [facebook/nllb-200-3.3B](https://hf.co/facebook/nllb-200-3.3B).
+    - Add support for Flux LoRA models [glif-loradex-trainer/12matt3r_flux_dev_trippyAF](https://hf.co/glif-loradex-trainer/12matt3r_flux_dev_trippyAF), [glif-loradex-trainer/_franklondon_Cel_Shader_Outline_Shader_Texture_Shader_by_Ch13f](https://hf.co/glif-loradex-trainer/_franklondon_Cel_Shader_Outline_Shader_Texture_Shader_by_Ch13f), [davanstrien/nasa_concept_art-flux-lora](https://hf.co/davanstrien/nasa_concept_art-flux-lora) and [oshtz/flux-pointcrayonstyle](https://hf.co/oshtz/flux-pointcrayonstyle).
   * **2025-09-27** : 🔥 ***Weekly update*** 🔥 >
     - Update of Chatbot specialized model Cydonia to [bartowski/TheDrummer_Cydonia-ReduX-22B-v1-GGUF](https://hf.co/bartowski/TheDrummer_Cydonia-ReduX-22B-v1-GGUF) and update of chatbot model Magistral small to [bartowski/mistralai_Magistral-Small-2509-GGUF](https://hf.co/bartowski/mistralai_Magistral-Small-2509-GGUF).
     - Add support for Llava model [Steven0090/llava1.6-Mistral-7B-Instruct-v0.2-gguf](https://hf.co/Steven0090/llava1.6-Mistral-7B-Instruct-v0.2-gguf).
