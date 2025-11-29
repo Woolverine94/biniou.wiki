@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2025-10-25** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot specialized model [bartowski/gustavecortal_Beck-8B-GGUF](https://hf.co/bartowski/gustavecortal_Beck-8B-GGUF) and update of Chatbot model Cydonia to [bartowski/TheDrummer_Cydonia-24B-v4.2.0-GGUF](https://hf.co/bartowski/TheDrummer_Cydonia-24B-v4.2.0-GGUF).
+    - Add support for Llava model [acrkaan/livenova-vlm-llava-v1_6-mistral-7b-gguf](https://hf.co/acrkaan/livenova-vlm-llava-v1_6-mistral-7b-gguf).
+    - Add support for Inpainting model [ckpt/dreamlike-diffusion-1.0-inpainting](https://hf.co/ckpt/dreamlike-diffusion-1.0-inpainting).
+    - Add support for SDXL LoRA models [alvdansen/littletinies](https://hf.co/alvdansen/littletinies), [blink7630/graphic-novel-illustration](https://hf.co/blink7630/graphic-novel-illustration), [ntc-ai/SDXL-LoRA-slider.comic-portrait](https://hf.co/ntc-ai/SDXL-LoRA-slider.comic-portrait) and [rajkumaralma/futureistic_fantasy_anime_sDXL](https://hf.co/rajkumaralma/futureistic_fantasy_anime_sDXL).
   * **2025-10-18** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot model [bartowski/microsoft_UserLM-8b-GGUF](https://hf.co/bartowski/microsoft_UserLM-8b-GGUF) and Chatbot translation specialized model [bartowski/yanolja_YanoljaNEXT-Rosetta-12B-2510-GGUF](https://hf.co/bartowski/yanolja_YanoljaNEXT-Rosetta-12B-2510-GGUF).
     - Add support for Pixart-Alpha model [artificialguybr/Fascinatio-PixartAlpha1024-Finetuned](https://hf.co/artificialguybr/Fascinatio-PixartAlpha1024-Finetuned).
