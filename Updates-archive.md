@@ -1,4 +1,8 @@
 ## Updates archive
+  * **2025-11-01** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot specialized model [noctrex/Qwen3-Coder-REAP-25B-A3B-MXFP4_MOE-GGUF](https://hf.co/noctrex/Qwen3-Coder-REAP-25B-A3B-MXFP4_MOE-GGUF), Chatbot high-end model [Jinx-org/Jinx-gpt-oss-20b-GGUF](https://hf.co/Jinx-org/Jinx-gpt-oss-20b-GGUF) and Chatbot model [noctrex/Phi-mini-MoE-instruct-MXFP4_MOE-GGUF](https://hf.co/noctrex/Phi-mini-MoE-instruct-MXFP4_MOE-GGUF).
+    - Add support for Flux model [SicariusSicariiStuff/flux.1dev-abliteratedv2](https://hf.co/SicariusSicariiStuff/flux.1dev-abliteratedv2).
+    - Add support for Flux LoRA models [dvyio/flux-lora-art-nouveau](https://hf.co/dvyio/flux-lora-art-nouveau), [strangerzonehf/Flux-3DXL-Partfile-0004](https://hf.co/strangerzonehf/Flux-3DXL-Partfile-0004), [manycore-research/FLUX.1-Panorama-dev-lora](https://hf.co/manycore-research/FLUX.1-Panorama-dev-lora) and [alfredplpl/flux.1-dev-modern-anime-lora](https://hf.co/alfredplpl/flux.1-dev-modern-anime-lora).
   * **2025-10-25** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot specialized model [bartowski/gustavecortal_Beck-8B-GGUF](https://hf.co/bartowski/gustavecortal_Beck-8B-GGUF) and update of Chatbot model Cydonia to [bartowski/TheDrummer_Cydonia-24B-v4.2.0-GGUF](https://hf.co/bartowski/TheDrummer_Cydonia-24B-v4.2.0-GGUF).
     - Add support for Llava model [acrkaan/livenova-vlm-llava-v1_6-mistral-7b-gguf](https://hf.co/acrkaan/livenova-vlm-llava-v1_6-mistral-7b-gguf).
