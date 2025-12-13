@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2025-11-08** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot high-end model [bartowski/nvidia_Qwen3-Nemotron-32B-RLBFF-GGUF](https://hf.co/bartowski/nvidia_Qwen3-Nemotron-32B-RLBFF-GGUF) and Chatbot tiny model [bartowski/smolagents_SmolVLM2-2.2B-Instruct-Agentic-GUI-GGUF](https://hf.co/bartowski/smolagents_SmolVLM2-2.2B-Instruct-Agentic-GUI-GGUF).
+    - Add support for Flux LoRA models [fofr/flux-tron-ares](https://hf.co/fofr/flux-tron-ares), [strangerzonehf/Flux-Pixel-Background-LoRA](https://hf.co/strangerzonehf/Flux-Pixel-Background-LoRA), [renderartist/technically-color-flux](https://hf.co/renderartist/technically-color-flux) and [Datou1111/C0sm0s](https://hf.co/Datou1111/C0sm0s).
+    - Add "Artistic" category to Flux LoRA models list.
+    - Code enhancement for Llama-cpp module.
   * **2025-11-01** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot specialized model [noctrex/Qwen3-Coder-REAP-25B-A3B-MXFP4_MOE-GGUF](https://hf.co/noctrex/Qwen3-Coder-REAP-25B-A3B-MXFP4_MOE-GGUF), Chatbot high-end model [Jinx-org/Jinx-gpt-oss-20b-GGUF](https://hf.co/Jinx-org/Jinx-gpt-oss-20b-GGUF) and Chatbot model [noctrex/Phi-mini-MoE-instruct-MXFP4_MOE-GGUF](https://hf.co/noctrex/Phi-mini-MoE-instruct-MXFP4_MOE-GGUF).
     - Add support for Flux model [SicariusSicariiStuff/flux.1dev-abliteratedv2](https://hf.co/SicariusSicariiStuff/flux.1dev-abliteratedv2).
