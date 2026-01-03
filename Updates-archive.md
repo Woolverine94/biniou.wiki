@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2025-11-29** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot high-end model [bartowski/p-e-w_phi-4-heretic-GGUF](https://hf.co/bartowski/p-e-w_phi-4-heretic-GGUF) and tiny model [bartowski/p-e-w_Qwen3-4B-Instruct-2507-heretic-GGUF](https://hf.co/bartowski/p-e-w_Qwen3-4B-Instruct-2507-heretic-GGUF).
+    - Add support for Whisper model [bofenghuang/whisper-large-v3-french](https://hf.co/bofenghuang/whisper-large-v3-french).
+    - Add support for SD 1.5 LoRA models [ampp/N64_style_sd1.5](https://hf.co/ampp/N64_style_sd1.5), [SedatAl/Logo-LoRa-1](https://hf.co/SedatAl/Logo-LoRa-1), [leonel4rd/Bannersagav1](https://hf.co/leonel4rd/Bannersagav1) and [Luisdure/anime-lora](https://hf.co/Luisdure/anime-lora).
+    - Using [bartowski/POLARIS-Project_Polaris-4B-Preview-GGUF](https://hf.co/bartowski/POLARIS-Project_Polaris-4B-Preview-GGUF) as default Chatbot tiny model.
   * **2025-11-22** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot high-end models [bartowski/EpistemeAI_metatune-gpt20b-R1.1-GGUF](https://hf.co/bartowski/EpistemeAI_metatune-gpt20b-R1.1-GGUF) and [bartowski/TheDrummer_Precog-24B-v1-GGUF](https://hf.co/bartowski/TheDrummer_Precog-24B-v1-GGUF).
     - Add support for Llava model [mradermacher/LLaVA-Critic-R1-7B-Plus-Mimo-GGUF](https://hf.co/mradermacher/LLaVA-Critic-R1-7B-Plus-Mimo-GGUF).
