@@ -1,4 +1,8 @@
 ## Updates archive
+  * **2025-12-06** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot specialized model [bartowski/TheDrummer_Snowpiercer-15B-v4-GGUF](https://hf.co/bartowski/TheDrummer_Snowpiercer-15B-v4-GGUF) and model [bartowski/squ11z1_Hypnos-i1-8B-GGUF](https://hf.co/bartowski/squ11z1_Hypnos-i1-8B-GGUF).
+    - Add support for PixArt-Alpha Sigma model [TensorFamily/SigmaJourney](https://hf.co/TensorFamily/SigmaJourney).
+    - Add support for Flux LoRA models [fofr/flux-black-light](https://hf.co/fofr/flux-black-light), [Keltezaa/furry-enhancer](https://hf.co/Keltezaa/furry-enhancer), [mastersubhajit/FLUX.1-dev-Finetuned-LoRA-Ghibli](https://hf.co/mastersubhajit/FLUX.1-dev-Finetuned-LoRA-Ghibli) and [mastersubhajit/FLUX.1-dev-Finetuned-LoRA-Makoto-Shinkai](https://hf.co/mastersubhajit/FLUX.1-dev-Finetuned-LoRA-Makoto-Shinkai).
   * **2025-11-29** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot high-end model [bartowski/p-e-w_phi-4-heretic-GGUF](https://hf.co/bartowski/p-e-w_phi-4-heretic-GGUF) and tiny model [bartowski/p-e-w_Qwen3-4B-Instruct-2507-heretic-GGUF](https://hf.co/bartowski/p-e-w_Qwen3-4B-Instruct-2507-heretic-GGUF).
     - Add support for Whisper model [bofenghuang/whisper-large-v3-french](https://hf.co/bofenghuang/whisper-large-v3-french).
