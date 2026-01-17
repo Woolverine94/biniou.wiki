@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2025-12-13** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot model [bartowski/nvidia_Orchestrator-8B-GGUF](https://hf.co/bartowski/nvidia_Orchestrator-8B-GGUF) and update of specialized chatbot model Cydonia to [bartowski/TheDrummer_Cydonia-24B-v4.3-GGUF](https://hf.co/bartowski/TheDrummer_Cydonia-24B-v4.3-GGUF).
+    - Add support for SDXL LoRA models [ntc-ai/SDXL-LoRA-slider.glowing-eyes](https://hf.co/ntc-ai/SDXL-LoRA-slider.glowing-eyes) and [blink7630/storyboard-sketch](https://hf.co/blink7630/storyboard-sketch).
+    - Add support for Flux LoRA models [UmeAiRT/FLUX.1-dev-LoRA-Ume_Sky](https://hf.co/UmeAiRT/FLUX.1-dev-LoRA-Ume_Sky), [geocine/decorative-relief](https://hf.co/geocine/decorative-relief), [Shakker-Labs/FLUX.1-dev-LoRA-One-Click-Creative-Template](https://hf.co/Shakker-Labs/FLUX.1-dev-LoRA-One-Click-Creative-Template) and [ikmalsaid/akira-anime-flux-dev-lora](https://hf.co/ikmalsaid/akira-anime-flux-dev-lora).
+    - Bugfix and optimizations for workflows of Docker containers.
   * **2025-12-06** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot specialized model [bartowski/TheDrummer_Snowpiercer-15B-v4-GGUF](https://hf.co/bartowski/TheDrummer_Snowpiercer-15B-v4-GGUF) and model [bartowski/squ11z1_Hypnos-i1-8B-GGUF](https://hf.co/bartowski/squ11z1_Hypnos-i1-8B-GGUF).
     - Add support for PixArt-Alpha Sigma model [TensorFamily/SigmaJourney](https://hf.co/TensorFamily/SigmaJourney).
