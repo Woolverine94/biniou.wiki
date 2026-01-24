@@ -1,4 +1,10 @@
 ## Updates archive
+  * **2025-12-20** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot high-end model [bartowski/allenai_Olmo-3.1-32B-Instruct-GGUF](https://hf.co/bartowski/allenai_Olmo-3.1-32B-Instruct-GGUF) and update of Apriel model to [bartowski/ServiceNow-AI_Apriel-1.6-15b-Thinker-GGUF](https://hf.co/bartowski/ServiceNow-AI_Apriel-1.6-15b-Thinker-GGUF).
+    - Add support for Flux LoRA models [ANGJustinl/flux_Art_Design_Style_Lora](https://hf.co/ANGJustinl/flux_Art_Design_Style_Lora), [fofr/flux-bad-70s-food](https://hf.co/fofr/flux-bad-70s-food), [SebastianBodza/Flux_Aquarell_Watercolor_v2](https://hf.co/SebastianBodza/Flux_Aquarell_Watercolor_v2) and [BlaireSilver13/dollx-flux](https://hf.co/BlaireSilver13/dollx-flux).
+    - Add a photographic category to Flux LoRA models list. 
+    - Bugfixes for installer and updater.
+    - Bugfixes and optimizations for test-dockerfile workflow.
   * **2025-12-13** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot model [bartowski/nvidia_Orchestrator-8B-GGUF](https://hf.co/bartowski/nvidia_Orchestrator-8B-GGUF) and update of specialized chatbot model Cydonia to [bartowski/TheDrummer_Cydonia-24B-v4.3-GGUF](https://hf.co/bartowski/TheDrummer_Cydonia-24B-v4.3-GGUF).
     - Add support for SDXL LoRA models [ntc-ai/SDXL-LoRA-slider.glowing-eyes](https://hf.co/ntc-ai/SDXL-LoRA-slider.glowing-eyes) and [blink7630/storyboard-sketch](https://hf.co/blink7630/storyboard-sketch).
