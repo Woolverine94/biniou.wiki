@@ -1,4 +1,8 @@
 ## Updates archive
+  * **2026-01-03** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot high-end model [Felladrin/gguf-MXFP4-gpt-oss-20b-Derestricted](https://hf.co/Felladrin/gguf-MXFP4-gpt-oss-20b-Derestricted), chatbot model [bartowski/nvidia_Nemotron-Cascade-8B-GGUF](https://hf.co/bartowski/nvidia_Nemotron-Cascade-8B-GGUF) and chatbot specialized model [bartowski/LatitudeGames_Hearthfire-24B-GGUF](https://hf.co/bartowski/LatitudeGames_Hearthfire-24B-GGUF).
+    - Add support for nllb model [facebook/nllb-200-1.3B](https://hf.co/facebook/nllb-200-1.3B).
+    - Add support for Flux LoRA models [dvyio/flux-lora-stippled-illustration](https://hf.co/dvyio/flux-lora-stippled-illustration), [prithivMLmods/Clouds-Illusion-Flux-LoRA](https://hf.co/prithivMLmods/Clouds-Illusion-Flux-LoRA), [dvyio/flux-lora-stippled-illustration](https://hf.co/dvyio/flux-lora-stippled-illustration) and [cocktailpeanut/doom](https://hf.co/cocktailpeanut/doom).
   * **2025-12-27** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot high-end model [bartowski/utter-project_EuroLLM-22B-Instruct-2512-GGUF](https://hf.co/bartowski/utter-project_EuroLLM-22B-Instruct-2512-GGUF) and chatbot model [bartowski/zai-org_GLM-4.6V-Flash-GGUF](https://hf.co/bartowski/zai-org_GLM-4.6V-Flash-GGUF).
     - Add support for nllb model [facebook/nllb-200-distilled-1.3B](https://hf.co/facebook/nllb-200-distilled-1.3B)
