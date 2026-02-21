@@ -1,4 +1,10 @@
 ## Updates archive
+  * **2026-01-17** : 🔥 ***Weekly update*** 🔥 >
+    - Bugfix for broken biniou-cuda container and CUDA Dockerfile.
+    - Add support for Chatbot model [bartowski/SicariusSicariiStuff_Llama-3.3-8B-Instruct-128K_Abliterated-GGUF](https://hf.co/bartowski/SicariusSicariiStuff_Llama-3.3-8B-Instruct-128K_Abliterated-GGUF) and chatbot code specialized model [bartowski/NousResearch_NousCoder-14B-GGUF](https://hf.co/bartowski/NousResearch_NousCoder-14B-GGUF).
+    - Add support for Flux LoRA models [prithivMLmods/Flux.1-Dev-LoRA-HDR-Realism](https://hf.co/prithivMLmods/Flux.1-Dev-LoRA-HDR-Realism), [je-suis-tm/pachu_torres_style_lora_flux](https://hf.co/je-suis-tm/pachu_torres_style_lora_flux), [VideoAditor/Flux-Lora-Realism](https://hf.co/VideoAditor/Flux-Lora-Realism) and [treeshark/berniefuchs-v1.safetensors](https://hf.co/treeshark/berniefuchs-v1.safetensors).
+    - Code enhancement for Chatbot module
+    - Update of github actions workflows
   * **2026-01-10** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot model [bartowski/allura-forge_Llama-3.3-8B-Instruct-GGUF](https://hf.co/bartowski/allura-forge_Llama-3.3-8B-Instruct-GGUF) and chatbot code specialized model [mradermacher/IQuest-Coder-V1-40B-Instruct-GGUF](https://hf.co/mradermacher/IQuest-Coder-V1-40B-Instruct-GGUF).
     - Add support for SD 1.5 model [yandex/stable-diffusion-v1-5-alchemist](https://hf.co/yandex/stable-diffusion-v1-5-alchemist).
