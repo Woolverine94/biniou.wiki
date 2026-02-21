@@ -10,7 +10,6 @@
     - Add support for SD 1.5 model [yandex/stable-diffusion-v1-5-alchemist](https://hf.co/yandex/stable-diffusion-v1-5-alchemist).
     - Add support for Flux LoRA models [treeshark/interiorzpaint-v7.safetensors](https://hf.co/treeshark/interiorzpaint-v7.safetensors), [prithivMLmods/Castor-3D-Portrait-Flux-LoRA](https://hf.co/prithivMLmods/Castor-3D-Portrait-Flux-LoRA), [treeshark/charcoalzv1.safetensors](https://hf.co/treeshark/charcoalzv1.safetensors) and [treeshark/KomikZv10.safetensors](https://hf.co/treeshark/KomikZv10.safetensors).
     - Code enhancement for UI of Chatbot module
-
   * **2026-01-03** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot high-end model [Felladrin/gguf-MXFP4-gpt-oss-20b-Derestricted](https://hf.co/Felladrin/gguf-MXFP4-gpt-oss-20b-Derestricted), chatbot model [bartowski/nvidia_Nemotron-Cascade-8B-GGUF](https://hf.co/bartowski/nvidia_Nemotron-Cascade-8B-GGUF) and chatbot specialized model [bartowski/LatitudeGames_Hearthfire-24B-GGUF](https://hf.co/bartowski/LatitudeGames_Hearthfire-24B-GGUF).
     - Add support for nllb model [facebook/nllb-200-1.3B](https://hf.co/facebook/nllb-200-1.3B).
