@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2026-01-24** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot high-end model [bartowski/speakleash_Bielik-11B-v3.0-Instruct-GGUF](https://hf.co/bartowski/speakleash_Bielik-11B-v3.0-Instruct-GGUF) and chatbot specialized model [piotreknow02/GPT-OSS-Cybersecurity-20B-Merged-GGUF](https://hf.co/piotreknow02/GPT-OSS-Cybersecurity-20B-Merged-GGUF).
+    - Replacement of default Chatbot standard model with [bartowski/allura-forge_Llama-3.3-8B-Instruct-GGUF](https://hf.co/bartowski/allura-forge_Llama-3.3-8B-Instruct-GGUF)
+    - Add support for SDXL LoRA models [sheko007/realistic-skin](https://hf.co/sheko007/realistic-skin), [CoolKrishh/Comic-SDXL-LoRA](https://hf.co/CoolKrishh/Comic-SDXL-LoRA), [HyperX-Sentience/UltraResXL](https://hf.co/HyperX-Sentience/UltraResXL) and [Norod78/SDXL-LaundryArt-LoRA-r32](https://hf.co/Norod78/SDXL-LaundryArt-LoRA-r32).
+    - Code enhancement for Chatbot module
   * **2026-01-17** : 🔥 ***Weekly update*** 🔥 >
     - Bugfix for broken biniou-cuda container and CUDA Dockerfile.
     - Add support for Chatbot model [bartowski/SicariusSicariiStuff_Llama-3.3-8B-Instruct-128K_Abliterated-GGUF](https://hf.co/bartowski/SicariusSicariiStuff_Llama-3.3-8B-Instruct-128K_Abliterated-GGUF) and chatbot code specialized model [bartowski/NousResearch_NousCoder-14B-GGUF](https://hf.co/bartowski/NousResearch_NousCoder-14B-GGUF).
