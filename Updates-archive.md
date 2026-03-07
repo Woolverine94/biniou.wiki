@@ -1,4 +1,8 @@
 ## Updates archive
+  * **2026-01-31** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot translation specialized model [mradermacher/translategemma-27b-it-GGUF](https://hf.co/mradermacher/translategemma-27b-it-GGUF), medical specialized model [mradermacher/medgemma-1.5-4b-it-GGUF](https://hf.co/mradermacher/medgemma-1.5-4b-it-GGUF) and update of Skyfall model to [bartowski/TheDrummer_Skyfall-31B-v4.1-GGUF](https://hf.co/bartowski/TheDrummer_Skyfall-31B-v4.1-GGUF).
+    - Replacement of SDXL inpaint model [kpsss34/inpaintingXL](https://hf.co/kpsss34/inpaintingXL) to [GraydientPlatformAPI/fluently3-inpainting-xl](https://hf.co/GraydientPlatformAPI/fluently3-inpainting-xl)
+    - Add support for Flux LoRA models [glif-loradex-trainer/saq1b_halftone](https://hf.co/glif-loradex-trainer/saq1b_halftone), [Agusdor/pen_lettering_flux_lora](https://hf.co/Agusdor/pen_lettering_flux_lora), [Rakoo04/Renaissance-art](https://hf.co/Rakoo04/Renaissance-art) and [treeshark/oilpaintz-v4.safetensors](https://hf.co/treeshark/oilpaintz-v4.safetensors).
   * **2026-01-24** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot high-end model [bartowski/speakleash_Bielik-11B-v3.0-Instruct-GGUF](https://hf.co/bartowski/speakleash_Bielik-11B-v3.0-Instruct-GGUF) and chatbot specialized model [piotreknow02/GPT-OSS-Cybersecurity-20B-Merged-GGUF](https://hf.co/piotreknow02/GPT-OSS-Cybersecurity-20B-Merged-GGUF).
     - Replacement of default Chatbot standard model with [bartowski/allura-forge_Llama-3.3-8B-Instruct-GGUF](https://hf.co/bartowski/allura-forge_Llama-3.3-8B-Instruct-GGUF)
