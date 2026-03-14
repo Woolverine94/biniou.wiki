@@ -1,4 +1,8 @@
 ## Updates archive
+  * **2026-02-07** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot cybersecurity specialized model [mradermacher/RedSage-Qwen3-8B-Ins-i1-GGUF](https://hf.co/mradermacher/RedSage-Qwen3-8B-Ins-i1-GGUF). Also add experimental support for 2bit-quantized model [OpenBuddy/SimpleChat-72B-V3-QAT-GGUF](https://hf.co/OpenBuddy/SimpleChat-72B-V3-QAT-GGUF), for which strong quantization is balanced by the QAT training, making it the first 72B model supported by biniou and producing fairly good outputs. 
+    - Add support for SDXL inpaint model [GraydientPlatformAPI/fluently3-inpainting-xl](https://hf.co/GraydientPlatformAPI/fluently3-inpainting-xl) to outpaint module.
+    - Add support for Flux LoRA models [Wadaka/Mojo_Style_LoRA](https://hf.co/Wadaka/Mojo_Style_LoRA), [cfahlgren1/flux-qwen-capybara](https://hf.co/cfahlgren1/flux-qwen-capybara), [Norod78/vintage-cover-flux](https://hf.co/Norod78/vintage-cover-flux) and [Norod78/JojosoStyle-flux-lora](https://hf.co/Norod78/JojosoStyle-flux-lora).
   * **2026-01-31** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot translation specialized model [mradermacher/translategemma-27b-it-GGUF](https://hf.co/mradermacher/translategemma-27b-it-GGUF), medical specialized model [mradermacher/medgemma-1.5-4b-it-GGUF](https://hf.co/mradermacher/medgemma-1.5-4b-it-GGUF) and update of Skyfall model to [bartowski/TheDrummer_Skyfall-31B-v4.1-GGUF](https://hf.co/bartowski/TheDrummer_Skyfall-31B-v4.1-GGUF).
     - Replacement of SDXL inpaint model [kpsss34/inpaintingXL](https://hf.co/kpsss34/inpaintingXL) to [GraydientPlatformAPI/fluently3-inpainting-xl](https://hf.co/GraydientPlatformAPI/fluently3-inpainting-xl)
