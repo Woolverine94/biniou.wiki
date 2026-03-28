@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2026-02-21** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot specialized models [bartowski/zerofata_MS3.2-PaintedFantasy-v4-24B-GGUF](https://hf.co/bartowski/zerofata_MS3.2-PaintedFantasy-v4-24B-GGUF) and [mradermacher/Mistral-Helcyon-Mercury-12b-v3.2-i1-GGUF](https://hf.co/mradermacher/Mistral-Helcyon-Mercury-12b-v3.2-i1-GGUF). 
+    - Add support for SDXL model [kopyl/miniSDXL](https://hf.co/kopyl/miniSDXL).
+    - Add support for Flux LoRA models [fofr/flux-wrong](https://hf.co/fofr/flux-wrong), [Norod78/huggingface-emoji-flux](https://hf.co/Norod78/huggingface-emoji-flux), [treeshark/mechanimalz-v2.safetensors](https://hf.co/treeshark/mechanimalz-v2.safetensors) and [nsarrazin/demo-tarot](https://hf.co/nsarrazin/demo-tarot).
+    - Add support for model [Ekenayy/instruct-pix2pix-full](https://hf.co/Ekenayy/instruct-pix2pix-full) to Video Instruct-Pix2Pix module.
   * **2026-02-14** : 🔥 ***Weekly update*** 🔥 >
     - Bugfix for issue [#74](https://github.com/Woolverine94/biniou/issues/74) , which is linked to the way new versions of pip handles the old pip packages. As this issue also affect update scripts, if you tried to update biniou during this past week, you should have been impacted. If you encountered the error **`ModuleNotFoundError: No module named 'pkg_resources'`** during the update of biniou at Real-ESRGAN install step, you only have to re-launch the update script a second time to resolve this issue.
     - Add support for Chatbot high-end models [mradermacher/Qwen3-32B-Kimi-K2-Thinking-Distill-i1-GGUF](https://hf.co/mradermacher/Qwen3-32B-Kimi-K2-Thinking-Distill-i1-GGUF) and [mradermacher/gemma-3-12b-it-vl-Polaris-GLM-4.7-Flash-VAR-Thinking-Instruct-Heretic-Uncensored-i1-GGUF](https://hf.co/mradermacher/gemma-3-12b-it-vl-Polaris-GLM-4.7-Flash-VAR-Thinking-Instruct-Heretic-Uncensored-i1-GGUF). 
