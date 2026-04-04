@@ -1,4 +1,8 @@
 ## Updates archive
+  * **2026-02-28** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot model [mradermacher/gpt-4o-distil-Llama-3.1-8B-Instruct-PaperWitch-heresy-i1-GGUF](https://hf.co/mradermacher/gpt-4o-distil-Llama-3.1-8B-Instruct-PaperWitch-heresy-i1-GGUF) and Chatbot high-end model [TeichAI/Qwen3-14B-Claude-4.5-Opus-High-Reasoning-Distill-GGUF](https://hf.co/TeichAI/Qwen3-14B-Claude-4.5-Opus-High-Reasoning-Distill-GGUF). 
+    - Add support for Llava model [cjpais/llava-v1.6-34B-gguf](https://hf.co/cjpais/llava-v1.6-34B-gguf).
+    - Add support for Flux LoRA models [Norod78/johnny-5-robot-flux-lora](https://hf.co/Norod78/johnny-5-robot-flux-lora), [Norod78/pokirl-flux](https://hf.co/Norod78/pokirl-flux), [HoldDeezPlz/sharplines](https://hf.co/HoldDeezPlz/sharplines) and [DIOcheng/flux-lora-Cartoonillustration](https://hf.co/DIOcheng/flux-lora-Cartoonillustration).
   * **2026-02-21** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot specialized models [bartowski/zerofata_MS3.2-PaintedFantasy-v4-24B-GGUF](https://hf.co/bartowski/zerofata_MS3.2-PaintedFantasy-v4-24B-GGUF) and [mradermacher/Mistral-Helcyon-Mercury-12b-v3.2-i1-GGUF](https://hf.co/mradermacher/Mistral-Helcyon-Mercury-12b-v3.2-i1-GGUF). 
     - Add support for SDXL model [kopyl/miniSDXL](https://hf.co/kopyl/miniSDXL).
