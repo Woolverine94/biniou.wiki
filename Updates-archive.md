@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2026-03-07** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot code specialized model [mradermacher/Strand-Rust-Coder-14B-v1-i1-GGUF](https://hf.co/mradermacher/Strand-Rust-Coder-14B-v1-i1-GGUF) and Chatbot tiny model [mradermacher/Nanbeige4.1-3B-PaperWitch-heresy-i1-GGUF](https://hf.co/mradermacher/Nanbeige4.1-3B-PaperWitch-heresy-i1-GGUF). 
+    - Add support for Llava model [PsiPi/liuhaotian_llava-v1.5-13b-GGUF](https://hf.co/PsiPi/liuhaotian_llava-v1.5-13b-GGUF).
+    - Add support for Flux LoRA models [dvyio/flux-lora-victorian-drawing](https://hf.co/dvyio/flux-lora-victorian-drawing), [dvyio/flux-lora-doom](https://hf.co/dvyio/flux-lora-doom), [glif/dithering](https://hf.co/glif/dithering) and [dvyio/flux-lora-the-sims](https://hf.co/dvyio/flux-lora-the-sims).
+    - Add support for random seed in Chatbot and Llava modules.
   * **2026-02-28** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot model [mradermacher/gpt-4o-distil-Llama-3.1-8B-Instruct-PaperWitch-heresy-i1-GGUF](https://hf.co/mradermacher/gpt-4o-distil-Llama-3.1-8B-Instruct-PaperWitch-heresy-i1-GGUF) and Chatbot high-end model [TeichAI/Qwen3-14B-Claude-4.5-Opus-High-Reasoning-Distill-GGUF](https://hf.co/TeichAI/Qwen3-14B-Claude-4.5-Opus-High-Reasoning-Distill-GGUF). 
     - Add support for Llava model [cjpais/llava-v1.6-34B-gguf](https://hf.co/cjpais/llava-v1.6-34B-gguf).
