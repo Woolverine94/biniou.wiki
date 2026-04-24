@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2026-03-21** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot high-end models [mradermacher/Mistral-Nemo-12B-R1-v0.4-i1-GGUF](https://hf.co/mradermacher/Mistral-Nemo-12B-R1-v0.4-i1-GGUF) and [mradermacher/GLM-4.7-Flash-Claude-Opus-4.5-High-Reasoning-Distill-v2-heretic-i1-GGUF](https://hf.co/mradermacher/GLM-4.7-Flash-Claude-Opus-4.5-High-Reasoning-Distill-v2-heretic-i1-GGUF).
+    - Add support for Flux LoRA models [davisbro/photo-glow](https://hf.co/davisbro/photo-glow), [glif/l0w-r3z](https://hf.co/glif/l0w-r3z), [glif-loradex-trainer/maxxd4240_minimalistPastel](https://hf.co/glif-loradex-trainer/maxxd4240_minimalistPastel) and [dvyio/flux-lora-victorian-photograph](https://hf.co/dvyio/flux-lora-victorian-photograph).
+    - Add an option to the settings panel to activate API (default: off). You should not activate this option if you're planning to allow public access to biniou without authentication. 
+    - Automatic documentation for LoRA models in images modules.
   * **2026-03-14** : 🔥 ***Weekly update*** 🔥 >
     - A huge thanks to Bulmax9797, -a security researcher- that kindly alerted me about security issues in biniou : 4 CVE have been patched this week. The API has been temporary disabled, and should be reintroduced soon. All other security issues were related to the settings modules and the way modules and configuration settings were handled, mainly through the API.
     - Add support for Chatbot code specialized model [bartowski/janhq_Jan-code-4b-GGUF](https://hf.co/bartowski/janhq_Jan-code-4b-GGUF).
