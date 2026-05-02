@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2026-03-28** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot model [bartowski/TheDrummer_Anubis-Mini-8B-v1-GGUF](https://hf.co/bartowski/TheDrummer_Anubis-Mini-8B-v1-GGUF) and high-end model [bartowski/jtl11_GLM-4.7-Flash-heretic-GGUF](https://hf.co/bartowski/jtl11_GLM-4.7-Flash-heretic-GGUF).
+    - Add support for SDXL Anime models [Eugeoter/anime_illust_diffusion_xl](https://hf.co/Eugeoter/anime_illust_diffusion_xl).
+    - Add support for Stable Video Diffusion model [vdo/stable-video-diffusion-img2vid-xt-1-1](https://hf.co/vdo/stable-video-diffusion-img2vid-xt-1-1).
+    - Add support for Flux LoRA models [gokaygokay/Flux-Game-Assets-LoRA-v2](https://hf.co/gokaygokay/Flux-Game-Assets-LoRA-v2), [Ryouko65777/Anime-Flux](https://hf.co/Ryouko65777/Anime-Flux), [strangerzonehf/Gem-Touch-LoRA-Flux](https://hf.co/strangerzonehf/Gem-Touch-LoRA-Flux) and [jayavibhav/pixel-art-style](https://hf.co/jayavibhav/pixel-art-style).
   * **2026-03-21** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot high-end models [mradermacher/Mistral-Nemo-12B-R1-v0.4-i1-GGUF](https://hf.co/mradermacher/Mistral-Nemo-12B-R1-v0.4-i1-GGUF) and [mradermacher/GLM-4.7-Flash-Claude-Opus-4.5-High-Reasoning-Distill-v2-heretic-i1-GGUF](https://hf.co/mradermacher/GLM-4.7-Flash-Claude-Opus-4.5-High-Reasoning-Distill-v2-heretic-i1-GGUF).
     - Add support for Flux LoRA models [davisbro/photo-glow](https://hf.co/davisbro/photo-glow), [glif/l0w-r3z](https://hf.co/glif/l0w-r3z), [glif-loradex-trainer/maxxd4240_minimalistPastel](https://hf.co/glif-loradex-trainer/maxxd4240_minimalistPastel) and [dvyio/flux-lora-victorian-photograph](https://hf.co/dvyio/flux-lora-victorian-photograph).
