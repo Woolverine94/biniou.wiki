@@ -1,4 +1,8 @@
 ## Updates archive
+  * **2026-04-04** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot models [bartowski/Qwen_Qwen3.5-9B-GGUF](https://hf.co/bartowski/Qwen_Qwen3.5-9B-GGUF) and [bartowski/mistralai_Ministral-3-8B-Instruct-2512-GGUF](https://hf.co/bartowski/mistralai_Ministral-3-8B-Instruct-2512-GGUF).
+    - Add support for Microsoft GIT image captioning model [microsoft/git-large-textcaps](https://hf.co/microsoft/git-large-textcaps)
+    - Add support for Flux LoRA models [hgw3lls/flux-mai68](https://hf.co/hgw3lls/flux-mai68), [glif-loradex-trainer/Hailey_LostVHS](https://hf.co/glif-loradex-trainer/Hailey_LostVHS), [glif-loradex-trainer/fatman2021b_Outlined_Cel_shader_with_Texture_by_Ch13f](https://hf.co/glif-loradex-trainer/fatman2021b_Outlined_Cel_shader_with_Texture_by_Ch13f) and [glif-loradex-trainer/insectagon_1997_anime](https://hf.co/glif-loradex-trainer/insectagon_1997_anime).
   * **2026-03-28** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot model [bartowski/TheDrummer_Anubis-Mini-8B-v1-GGUF](https://hf.co/bartowski/TheDrummer_Anubis-Mini-8B-v1-GGUF) and high-end model [bartowski/jtl11_GLM-4.7-Flash-heretic-GGUF](https://hf.co/bartowski/jtl11_GLM-4.7-Flash-heretic-GGUF).
     - Add support for SDXL Anime models [Eugeoter/anime_illust_diffusion_xl](https://hf.co/Eugeoter/anime_illust_diffusion_xl).
