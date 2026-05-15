@@ -1,4 +1,8 @@
 ## Updates archive
+  * **2026-04-11** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot model [bartowski/LiquidAI_LFM2-8B-A1B-GGUF](https://hf.co/bartowski/LiquidAI_LFM2-8B-A1B-GGUF), tiny model [bartowski/Qwen_Qwen3.5-4B-GGUF](https://hf.co/bartowski/Qwen_Qwen3.5-4B-GGUF) and [bartowski/google_gemma-4-26B-A4B-it-GGUF](https://hf.co/bartowski/google_gemma-4-26B-A4B-it-GGUF). If you use a cpu-only instance of biniou and have enough RAM, you should really try this latest model : it gives awesome results and answers pretty fast.
+    - Add support for Microsoft GIT image captioning model [microsoft/git-large-textvqa](https://hf.co/microsoft/git-large-textvqa)
+    - Add support for Flux LoRA models [glif-loradex-trainer/fab1an_polaroid](https://hf.co/glif-loradex-trainer/fab1an_polaroid), [glif-loradex-trainer/R4Z0R1337_artyvibe_balloons_v2](https://hf.co/glif-loradex-trainer/R4Z0R1337_artyvibe_balloons_v2), [glif-loradex-trainer/GOZT_miiaw_character_lora](https://hf.co/glif-loradex-trainer/GOZT_miiaw_character_lora) and [glif-loradex-trainer/djmenorobl_ALBUM_COVER_FUNK](https://hf.co/glif-loradex-trainer/djmenorobl_ALBUM_COVER_FUNK).
   * **2026-04-04** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot models [bartowski/Qwen_Qwen3.5-9B-GGUF](https://hf.co/bartowski/Qwen_Qwen3.5-9B-GGUF) and [bartowski/mistralai_Ministral-3-8B-Instruct-2512-GGUF](https://hf.co/bartowski/mistralai_Ministral-3-8B-Instruct-2512-GGUF).
     - Add support for Microsoft GIT image captioning model [microsoft/git-large-textcaps](https://hf.co/microsoft/git-large-textcaps)
