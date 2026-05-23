@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2026-04-18** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot model [bartowski/google_gemma-4-E4B-it-GGUF](https://hf.co/bartowski/google_gemma-4-E4B-it-GGUF), high-end models [bartowski/google_gemma-4-31B-it-GGUF](https://hf.co/bartowski/google_gemma-4-31B-it-GGUF) and [mradermacher/Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-i1-GGUF](https://hf.co/mradermacher/Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-i1-GGUF).
+    - Add support for Flux model [buildborderless/FLUX.MF-8step_lightning_v2](https://hf.co/buildborderless/FLUX.MF-8step_lightning_v2)
+    - Add support for Flux LoRA models [glif-loradex-trainer/Danyl_rbln_style_lora](https://hf.co/glif-loradex-trainer/Danyl_rbln_style_lora), [AlekseyCalvin/HSToric_Focus_Flux_Lora](https://hf.co/AlekseyCalvin/HSToric_Focus_Flux_Lora), [glif-loradex-trainer/insectagon_stylized_comic](https://hf.co/glif-loradex-trainer/insectagon_stylized_comic) and [glif-loradex-trainer/insectagon_rubberhose_nocap1](https://hf.co/glif-loradex-trainer/insectagon_rubberhose_nocap1).
+    - Bugfix for "Localhost not accessible" critical error at startup
   * **2026-04-11** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot model [bartowski/LiquidAI_LFM2-8B-A1B-GGUF](https://hf.co/bartowski/LiquidAI_LFM2-8B-A1B-GGUF), tiny model [bartowski/Qwen_Qwen3.5-4B-GGUF](https://hf.co/bartowski/Qwen_Qwen3.5-4B-GGUF) and [bartowski/google_gemma-4-26B-A4B-it-GGUF](https://hf.co/bartowski/google_gemma-4-26B-A4B-it-GGUF). If you use a cpu-only instance of biniou and have enough RAM, you should really try this latest model : it gives awesome results and answers pretty fast.
     - Add support for Microsoft GIT image captioning model [microsoft/git-large-textvqa](https://hf.co/microsoft/git-large-textvqa)
