@@ -1,4 +1,8 @@
 ## Updates archive
+  * **2026-04-26** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot high-end models [bartowski/LiquidAI_LFM2-24B-A2B-GGUF](https://hf.co/bartowski/LiquidAI_LFM2-24B-A2B-GGUF) and [bartowski/Qwen_Qwen3.6-35B-A3B-GGUF](https://hf.co/bartowski/Qwen_Qwen3.6-35B-A3B-GGUF).
+    - Add support for Flux LoRA models [glif-loradex-trainer/insectagon_notawimmel](https://hf.co/glif-loradex-trainer/insectagon_notawimmel), [glif-loradex-trainer/001_old_horror_paintings-autocaption](https://hf.co/), [flyway/flux_lora_balloon_v1](https://hf.co/flyway/flux_lora_balloon_v1) and [Crowbar-Dub/magazine-text](https://hf.co/Crowbar-Dub/magazine-text).
+    - Update and enhancements for GitHub Actions workflows
   * **2026-04-18** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot model [bartowski/google_gemma-4-E4B-it-GGUF](https://hf.co/bartowski/google_gemma-4-E4B-it-GGUF), high-end models [bartowski/google_gemma-4-31B-it-GGUF](https://hf.co/bartowski/google_gemma-4-31B-it-GGUF) and [mradermacher/Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-i1-GGUF](https://hf.co/mradermacher/Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-i1-GGUF).
     - Add support for Flux model [buildborderless/FLUX.MF-8step_lightning_v2](https://hf.co/buildborderless/FLUX.MF-8step_lightning_v2)
