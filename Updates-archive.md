@@ -1,5 +1,9 @@
 ## Updates archive
-
+  * **2026-05-09** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot high-end model [bartowski/allura-org_Qwen3.6-35B-A3B-Anko-GGUF](https://hf.co/bartowski/allura-org_Qwen3.6-35B-A3B-Anko-GGUF)  and Chatbot model [bartowski/ibm-granite_granite-4.1-8b-GGUF](https://hf.co/bartowski/ibm-granite_granite-4.1-8b-GGUF).
+    - Add support for Flux model [aifeifei798/DarkIdol-flux-v1.2](https://hf.co/aifeifei798/DarkIdol-flux-v1.2)
+    - Add support for Flux LoRA models [mindlywork/ScribbAug24](https://hf.co/mindlywork/ScribbAug24), [alvdansen/flux_film_foto](https://hf.co/alvdansen/flux_film_foto), [jbilcke-hf/flux-dev-panorama-lora-2](https://hf.co/jbilcke-hf/flux-dev-panorama-lora-2) and [AlekseyCalvin/Marionette_Modernism_FluxLoRA_Var1_bySilverAgePoets](https://hf.co/AlekseyCalvin/Marionette_Modernism_FluxLoRA_Var1_bySilverAgePoets).
+    - Enhancement for defaults system prompts in Chatbot module.
   * **2026-05-02** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot high-end model [bartowski/mistralai_Ministral-3-14B-Instruct-2512-GGUF](https://hf.co/bartowski/mistralai_Ministral-3-14B-Instruct-2512-GGUF), Chatbot tiny model [bartowski/Jackrong_Qwen3.5-4B-Neo-GGUF](https://hf.co/bartowski/Jackrong_Qwen3.5-4B-Neo-GGUF) and update of Skyfall model to [bartowski/TheDrummer_Skyfall-31B-v4.2-GGUF](https://hf.co/bartowski/TheDrummer_Skyfall-31B-v4.2-GGUF).
     - Add support for Flux LoRA models [ysmikey/Layerpano3D-FLUX-Panorama-LoRA](https://hf.co/ysmikey/Layerpano3D-FLUX-Panorama-LoRA), [Shakker-Labs/FLUX.1-dev-LoRA-Garbage-Bag-Art](https://hf.co/Shakker-Labs/FLUX.1-dev-LoRA-Garbage-Bag-Art), [dvyio/flux-lora-victorian-satire](https://hf.co/dvyio/flux-lora-victorian-satire) and [glif-loradex-trainer/AP123_flux_dev_political_memes](https://hf.co/glif-loradex-trainer/AP123_flux_dev_political_memes).
