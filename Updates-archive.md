@@ -1,4 +1,8 @@
 ## Updates archive
+  * **2026-05-16** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot high-end model [bartowski/mistralai_Devstral-Small-2-24B-Instruct-2512-GGUF](https://hf.co/bartowski/mistralai_Devstral-Small-2-24B-Instruct-2512-GGUF) and code-specialized model [Tesslate/OmniCoder-9B-GGUF](https://hf.co/Tesslate/OmniCoder-9B-GGUF).
+    - Add support for Flux LoRA models [PlayDustinDB/FLUX.1-Krea-dev-LoRA](https://hf.co/PlayDustinDB/FLUX.1-Krea-dev-LoRA), [glif-loradex-trainer/heather_huet_textiles](https://hf.co/glif-loradex-trainer/heather_huet_textiles), [strangerzonehf/Flux-Creative-Stocks-LoRA](https://hf.co/strangerzonehf/Flux-Creative-Stocks-LoRA) and [SoumilB7/FLUX.1-dev-ProductStudio](https://hf.co/SoumilB7/FLUX.1-dev-ProductStudio).
+    - Enable default use of VAE tiling in image modules supporting it.
   * **2026-05-09** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot high-end model [bartowski/allura-org_Qwen3.6-35B-A3B-Anko-GGUF](https://hf.co/bartowski/allura-org_Qwen3.6-35B-A3B-Anko-GGUF)  and Chatbot model [bartowski/ibm-granite_granite-4.1-8b-GGUF](https://hf.co/bartowski/ibm-granite_granite-4.1-8b-GGUF).
     - Add support for Flux model [aifeifei798/DarkIdol-flux-v1.2](https://hf.co/aifeifei798/DarkIdol-flux-v1.2)
