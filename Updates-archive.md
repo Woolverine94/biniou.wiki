@@ -1,10 +1,10 @@
 ## Updates archive
   *  **2026-05-23** : 🔥 ***Weekly update*** 🔥 >
-    - Add support for Chatbot model [Jackrong/Qwen3.5-9B-DeepSeek-V4-Flash-GGUF](https://hf.co/Jackrong/Qwen3.5-9B-DeepSeek-V4-Flash-GGUF) and tiny model [bartowski/Tralalabs_Qwen3-2507-4B-Instruct-Haiku-4.5-Merged-GGUF](https://hf.co/bartowski/Tralalabs_Qwen3-2507-4B-Instruct-Haiku-4.5-Merged-GGUF).
-    - Add support for SDXL model [RunDiffusion/Juggernaut-XI-Lightning](https://hf.co/RunDiffusion/Juggernaut-XI-Lightning).
-    - Add support for SDXL LoRA models [lordjia/by-feng-zikai](https://hf.co/lordjia/by-feng-zikai) and [artificialguybr/360Redmond](https://hf.co/artificialguybr/360Redmond).
-    - Add support for Flux LoRA models [gokaygokay/Flux-Seamless-Texture-LoRA](https://hf.co/gokaygokay/Flux-Seamless-Texture-LoRA) and [merve/flux-lego-lora-dreambooth](https://hf.co/merve/flux-lego-lora-dreambooth).
-    - Modification of Chatbot interfaces behavior (both llamacpp and llava) : enter key will now generate a new line in the prompt textarea : use shift+enter to validate your prompt and launch inference.
+  - Add support for Chatbot model [Jackrong/Qwen3.5-9B-DeepSeek-V4-Flash-GGUF](https://hf.co/Jackrong/Qwen3.5-9B-DeepSeek-V4-Flash-GGUF) and tiny model [bartowski/Tralalabs_Qwen3-2507-4B-Instruct-Haiku-4.5-Merged-GGUF](https://hf.co/bartowski/Tralalabs_Qwen3-2507-4B-Instruct-Haiku-4.5-Merged-GGUF).
+  - Add support for SDXL model [RunDiffusion/Juggernaut-XI-Lightning](https://hf.co/RunDiffusion/Juggernaut-XI-Lightning).
+  - Add support for SDXL LoRA models [lordjia/by-feng-zikai](https://hf.co/lordjia/by-feng-zikai) and [artificialguybr/360Redmond](https://hf.co/artificialguybr/360Redmond).
+  - Add support for Flux LoRA models [gokaygokay/Flux-Seamless-Texture-LoRA](https://hf.co/gokaygokay/Flux-Seamless-Texture-LoRA) and [merve/flux-lego-lora-dreambooth](https://hf.co/merve/flux-lego-lora-dreambooth).
+  - Modification of Chatbot interfaces behavior (both llamacpp and llava) : enter key will now generate a new line in the prompt textarea : use shift+enter to validate your prompt and launch inference.
   * **2026-05-16** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot high-end model [bartowski/mistralai_Devstral-Small-2-24B-Instruct-2512-GGUF](https://hf.co/bartowski/mistralai_Devstral-Small-2-24B-Instruct-2512-GGUF) and code-specialized model [Tesslate/OmniCoder-9B-GGUF](https://hf.co/Tesslate/OmniCoder-9B-GGUF).
     - Add support for Flux LoRA models [PlayDustinDB/FLUX.1-Krea-dev-LoRA](https://hf.co/PlayDustinDB/FLUX.1-Krea-dev-LoRA), [glif-loradex-trainer/heather_huet_textiles](https://hf.co/glif-loradex-trainer/heather_huet_textiles), [strangerzonehf/Flux-Creative-Stocks-LoRA](https://hf.co/strangerzonehf/Flux-Creative-Stocks-LoRA) and [SoumilB7/FLUX.1-dev-ProductStudio](https://hf.co/SoumilB7/FLUX.1-dev-ProductStudio).
