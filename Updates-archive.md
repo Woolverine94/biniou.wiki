@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2026-05-30** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot high-end model [bartowski/ibm-granite_granite-4.1-30b-GGUF](https://hf.co/bartowski/ibm-granite_granite-4.1-30b-GGUF) and code-specialized model [Jackrong/Qwopus3.5-9B-Coder-GGUF](https://hf.co/Jackrong/Qwopus3.5-9B-Coder-GGUF).
+    - Add support for Instruct pix2pix model [pravin006/sdxl-pix2pix-lora-finetuned](https://hf.co/pravin006/sdxl-pix2pix-lora-finetuned).
+    - Add support for SDXL LoRA models [artificialguybr/amigurami-redmond-amigurami-crochet-sd-xl-lora](https://hf.co/artificialguybr/amigurami-redmond-amigurami-crochet-sd-xl-lora) and [artificialguybr/ToyRedmond-ToyLoraForSDXL10](https://hf.co/artificialguybr/ToyRedmond-ToyLoraForSDXL10).
+    - Add support for Flux LoRA models [DarkMoonDragon/TurboRender-flux-dev](https://hf.co/DarkMoonDragon/TurboRender-flux-dev), [glif-loradex-trainer/rennurtsfx_crappy_rap_covers_test2](https://hf.co/glif-loradex-trainer/rennurtsfx_crappy_rap_covers_test2), [Rakoo04/vinci-sketch](https://hf.co/Rakoo04/vinci-sketch) and [glif-loradex-trainer/kklors_flux_dev_Lightning](https://hf.co/glif-loradex-trainer/kklors_flux_dev_Lightning).
   * **2026-05-23** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot model [Jackrong/Qwen3.5-9B-DeepSeek-V4-Flash-GGUF](https://hf.co/Jackrong/Qwen3.5-9B-DeepSeek-V4-Flash-GGUF) and tiny model [bartowski/Tralalabs_Qwen3-2507-4B-Instruct-Haiku-4.5-Merged-GGUF](https://hf.co/bartowski/Tralalabs_Qwen3-2507-4B-Instruct-Haiku-4.5-Merged-GGUF).
     - Add support for SDXL model [RunDiffusion/Juggernaut-XI-Lightning](https://hf.co/RunDiffusion/Juggernaut-XI-Lightning).
