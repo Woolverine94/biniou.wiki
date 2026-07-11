@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2026-06-06** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot tiny model [bartowski/LiquidAI_LFM2.5-1.2B-Instruct-GGUF](https://hf.co/bartowski/LiquidAI_LFM2.5-1.2B-Instruct-GGUF) and RPG specialized model [bartowski/rpDungeon_Gemma-4-E4B-Luchador-GGUF](https://hf.co/bartowski/rpDungeon_Gemma-4-E4B-Luchador-GGUF).
+    - Add support for Video Instruct-pix2pix model [pravin006/sdxl-pix2pix-lora-finetuned](https://hf.co/pravin006/sdxl-pix2pix-lora-finetuned).
+    - Add support for SDXL LoRA models [lakshan-bandara/DrapXi-Model](https://hf.co/lakshan-bandara/DrapXi-Model) and [artificialguybr/LogoRedmond-LogoLoraForSDXL-V2](https://hf.co/artificialguybr/LogoRedmond-LogoLoraForSDXL-V2).
+    - Add support for Flux LoRA models [inuptia/cinephoto](https://hf.co/inuptia/cinephoto), [Srinivaskolla/Geospatial-Lidar-Flux-V1](https://hf.co/Srinivaskolla/Geospatial-Lidar-Flux-V1), [Mari-ano/Gustav-Klimt-Ornamental-Symbolist-Aesthetic](https://hf.co/Mari-ano/Gustav-Klimt-Ornamental-Symbolist-Aesthetic) and [Muapi/dungeons-and-dragons-covers-dnd-5e](https://hf.co/Muapi/dungeons-and-dragons-covers-dnd-5e).
   * **2026-05-30** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot high-end model [bartowski/ibm-granite_granite-4.1-30b-GGUF](https://hf.co/bartowski/ibm-granite_granite-4.1-30b-GGUF) and code-specialized model [Jackrong/Qwopus3.5-9B-Coder-GGUF](https://hf.co/Jackrong/Qwopus3.5-9B-Coder-GGUF).
     - Add support for Instruct pix2pix model [pravin006/sdxl-pix2pix-lora-finetuned](https://hf.co/pravin006/sdxl-pix2pix-lora-finetuned).
