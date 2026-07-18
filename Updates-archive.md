@@ -1,4 +1,8 @@
 ## Updates archive
+  * **2026-06-13** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot high-end models [bartowski/gemma-4-12B-it-GGUF](https://hf.co/bartowski/gemma-4-12B-it-GGUF), [Jackrong/Qwopus3.6-27B-v2-MTP-GGUF](https://hf.co/Jackrong/Qwopus3.6-27B-v2-MTP-GGUF) and chatbot model [LiquidAI/LFM2.5-8B-A1B-GGUF](https://hf.co/LiquidAI/LFM2.5-8B-A1B-GGUF).
+    - Add support for Stable Diffusion 1.5 model [stablediffusionapi/realistic-vision-v51](https://hf.co/stablediffusionapi/realistic-vision-v51).
+    - Add support for Flux LoRA models [Crowbar-Dub/analog-flux-v3](https://hf.co/Crowbar-Dub/analog-flux-v3), [glif-loradex-trainer/bulbul_POV](https://hf.co/glif-loradex-trainer/bulbul_POV), [fofr/flux-barbietron](https://hf.co/fofr/flux-barbietron) and [Muapi/1930-s-toon-style](https://hf.co/Muapi/1930-s-toon-style).
   * **2026-06-06** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot tiny model [bartowski/LiquidAI_LFM2.5-1.2B-Instruct-GGUF](https://hf.co/bartowski/LiquidAI_LFM2.5-1.2B-Instruct-GGUF) and RPG specialized model [bartowski/rpDungeon_Gemma-4-E4B-Luchador-GGUF](https://hf.co/bartowski/rpDungeon_Gemma-4-E4B-Luchador-GGUF).
     - Add support for Video Instruct-pix2pix model [pravin006/sdxl-pix2pix-lora-finetuned](https://hf.co/pravin006/sdxl-pix2pix-lora-finetuned).
