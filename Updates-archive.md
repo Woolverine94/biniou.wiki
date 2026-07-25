@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2026-06-21** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot high-end models [unsloth/gemma-4-26B-A4B-it-qat-GGUF](https://hf.co/unsloth/gemma-4-26B-A4B-it-qat-GGUF) and [unsloth/gemma-4-12B-it-qat-GGUF](https://hf.co/unsloth/gemma-4-12B-it-qat-GGUF).
+    - Add support for Whisper specialized model [todeschini/medical-whisper-pt](https://hf.co/todeschini/medical-whisper-pt).
+    - Add support for Llava model [cinnabrad/llama-joycaption-beta-one-hf-llava-mmproj-gguf](https://hf.co/cinnabrad/llama-joycaption-beta-one-hf-llava-mmproj-gguf).
+    - Add support for Flux LoRA models [burhansyam/ghibli](https://hf.co/burhansyam/ghibli), [Muapi/flux-hayao-miyazaki-ghibli](https://hf.co/Muapi/flux-hayao-miyazaki-ghibli), [Muapi/pola-style](https://hf.co/Muapi/pola-style) and [glif/semi-realistic-anime-portrait](https://hf.co/glif/semi-realistic-anime-portrait).
   * **2026-06-13** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot high-end models [bartowski/gemma-4-12B-it-GGUF](https://hf.co/bartowski/gemma-4-12B-it-GGUF), [Jackrong/Qwopus3.6-27B-v2-MTP-GGUF](https://hf.co/Jackrong/Qwopus3.6-27B-v2-MTP-GGUF) and chatbot model [LiquidAI/LFM2.5-8B-A1B-GGUF](https://hf.co/LiquidAI/LFM2.5-8B-A1B-GGUF).
     - Add support for Stable Diffusion 1.5 model [stablediffusionapi/realistic-vision-v51](https://hf.co/stablediffusionapi/realistic-vision-v51).
