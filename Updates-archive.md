@@ -1,4 +1,8 @@
 ## Updates archive
+  * **2026-06-28** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot model [mradermacher/Llama3.3-8B-Instruct-Thinking-Heretic-Uncensored-Claude-4.5-Opus-High-Reasoning-i1-GGUF](https://hf.co/mradermacher/Llama3.3-8B-Instruct-Thinking-Heretic-Uncensored-Claude-4.5-Opus-High-Reasoning-i1-GGUF) and tiny model [mradermacher/Qwen3.5-4B-Claude-4.6-HighIQ-THINKING-i1-GGUF](https://hf.co/mradermacher/Qwen3.5-4B-Claude-4.6-HighIQ-THINKING-i1-GGUF).
+    - Add support for Stable Diffusion 1.5 models [wangyunnan/Canvas](https://hf.co/wangyunnan/Canvas) and [songkey/realisticVisionV60B1_v51VAE](https://hf.co/songkey/realisticVisionV60B1_v51VAE).
+    - Add support for SD 1.5 LoRA models [leonel4rd/Cartoon](https://hf.co/leonel4rd/Cartoon), [Xixixixihahahaha/RealAlign-SD-1.5](https://hf.co/Xixixixihahahaha/RealAlign-SD-1.5), [SedatAl/skyscraper-LoRa-0](https://hf.co/SedatAl/skyscraper-LoRa-0) and [philipp-zettl/borderlands](https://hf.co/philipp-zettl/borderlands).
   * **2026-06-21** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot high-end models [unsloth/gemma-4-26B-A4B-it-qat-GGUF](https://hf.co/unsloth/gemma-4-26B-A4B-it-qat-GGUF) and [unsloth/gemma-4-12B-it-qat-GGUF](https://hf.co/unsloth/gemma-4-12B-it-qat-GGUF).
     - Add support for Whisper specialized model [todeschini/medical-whisper-pt](https://hf.co/todeschini/medical-whisper-pt).
