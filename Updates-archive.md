@@ -1,4 +1,8 @@
 ## Updates archive
+  * **2026-07-04** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot models [bartowski/nvidia_Nemotron-Cascade-8B-Thinking-GGUF](https://hf.co/bartowski/nvidia_Nemotron-Cascade-8B-Thinking-GGUF) and [bartowski/deepreinforce-ai_Ornith-1.0-9B-GGUF](https://hf.co/bartowski/deepreinforce-ai_Ornith-1.0-9B-GGUF).
+    - Add support for Stable Diffusion 1.5 model [songkey/epicrealism_naturalSinRC1VAE](https://hf.co/songkey/epicrealism_naturalSinRC1VAE).
+    - Add support for Flux LoRA models [Muapi/john-blanche-style](https://hf.co/Muapi/john-blanche-style), [Muapi/retro-anime-flux-style](https://hf.co/Muapi/retro-anime-flux-style), [Muapi/cyberpunk-anime-style](https://hf.co/Muapi/cyberpunk-anime-style) and [Muapi/anime-art](https://hf.co/Muapi/anime-art).
   * **2026-06-28** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot model [mradermacher/Llama3.3-8B-Instruct-Thinking-Heretic-Uncensored-Claude-4.5-Opus-High-Reasoning-i1-GGUF](https://hf.co/mradermacher/Llama3.3-8B-Instruct-Thinking-Heretic-Uncensored-Claude-4.5-Opus-High-Reasoning-i1-GGUF) and tiny model [mradermacher/Qwen3.5-4B-Claude-4.6-HighIQ-THINKING-i1-GGUF](https://hf.co/mradermacher/Qwen3.5-4B-Claude-4.6-HighIQ-THINKING-i1-GGUF).
     - Add support for Stable Diffusion 1.5 models [wangyunnan/Canvas](https://hf.co/wangyunnan/Canvas) and [songkey/realisticVisionV60B1_v51VAE](https://hf.co/songkey/realisticVisionV60B1_v51VAE).
