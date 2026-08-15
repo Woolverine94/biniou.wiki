@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2026-07-11** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot model [mradermacher/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated-i1-GGUF](https://hf.co/mradermacher/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated-i1-GGUF) and high-end model [bartowski/deepreinforce-ai_Ornith-1.0-35B-GGUF](https://hf.co/bartowski/deepreinforce-ai_Ornith-1.0-35B-GGUF).
+    - Add support for Flux model [prithivMLmods/Flux.1-Krea-Merged-Schnell](https://hf.co/prithivMLmods/Flux.1-Krea-Merged-Schnell).
+    - Add support for SDXL LoRA models [KappaNeuro/john-blanche-style](https://hf.co/KappaNeuro/john-blanche-style) and [Muapi/90-s-anime-melancholy-anima-illustriousxl-zimageturbo-flux-chroma](https://hf.co/Muapi/90-s-anime-melancholy-anima-illustriousxl-zimageturbo-flux-chroma).
+    - Add support for Flux LoRA models [Muapi/cinematic-shot](https://hf.co/Muapi/cinematic-shot), [Muapi/amateur-photography-flux-dev](https://hf.co/Muapi/amateur-photography-flux-dev), [Muapi/dark-sector-style](https://hf.co/Muapi/dark-sector-style) and [busetolunay/building_flux_lora_v1](https://hf.co/busetolunay/building_flux_lora_v1).
   * **2026-07-04** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot models [bartowski/nvidia_Nemotron-Cascade-8B-Thinking-GGUF](https://hf.co/bartowski/nvidia_Nemotron-Cascade-8B-Thinking-GGUF) and [bartowski/deepreinforce-ai_Ornith-1.0-9B-GGUF](https://hf.co/bartowski/deepreinforce-ai_Ornith-1.0-9B-GGUF).
     - Add support for Stable Diffusion 1.5 model [songkey/epicrealism_naturalSinRC1VAE](https://hf.co/songkey/epicrealism_naturalSinRC1VAE).
