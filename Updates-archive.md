@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2026-07-18** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot high-end models [mradermacher/NVIDIA-Nemotron-Labs-3-Elastic-12B-A2B-i1-GGUF](https://hf.co/mradermacher/NVIDIA-Nemotron-Labs-3-Elastic-12B-A2B-i1-GGUF) and [bartowski/migtissera_Tess-4-27B-GGUF](https://hf.co/bartowski/migtissera_Tess-4-27B-GGUF).
+    - Add support for Musicgen melody model [kylielee505/mymgm](https://hf.co/kylielee505/mymgm).
+    - Add support for Shape-e text-to-shape model [JSCreatorPro/offline-3d-shap-e](https://hf.co/JSCreatorPro/offline-3d-shap-e).
+    - Add support for Flux LoRA models [Muapi/velvet-s-mythic-fantasy-styles-flux-pony-illustrious](https://hf.co/Muapi/velvet-s-mythic-fantasy-styles-flux-pony-illustrious), [Muapi/definitive-disney-studios-style-illustrious-xl-pony-flux-by-yeiyeiart](https://hf.co/Muapi/definitive-disney-studios-style-illustrious-xl-pony-flux-by-yeiyeiart), [Muapi/ultrarealistic-lora-project](https://hf.co/Muapi/ultrarealistic-lora-project) and [PPSharks/cyber-rune-logo-flux](https://hf.co/PPSharks/cyber-rune-logo-flux).
   * **2026-07-11** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot model [mradermacher/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated-i1-GGUF](https://hf.co/mradermacher/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated-i1-GGUF) and high-end model [bartowski/deepreinforce-ai_Ornith-1.0-35B-GGUF](https://hf.co/bartowski/deepreinforce-ai_Ornith-1.0-35B-GGUF).
     - Add support for Flux model [prithivMLmods/Flux.1-Krea-Merged-Schnell](https://hf.co/prithivMLmods/Flux.1-Krea-Merged-Schnell).
