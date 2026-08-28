@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2026-07-25** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot models [empero-ai/Qwythos-9B-v2-GGUF](https://hf.co/empero-ai/Qwythos-9B-v2-GGUF) and [ProCreations/grug-v2-9b-gguf](https://hf.co/ProCreations/grug-v2-9b-gguf).
+    - Add support for SDXL LoRA models [nerijs/lego-minifig-xl](https://hf.co/nerijs/lego-minifig-xl) and [alvdansen/archfey_anime](https://hf.co/alvdansen/archfey_anime).
+    - Add support for Flux LoRA models [dallinmackay/Tron-Legacy-FLUX](https://hf.co/dallinmackay/Tron-Legacy-FLUX), [Muapi/neurocore-anime-shadow-circuit-by-chronokight-flux-il](https://hf.co/Muapi/neurocore-anime-shadow-circuit-by-chronokight-flux-il), [furaidosu/flux-dott-remastered](https://hf.co/furaidosu/flux-dott-remastered) and [furaidosu/flux-lora-total-drama-character](https://hf.co/furaidosu/flux-lora-total-drama-character).
+    - Bugfix for use of external models in Chatbot module
   * **2026-07-18** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot high-end models [mradermacher/NVIDIA-Nemotron-Labs-3-Elastic-12B-A2B-i1-GGUF](https://hf.co/mradermacher/NVIDIA-Nemotron-Labs-3-Elastic-12B-A2B-i1-GGUF) and [bartowski/migtissera_Tess-4-27B-GGUF](https://hf.co/bartowski/migtissera_Tess-4-27B-GGUF).
     - Add support for Musicgen melody model [kylielee505/mymgm](https://hf.co/kylielee505/mymgm).
