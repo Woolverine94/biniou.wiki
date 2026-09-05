@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2026-08-01** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot model [DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF](https://hf.co/DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF) and high-end model [DavidAU/Qwen3.6-27B-Fable-Fusion-711-Uncensored-Heretic-NM-DAU-NEO-MAX-MTP-GGUF](https://hf.co/DavidAU/Qwen3.6-27B-Fable-Fusion-711-Uncensored-Heretic-NM-DAU-NEO-MAX-MTP-GGUF).
+    - Add support for SD 1.5 LoRA models [ProGamerGov/360-Diffusion-LoRA-sd-v1-5](https://hf.co/ProGamerGov/360-Diffusion-LoRA-sd-v1-5) and [Charsarg/Minecraft_Lora](https://hf.co/Charsarg/Minecraft_Lora).
+    - Add support for Flux LoRA models [furaidosu/flux-cubist-cartoon](https://hf.co/furaidosu/flux-cubist-cartoon), [furaidosu/flux-lora-blobfish](https://hf.co/furaidosu/flux-lora-blobfish), [furaidosu/flux-lora-piccoli-figurative-full-captions](https://hf.co/furaidosu/flux-lora-piccoli-figurative-full-captions) and [furaidosu/flux-lora-bad-taxidermist](https://hf.co/furaidosu/flux-lora-bad-taxidermist).
+    - Raising maximum context window size to 1M tokens, for Chatbot and Llava modules.
   * **2026-07-25** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot models [empero-ai/Qwythos-9B-v2-GGUF](https://hf.co/empero-ai/Qwythos-9B-v2-GGUF) and [ProCreations/grug-v2-9b-gguf](https://hf.co/ProCreations/grug-v2-9b-gguf).
     - Add support for SDXL LoRA models [nerijs/lego-minifig-xl](https://hf.co/nerijs/lego-minifig-xl) and [alvdansen/archfey_anime](https://hf.co/alvdansen/archfey_anime).
