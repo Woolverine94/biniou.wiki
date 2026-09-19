@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2026-08-15** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for French 🐓 Chatbot models [OpenLLM-France/Luciole-8B-Instruct-1.1-GGUF](https://hf.co/OpenLLM-France/Luciole-8B-Instruct-1.1-GGUF) and [OpenLLM-France/Luciole-23B-Instruct-1.1-GGUF](https://hf.co/OpenLLM-France/Luciole-23B-Instruct-1.1-GGUF).
+    - Add support for Real ESRGAN x4 model [schwgHao/RealESRGAN_x4plus](https://hf.co/schwgHao/RealESRGAN_x4plus).
+    - Add support for Flux specialized model [BxuanZ/FLUX-RS](https://hf.co/BxuanZ/FLUX-RS).
+    - Add support for Flux LoRA models [fffiloni/sweet-brush](https://hf.co/fffiloni/sweet-brush), [WizWhite/wizard-s-vintage-sardine-tins](https://hf.co/WizWhite/wizard-s-vintage-sardine-tins), [gokaygokay/Flux-Expressive-LoRA](https://hf.co/gokaygokay/Flux-Expressive-LoRA) and [glif-loradex-trainer/heather_90s_corporate_training](https://hf.co/glif-loradex-trainer/heather_90s_corporate_training).
   * **2026-08-08** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot code-specialized model [bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF](https://hf.co/bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF) and tiny model [YoozLabs/Qwen3.5-4B-qat-GGUF](https://hf.co/YoozLabs/Qwen3.5-4B-qat-GGUF).
     - Add support for Whisper model [AMAImedia/Whisper-Large-V3-Turbo-Darwin-NOESIS-FP16](https://hf.co/AMAImedia/Whisper-Large-V3-Turbo-Darwin-NOESIS-FP16).
