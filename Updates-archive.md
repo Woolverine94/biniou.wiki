@@ -1,4 +1,8 @@
 ## Updates archive
+  * **2026-08-22** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot tiny model [bartowski/LiquidAI_LFM2.5-2.6B-GGUF](https://hf.co/bartowski/LiquidAI_LFM2.5-2.6B-GGUF) and high-end model [bartowski/Qwen3.8-27B-GGUF](https://hf.co/bartowski/Qwen3.8-27B-GGUF).
+    - Bugfix, code enhancement and support for [RestoreFormer](https://hf.co/leonelhs/gfpgan/blob/main/RestoreFormer.pth) in GFPGAN module .
+    - Add support for Flux LoRA models [strangerzonehf/Qd-Sketch](https://hf.co/strangerzonehf/Qd-Sketch), [AIGCDuckBoss/fluxLora_pixarStyle](https://hf.co/AIGCDuckBoss/fluxLora_pixarStyle), [artshooter/flux-hand-drawn-stickman](https://hf.co/artshooter/flux-hand-drawn-stickman) and [AP123/flux-logos-v1](https://hf.co/AP123/flux-logos-v1).
   * **2026-08-15** : 🔥 ***Weekly update*** 🔥 >
     - Add support for French 🐓 Chatbot models [OpenLLM-France/Luciole-8B-Instruct-1.1-GGUF](https://hf.co/OpenLLM-France/Luciole-8B-Instruct-1.1-GGUF) and [OpenLLM-France/Luciole-23B-Instruct-1.1-GGUF](https://hf.co/OpenLLM-France/Luciole-23B-Instruct-1.1-GGUF).
     - Add support for Real ESRGAN x4 model [schwgHao/RealESRGAN_x4plus](https://hf.co/schwgHao/RealESRGAN_x4plus).
