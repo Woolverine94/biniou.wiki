@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2026-08-29** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot model [bartowski/OrionLLM_GRM-3.2-Cliff-GGUF](https://hf.co/bartowski/OrionLLM_GRM-3.2-Cliff-GGUF) and high-end model [bartowski/Muse-Glimmer-30B-GGUF](https://hf.co/bartowski/Muse-Glimmer-30B-GGUF).
+    - Code enhancement and replacement of default model by [lambda/sd-image-variations-diffusers](https://hf.co/lambda/sd-image-variations-diffusers) for Image Variation module.
+    - Add support for Flux LoRA models [AlekseyCalvin/Alexander_Apsit_Style_Art_FLUX_LoRa_By_SilverAgePoets_DrawThingsTrainedOnDeDistilled](https://hf.co/AlekseyCalvin/Alexander_Apsit_Style_Art_FLUX_LoRa_By_SilverAgePoets_DrawThingsTrainedOnDeDistilled), [fofr/flux-pixar-cars](https://hf.co/fofr/flux-pixar-cars), [gorlamee/LenovoUltraReal](https://hf.co/gorlamee/LenovoUltraReal) and [Muapi/flux-frank-frazetta-style-oil-painting](https://hf.co/Muapi/flux-frank-frazetta-style-oil-painting).
+    - Code enhancement for Real ESRGAN module
   * **2026-08-22** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot tiny model [bartowski/LiquidAI_LFM2.5-2.6B-GGUF](https://hf.co/bartowski/LiquidAI_LFM2.5-2.6B-GGUF) and high-end model [bartowski/Qwen3.8-27B-GGUF](https://hf.co/bartowski/Qwen3.8-27B-GGUF).
     - Bugfix, code enhancement and support for [RestoreFormer](https://hf.co/leonelhs/gfpgan/blob/main/RestoreFormer.pth) in GFPGAN module .
