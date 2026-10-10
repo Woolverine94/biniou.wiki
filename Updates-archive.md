@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2026-09-05** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot model [bartowski/granite-4.2-8b-GGUF](https://hf.co/bartowski/granite-4.2-8b-GGUF) and high-end model [bartowski/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF](https://hf.co/bartowski/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF).
+    - Update of SDXL model RunDiffusion/Juggernaut-XL-v6 to [limiteinductive/Juggernaut-XL_v9_RunDiffusionPhoto_v2](https://hf.co/limiteinductive/Juggernaut-XL_v9_RunDiffusionPhoto_v2).
+    - Add support for SDXL LoRA models [Muapi/lora-eyes-enhancer-free-use-or-merge](https://hf.co/Muapi/lora-eyes-enhancer-free-use-or-merge), [TheLastBen/Josef_Koudelka_Style_SDXL](https://hf.co/TheLastBen/Josef_Koudelka_Style_SDXL), [nerijs/lego-brickheadz-xl](https://hf.co/nerijs/lego-brickheadz-xl) and [multimodalart/envy-pulp-horror-xl-01](https://hf.co/multimodalart/envy-pulp-horror-xl-01).
+    - Code enhancement for Real ESRGAN module
   * **2026-08-29** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot model [bartowski/OrionLLM_GRM-3.2-Cliff-GGUF](https://hf.co/bartowski/OrionLLM_GRM-3.2-Cliff-GGUF) and high-end model [bartowski/Muse-Glimmer-30B-GGUF](https://hf.co/bartowski/Muse-Glimmer-30B-GGUF).
     - Code enhancement and replacement of default model by [lambda/sd-image-variations-diffusers](https://hf.co/lambda/sd-image-variations-diffusers) for Image Variation module.
