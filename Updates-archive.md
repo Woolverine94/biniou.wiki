@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2026-09-12** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot high-end model [bartowski/thomsonreuters_Thomson-1.0-Small-GGUF](https://hf.co/bartowski/thomsonreuters_Thomson-1.0-Small-GGUF) and update of Granite 4.1 to [bartowski/granite-4.2-30b-GGUF](https://hf.co/bartowski/granite-4.2-30b-GGUF).
+    - Add support for Instruct-pix2pix model [Jephson/cartoonization-finetuned](https://hf.co/Jephson/cartoonization-finetuned)
+    - Add support for Flux LoRA models [strangerzonehf/Flux-Sketch-Smudge-LoRA](https://hf.co/strangerzonehf/Flux-Sketch-Smudge-LoRA), [strangerzonehf/2DAura-Flux](https://hf.co/strangerzonehf/2DAura-Flux), [ampp/rough-kids-illustrations](https://hf.co/ampp/rough-kids-illustrations) and [Wakkamaruh/balatro-poker-cards](https://hf.co/Wakkamaruh/balatro-poker-cards).
+    - Code enhancement and add automated support for any Bartowski, mradermacher and Unsloth GGUF models for Chatbot module.
   * **2026-09-05** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot model [bartowski/granite-4.2-8b-GGUF](https://hf.co/bartowski/granite-4.2-8b-GGUF) and high-end model [bartowski/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF](https://hf.co/bartowski/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF).
     - Update of SDXL model RunDiffusion/Juggernaut-XL-v6 to [limiteinductive/Juggernaut-XL_v9_RunDiffusionPhoto_v2](https://hf.co/limiteinductive/Juggernaut-XL_v9_RunDiffusionPhoto_v2).
