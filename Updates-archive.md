@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2026-09-19** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot high-end model [DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF](https://hf.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF) and tiny model [bartowski/Nanbeige_Nanbeige4.2-3B-GGUF](https://hf.co/bartowski/Nanbeige_Nanbeige4.2-3B-GGUF).
+    - Code enhancement and support for model [patrickvonplaten/new_inpaint_test](https://hf.co/patrickvonplaten/new_inpaint_test) in Paint by Example module.
+    - Add support for Flux LoRA models [Nishitbaria/midjourney-style-flux-lora](https://hf.co/Nishitbaria/midjourney-style-flux-lora), [Nishitbaria/ghibli-stlye-lora](https://hf.co/Nishitbaria/ghibli-stlye-lora), [wkplhc/hkcomic2.0](https://hf.co/wkplhc/hkcomic2.0) and [anthienlong/replica](https://hf.co/anthienlong/replica).
+    - Code enhancement for MagicMix module.
   * **2026-09-12** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot high-end model [bartowski/thomsonreuters_Thomson-1.0-Small-GGUF](https://hf.co/bartowski/thomsonreuters_Thomson-1.0-Small-GGUF) and update of Granite 4.1 to [bartowski/granite-4.2-30b-GGUF](https://hf.co/bartowski/granite-4.2-30b-GGUF).
     - Add support for Instruct-pix2pix model [Jephson/cartoonization-finetuned](https://hf.co/Jephson/cartoonization-finetuned)
