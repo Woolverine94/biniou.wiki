@@ -1,4 +1,8 @@
 ## Updates archive
+  * **2026-10-03** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot model [bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF](https://hf.co/bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF) and specialized model [bartowski/Gryphe_Pantheon-Reasoning-26B-A4B-1.1-V2-GGUF](https://hf.co/bartowski/Gryphe_Pantheon-Reasoning-26B-A4B-1.1-V2-GGUF).
+    - Code enhancement and support for model [terminusresearch/pixart-900m-1024-ft-v0.6](https://hf.co/terminusresearch/pixart-900m-1024-ft-v0.6) in PixArt-Alpha  module.
+    - Add support for Flux LoRA models [SouthbayJay/underground-comix-style-flux-robert-crumb](https://hf.co/SouthbayJay/underground-comix-style-flux-robert-crumb), [Muapi/robert-crumb-style](https://hf.co/Muapi/robert-crumb-style), [Nishitbaria/AnimeXL](https://hf.co/Nishitbaria/AnimeXL) and [Nishitbaria/AnimeStyle-flux-Dev-Lora](https://hf.co/Nishitbaria/AnimeStyle-flux-Dev-Lora).
   * **2026-09-26** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot high-end model [sdkyuan/qwen3.8-27B-qat-q2_0-gguf](https://hf.co/sdkyuan/qwen3.8-27B-qat-q2_0-gguf) and tiny model [bartowski/MiniCPM5-2B-GGUF](https://hf.co/bartowski/MiniCPM5-2B-GGUF).
     - Code enhancement and support for model [dragonSwing/LLaVA-Phi-3-mini-4k-instruct-GGUF](https://hf.co/dragonSwing/LLaVA-Phi-3-mini-4k-instruct-GGUF) in Llava module.
