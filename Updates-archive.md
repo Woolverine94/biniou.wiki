@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2026-10-10** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot specialized models [bartowski/Altworld_Hemmingway-1-GGUF](https://hf.co/bartowski/Altworld_Hemmingway-1-GGUF) and [bartowski/junshim_When2Think-ThinkOnly-1.5B-GGUF](https://hf.co/bartowski/junshim_When2Think-ThinkOnly-1.5B-GGUF).
+    - Add support for anime model [vdo/animov-0.1.1](https://hf.co/vdo/animov-0.1.1) in Modelscope  module.
+    - Add support for model [avasaz/avasaz-large](https://hf.co/avasaz/avasaz-large) in MusicGen module.
+    - Add support for SDXL LoRA models [KappaNeuro/robert-crumb-style](https://hf.co/KappaNeuro/robert-crumb-style), [KappaNeuro/tintoretto-style](https://hf.co/KappaNeuro/tintoretto-style), [KappaNeuro/stained-glass-portrait](https://hf.co/KappaNeuro/stained-glass-portrait) and [KappaNeuro/lascaux](https://hf.co/KappaNeuro/lascaux).
   * **2026-10-03** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot model [bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF](https://hf.co/bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF) and specialized model [bartowski/Gryphe_Pantheon-Reasoning-26B-A4B-1.1-V2-GGUF](https://hf.co/bartowski/Gryphe_Pantheon-Reasoning-26B-A4B-1.1-V2-GGUF).
     - Code enhancement and support for model [terminusresearch/pixart-900m-1024-ft-v0.6](https://hf.co/terminusresearch/pixart-900m-1024-ft-v0.6) in PixArt-Alpha  module.
