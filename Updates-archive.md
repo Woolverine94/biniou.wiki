@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2026-10-17** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot high-end model [empero-ai/Qwen3.8-35B-A3B-Distill-GGUF](https://hf.co/empero-ai/Qwen3.8-35B-A3B-Distill-GGUF) and tiny model [bartowski/FrogNano-4B-2609-GGUF](https://hf.co/bartowski/FrogNano-4B-2609-GGUF).
+    - Add support for SDXL model [John6666/illustrious-pencil-xl-v110-sdxl](https://hf.co/John6666/illustrious-pencil-xl-v110-sdxl).
+    - Raising timeout delay for downloads with hf_hub and adding an environment variable for timeout control (e.g.: `ENV_BINIOU_DL_TIMEOUT=20 ./webui.sh` ).
+    - Add support for Flux LoRA models [Muapi/nasa-raw-images](https://hf.co/Muapi/nasa-raw-images), [zhreyu/ComicStrips-Lora-Fluxdev](https://hf.co/zhreyu/ComicStrips-Lora-Fluxdev), [Muapi/nasa-astrophotography-flux.d](https://hf.co/Muapi/nasa-astrophotography-flux.d) and [Jonjew/NeonCyberPunkFLUX](https://hf.co/Jonjew/NeonCyberPunkFLUX).
   * **2026-10-10** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot specialized models [bartowski/Altworld_Hemmingway-1-GGUF](https://hf.co/bartowski/Altworld_Hemmingway-1-GGUF) and [bartowski/junshim_When2Think-ThinkOnly-1.5B-GGUF](https://hf.co/bartowski/junshim_When2Think-ThinkOnly-1.5B-GGUF).
     - Add support for anime model [vdo/animov-0.1.1](https://hf.co/vdo/animov-0.1.1) in Modelscope  module.
