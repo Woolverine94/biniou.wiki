@@ -1,4 +1,11 @@
 ## Updates archive
+  * **2026-10-24** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot high-end models [bartowski/LiquidAI_LFM2.5-24B-A2B-GGUF](https://hf.co/bartowski/LiquidAI_LFM2.5-24B-A2B-GGUF) and [bartowski/Mellum2.1-12B-A2.5B-Thinking-GGUF](https://hf.co/bartowski/Mellum2.1-12B-A2.5B-Thinking-GGUF).
+    - Add support for MusicGen model [karthik/music_gen_unlimited](https://hf.co/karthik/music_gen_unlimited).
+    - Add support for Bark model [ocaklisemih/bark-flash-attention-2](https://hf.co/ocaklisemih/bark-flash-attention-2).
+    - Add support for SDXL LoRA models [KappaNeuro/pierre-auguste-renoir-style](https://hf.co/KappaNeuro/pierre-auguste-renoir-style) and [e-n-v-y/envy-cel-shaded-xl-01](https://hf.co/e-n-v-y/envy-cel-shaded-xl-01).
+    - Add support for Flux LoRA models [openfree/claude-monet](https://hf.co/openfree/claude-monet) and [heykinnu/concord-pictogram-lora](https://hf.co/heykinnu/concord-pictogram-lora).
+    - Security enhancement in handling of URL parameters.
   * **2026-10-17** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot high-end model [empero-ai/Qwen3.8-35B-A3B-Distill-GGUF](https://hf.co/empero-ai/Qwen3.8-35B-A3B-Distill-GGUF) and tiny model [bartowski/FrogNano-4B-2609-GGUF](https://hf.co/bartowski/FrogNano-4B-2609-GGUF).
     - Add support for SDXL model [John6666/illustrious-pencil-xl-v110-sdxl](https://hf.co/John6666/illustrious-pencil-xl-v110-sdxl).
