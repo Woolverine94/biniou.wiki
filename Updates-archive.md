@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2026-10-31** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot high-end model [bartowski/MiniCPM-V-4.7-35B-A3B-GGUF](https://hf.co/bartowski/MiniCPM-V-4.7-35B-A3B-GGUF) and tiny model [unsloth/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF](https://hf.co/unsloth/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF).
+    - Add support for PixArt-Alpha Sigma model [dattrong/pixart-sigma-512](https://hf.co/dattrong/pixart-sigma-512).
+    - Add support for MusicGen model [pharoAIsanders420/musicgen-small-dnb](https://hf.co/pharoAIsanders420/musicgen-small-dnb).
+    - Add support for Flux LoRA models [CiroN2022/beetlejuice-1988-flux-v1](https://hf.co/CiroN2022/beetlejuice-1988-flux-v1), [merve/trained-flux-lora-lego](https://hf.co/merve/trained-flux-lora-lego), [CiroN2022/futujapan-flux-v1](https://hf.co/CiroN2022/futujapan-flux-v1) and [CiroN2022/invasion-graphics-flux-v10](https://hf.co/CiroN2022/invasion-graphics-flux-v10).
   * **2026-10-24** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot high-end models [bartowski/LiquidAI_LFM2.5-24B-A2B-GGUF](https://hf.co/bartowski/LiquidAI_LFM2.5-24B-A2B-GGUF) and [bartowski/Mellum2.1-12B-A2.5B-Thinking-GGUF](https://hf.co/bartowski/Mellum2.1-12B-A2.5B-Thinking-GGUF).
     - Add support for MusicGen model [karthik/music_gen_unlimited](https://hf.co/karthik/music_gen_unlimited).
