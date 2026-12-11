@@ -1,4 +1,9 @@
 ## Updates archive
+  * **2026-11-07** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot high-end model [bartowski/GrootTeam_Groot-19B-A3B-261023-GGUF](https://hf.co/bartowski/GrootTeam_Groot-19B-A3B-261023-GGUF) and tiny model [QUASAR-QAT/Qwen3.5-4B-QUASAR-Q4_0-GGUF](https://hf.co/QUASAR-QAT/Qwen3.5-4B-QUASAR-Q4_0-GGUF).
+    - Add support for MusicGen model [TevinWang/mixart-gen](https://hf.co/TevinWang/mixart-gen).
+    - Add support for MusicGen Melody model [smarters/musicgen-melody-csi](https://hf.co/smarters/musicgen-melody-csi).
+    - Add support for SDXL LoRA models [sWizad/pokemon-trainer-sprite-pixelart](https://hf.co/sWizad/pokemon-trainer-sprite-pixelart), [CiroN2022/toy-face](https://hf.co/CiroN2022/toy-face), [davidrd123/Hiroshige-SDXL-LoRA](https://hf.co/davidrd123/Hiroshige-SDXL-LoRA) and [KappaNeuro/origami](https://hf.co/KappaNeuro/origami).
   * **2026-10-31** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot high-end model [bartowski/MiniCPM-V-4.7-35B-A3B-GGUF](https://hf.co/bartowski/MiniCPM-V-4.7-35B-A3B-GGUF) and tiny model [unsloth/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF](https://hf.co/unsloth/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF).
     - Add support for PixArt-Alpha Sigma model [dattrong/pixart-sigma-512](https://hf.co/dattrong/pixart-sigma-512).
