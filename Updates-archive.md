@@ -1,4 +1,10 @@
 ## Updates archive
+  * **2026-11-14** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot tiny model [bartowski/Lythri_Lythri-Tada-4B-GGUF](https://hf.co/bartowski/Lythri_Lythri-Tada-4B-GGUF) and update of high-end model Hemmingway to [bartowski/HemmingwayAI_Hemmingway-1.5-GGUF](https://hf.co/bartowski/HemmingwayAI_Hemmingway-1.5-GGUF).
+    - Add support for MusicGen model [derrickdso/samplegen-small](https://hf.co/derrickdso/samplegen-small).
+    - Add support for Flux LoRA models [uwcc/PenScribble](https://hf.co/uwcc/PenScribble), [uwcc/Crayonism](https://hf.co/uwcc/Crayonism), [fofr/flux-pareidolia](https://hf.co/fofr/flux-pareidolia) and [Crowbar-Dub/magazine-cutout-flux-lora](https://hf.co/Crowbar-Dub/magazine-cutout-flux-lora).
+    - UI Enhancement for Musicgen Melody.
+    - Critical bugfix for for import error in protobuf module when using images modules.
   * **2026-11-07** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot high-end model [bartowski/GrootTeam_Groot-19B-A3B-261023-GGUF](https://hf.co/bartowski/GrootTeam_Groot-19B-A3B-261023-GGUF) and tiny model [QUASAR-QAT/Qwen3.5-4B-QUASAR-Q4_0-GGUF](https://hf.co/QUASAR-QAT/Qwen3.5-4B-QUASAR-Q4_0-GGUF).
     - Add support for MusicGen model [TevinWang/mixart-gen](https://hf.co/TevinWang/mixart-gen).
