@@ -1,4 +1,8 @@
 ## Updates archive
+  * **2026-11-21** : 🔥 ***Weekly update*** 🔥 >
+    - Add support for Chatbot model [Jackrong/DeepSeek-V4-Pro-Qwen3.5-9B-MTP-GGUF](https://hf.co/Jackrong/DeepSeek-V4-Pro-Qwen3.5-9B-MTP-GGUF) and specialized model [bartowski/wesjos_Spark-x2.6-4B-HTML-GGUF](https://hf.co/bartowski/wesjos_Spark-x2.6-4B-HTML-GGUF).
+    - Add support for MusicGen model [Z3K3/jubbaModel](https://hf.co/Z3K3/jubbaModel).
+    - Add support for Flux LoRA models [Muapi/m-tal-hurlant-comics-moebius-bilal-druillet](https://hf.co/Muapi/m-tal-hurlant-comics-moebius-bilal-druillet), [daliborkatgmaildotcom/cyberpink](https://hf.co/daliborkatgmaildotcom/cyberpink), [bingbangboom/flux_colorscape](https://hf.co/bingbangboom/flux_colorscape) and [glif/anime-blockprint-style](https://hf.co/glif/anime-blockprint-style).
   * **2026-11-14** : 🔥 ***Weekly update*** 🔥 >
     - Add support for Chatbot tiny model [bartowski/Lythri_Lythri-Tada-4B-GGUF](https://hf.co/bartowski/Lythri_Lythri-Tada-4B-GGUF) and update of high-end model Hemmingway to [bartowski/HemmingwayAI_Hemmingway-1.5-GGUF](https://hf.co/bartowski/HemmingwayAI_Hemmingway-1.5-GGUF).
     - Add support for MusicGen model [derrickdso/samplegen-small](https://hf.co/derrickdso/samplegen-small).
